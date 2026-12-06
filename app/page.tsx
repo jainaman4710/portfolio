@@ -10,12 +10,6 @@ import { projects } from "@/lib/projects"
 import { GithubIcon, LinkedinIcon } from "@/components/icons"
 
 export default function Home() {
-  const courses = [
-    "Machine Learning","Data Analytics","Probability & Statistics",
-    "Operations Research","Finite Element Analysis","Mechanics of Solids",
-    "System Dynamics & Control","Computational Methods",
-  ]
-
   const skills = [
     { cat: "Analytics",        items: ["Python","R","SQL","Excel","Google Sheets"] },
     { cat: "Machine Learning", items: ["TensorFlow","Scikit-learn","XGBoost","Keras","NumPy","Pandas"] },
@@ -191,24 +185,10 @@ export default function Home() {
             <p className="font-mono mb-3 text-fore3" style={{ fontSize: "11px" }}>
               Nov 2022 &ndash; Present
             </p>
-            <p className="leading-[1.7] mb-5 text-fore2" style={{ fontSize: "13px" }}>
+            <p className="leading-[1.7] text-fore2" style={{ fontSize: "13px" }}>
               A five-year integrated programme combining a B.Tech in Mechanical Engineering
               with an M.Tech specialisation in Mechanical System Design.
             </p>
-            <p className="font-mono uppercase mb-3 text-fore3" style={{ fontSize: "10px", letterSpacing: "0.08em" }}>
-              Relevant Courses
-            </p>
-            <div className="flex flex-wrap gap-2">
-              {courses.map((c) => (
-                <span
-                  key={c}
-                  className="rounded-full text-purple bg-purple-soft border border-purple-mid"
-                  style={{ fontSize: "12px", padding: "3px 11px" }}
-                >
-                  {c}
-                </span>
-              ))}
-            </div>
           </div>
 
           {/* Class XII */}

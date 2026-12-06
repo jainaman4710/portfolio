@@ -41,6 +41,21 @@ export const projects: Project[] = [
     href: "/projects/hospitality_revenue_report.html",
   },
   {
+    id: "customer-analytics-case-file",
+    title: "The Customer Analytics Case File",
+    subtitle: "2026ADAT \u00b7 IIT Kharagpur \u00b7 Data Analytics Kickoff Project",
+    description:
+      "A full audit trail of how 3,900 raw customer rows became a five-page Power BI founder dashboard and two strategy documents, covering feature engineering, a SQL layer, and a check of where each finding can and cannot be trusted.",
+    tags: ["Python", "SQL", "Power BI", "Feature Engineering"],
+    category: "Business Analytics",
+    stats: [
+      { label: "Customer Rows", value: "3,900" },
+      { label: "SQL Views", value: "9" },
+      { label: "Dashboard Pages", value: "5" },
+    ],
+    href: "/projects/customer_analytics_case_file.html",
+  },
+  {
     id: "autoencoder",
     title: "Convolutional Autoencoder for Topology Optimization",
     subtitle: "Deep Learning Project",
@@ -56,21 +71,6 @@ export const projects: Project[] = [
     href: "/projects/autoencoder_report.html",
   },
   {
-    id: "braches-cabin-heating",
-    title: "BrACHeS: Brake-Assisted Cabin Heating System",
-    subtitle: "Mechanical Design \u00b7 Group Project",
-    description:
-      "A passive, zero-energy thermal recovery system that captures waste heat from ventilated disc brakes and redirects it to supplement cabin heating in electric vehicles, designed and CFD-validated on a reference Maruti Suzuki Swift Dzire VDI.",
-    tags: ["SolidWorks", "Ansys Fluent", "CFD", "Arduino"],
-    category: "Mechanical Design",
-    stats: [
-      { label: "Heat Wasted Post-RBS", value: "81%" },
-      { label: "Peak Disc Temp.", value: "600\u00b0C" },
-      { label: "Prototype Iterations", value: "3" },
-    ],
-    href: "/projects/BrACHeS_Report.html",
-  },
-  {
     id: "gnn-eta-prediction",
     title: "Graph-Based ETA Prediction",
     subtitle: "Delhivery Network Intelligence",
@@ -84,21 +84,6 @@ export const projects: Project[] = [
       { label: "Network Facilities", value: "1,639" },
     ],
     href: "/projects/GNN_ETA_prediction.html",
-  },
-  {
-    id: "noncontact-pft",
-    title: "Non-Contact Pulmonary Function Testing",
-    subtitle: "General Championship \u00b7 Product Design 2026",
-    description:
-      "A 77GHz mmWave radar device that tracks chest wall displacement to 0.01mm precision, replacing the mouthpiece-based spirometer with a contactless system extracting standard PFT parameters through a six-stage signal-processing and ML pipeline.",
-    tags: ["mmWave Radar", "XGBoost", "Signal Processing", "Raspberry Pi"],
-    category: "Product Design",
-    stats: [
-      { label: "Displacement Precision", value: "0.01mm" },
-      { label: "Prototype BOM", value: "\u20b930-46K" },
-      { label: "Standard", value: "ATS/ERS 2019" },
-    ],
-    href: "/projects/PD2026-08_dashboard.html",
   },
   {
     id: "promptassist-prd",
@@ -191,21 +176,6 @@ export const projects: Project[] = [
     href: "/projects/fitpass_dashboard.html",
   },
   {
-    id: "psychology-free-trials",
-    title: "The Psychology of Free Trials",
-    subtitle: "Academic Research \u00b7 Consumer Happiness & Well-Being",
-    description:
-      "A research paper examining how time-bounded product access draws on loss aversion, habit formation, commitment bias, and the endowment effect to drive conversion, supervised by Prof. Manas Kumar Mandal.",
-    tags: ["Behavioural Psychology", "Consumer Research", "SaaS"],
-    category: "Research",
-    stats: [
-      { label: "B2B SaaS Using Trials", value: "74%" },
-      { label: "Netflix Early Trial-to-Paid", value: "80%" },
-      { label: "Grammarly Freemium Valuation", value: "$13B" },
-    ],
-    href: "/projects/free-trials-dashboard.html",
-  },
-  {
     id: "linguafly-roadmap",
     title: "LinguaFly Product Roadmap",
     subtitle: "Product Roadmap Case Study",
@@ -219,21 +189,6 @@ export const projects: Project[] = [
       { label: "Days to MVP", value: "90" },
     ],
     href: "/projects/linguafly-casestudy.html",
-  },
-  {
-    id: "magentacard-flywheel",
-    title: "MagentaCard: Fintech Flywheel Strategy",
-    subtitle: "General Championship \u00b7 Product Management 2026",
-    description:
-      "A strategy positioning Deutsche Telekom's MagentaCard not as a bank product but as a telecom utility woven into everyday behaviour, built on its existing Payzy payments engine and MeinMagenta app channel.",
-    tags: ["Fintech Strategy", "GTM", "Telecom", "Flywheel Design"],
-    category: "Product Management",
-    stats: [
-      { label: "Telekom Customers", value: "54.2M" },
-      { label: "GTM Horizon", value: "12 Months" },
-      { label: "GTM Phases", value: "5" },
-    ],
-    href: "/projects/magentacard_dashboard.html",
   },
   {
     id: "mirage-boredom",
@@ -265,66 +220,6 @@ export const projects: Project[] = [
     href: "/projects/nykaa_dashboard.html",
   },
   {
-    id: "policyease-insurance",
-    title: "PolicyEase: Insurance Aggregator Redesign",
-    subtitle: "General Championship \u00b7 Product Management 2025",
-    description:
-      "A user-centric mobile platform redesign for general insurance, addressing opaque claims and poor post-purchase support, grounded in sentiment analysis of 661 real user reviews.",
-    tags: ["Product Strategy", "Sentiment Analysis", "UX Research"],
-    category: "Product Management",
-    stats: [
-      { label: "Aggregator Market by 2029", value: "\u20b9106B" },
-      { label: "Market CAGR", value: "24.3%" },
-      { label: "Reviews Analysed", value: "661" },
-    ],
-    href: "/projects/policyease_dashboard.html",
-  },
-  {
-    id: "qpo-cabs",
-    title: "QPo Cabs: Market Entry Strategy",
-    subtitle: "Open IIT Case Study \u00b7 Team C-53",
-    description:
-      "A go-to-market strategy for a hotspot-based shared-auto service in Chennai, focused on safety, affordability, and women-first design, benchmarked against 5 competitors.",
-    tags: ["Market Entry", "Unit Economics", "CAC Strategy"],
-    category: "Business Strategy",
-    stats: [
-      { label: "Shared Mobility Market", value: "\u20b996Bn" },
-      { label: "Lowest CAC Achieved", value: "\u20b935" },
-      { label: "Competitors Benchmarked", value: "5" },
-    ],
-    href: "/projects/qpo_cabs_dashboard.html",
-  },
-  {
-    id: "railsafe-thermal",
-    title: "RailSafe Thermal Inspector (RSIT)",
-    subtitle: "Product Design 2025",
-    description:
-      "An infrared thermography-based non-destructive testing system for real-time, automated detection of structural defects in railway tracks, replacing shift-bound manual patrol inspection.",
-    tags: ["Infrared Thermography", "NDT", "Embedded Systems"],
-    category: "Product Design",
-    stats: [
-      { label: "Keyman Patrol Range", value: "~4km" },
-      { label: "Unit Component Cost", value: "\u20b918,920" },
-      { label: "Sensor Resolution", value: "160\u00d7120" },
-    ],
-    href: "/projects/railsafe_dashboard.html",
-  },
-  {
-    id: "smart-bin",
-    title: "Smart Bin Waste Compaction System",
-    subtitle: "General Championship \u00b7 Product Design 2024",
-    description:
-      "A mechanically compacting smart dustbin engineered to double waste capacity, prevent animal access, and optimise municipal collection intervals for India's commercial waste challenge.",
-    tags: ["Mechanical Design", "Product Design", "Cost Engineering"],
-    category: "Product Design",
-    stats: [
-      { label: "Capacity Increase", value: "2\u00d7" },
-      { label: "Max Compaction Force", value: "30kN" },
-      { label: "Estimated Unit Cost", value: "\u20b973,588" },
-    ],
-    href: "/projects/smart_bin_dashboard.html",
-  },
-  {
     id: "tata-neu-teardown",
     title: "Tata Neu Super App Teardown",
     subtitle: "Product Design Challenge \u00b7 ProductSpace",
@@ -338,20 +233,5 @@ export const projects: Project[] = [
       { label: "Reviews Analysed", value: "1,300+" },
     ],
     href: "/projects/tata_neu_dashboard.html",
-  },
-  {
-    id: "passive-tmd",
-    title: "Passive TMD for Trailer Sway Mitigation",
-    subtitle: "General Championship \u00b7 Hardware Modelling 2025",
-    description:
-      "A purely mechanical, zero-power tuned mass damper that counteracts trailer sway oscillations at inception, before they escalate into loss of control.",
-    tags: ["Tuned Mass Damper", "Vehicle Dynamics", "Mechanical Design"],
-    category: "Mechanical Design",
-    stats: [
-      { label: "Response Time", value: "<0.1s" },
-      { label: "Sway Reduction", value: "50-60%" },
-      { label: "Power Required", value: "0W" },
-    ],
-    href: "/projects/tmd_dashboard.html",
   },
 ]
