@@ -2,16 +2,17 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import type { Project } from "@/lib/projects"
+import { CATEGORY_ORDER, type Project } from "@/lib/projects"
 
 const DEFAULT_VISIBLE_COUNT = 6
 
 export function ProjectsShowcase({ projects }: { projects: Project[] }) {
-  const categories = ["All", ...Array.from(new Set(projects.map((p) => p.category)))]
+  const used = new Set(projects.flatMap((p) => p.categories))
+  const categories = ["All", ...CATEGORY_ORDER.filter((c) => used.has(c))]
   const [active, setActive] = useState("All")
   const [expanded, setExpanded] = useState(false)
 
-  const filtered = active === "All" ? projects : projects.filter((p) => p.category === active)
+  const filtered = active === "All" ? projects : projects.filter((p) => p.categories.includes(active))
   const visible = expanded ? filtered : filtered.slice(0, DEFAULT_VISIBLE_COUNT)
   const hasMore = filtered.length > DEFAULT_VISIBLE_COUNT
 
@@ -50,12 +51,17 @@ export function ProjectsShowcase({ projects }: { projects: Project[] }) {
             <span className="absolute top-6 right-6 text-fore3">
               &#x2197;
             </span>
-            <span
-              className="font-mono uppercase inline-block rounded-full mb-4 text-teal-dark bg-teal-soft border border-teal-mid"
-              style={{ fontSize: "10px", padding: "3px 10px", letterSpacing: "0.06em" }}
-            >
-              {p.category}
-            </span>
+            <div className="flex flex-wrap gap-2 mb-4 pr-8">
+              {p.categories.map((c) => (
+                <span
+                  key={c}
+                  className="font-mono uppercase inline-block rounded-full text-teal-dark bg-teal-soft border border-teal-mid"
+                  style={{ fontSize: "10px", padding: "3px 10px", letterSpacing: "0.06em" }}
+                >
+                  {c}
+                </span>
+              ))}
+            </div>
             <h3 className="font-serif font-normal mb-1 leading-snug text-foreground" style={{ fontSize: "1.2rem" }}>
               {p.title}
             </h3>
