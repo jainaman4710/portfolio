@@ -1188,7 +1188,7 @@ new Chart(document.getElementById('sentimentDonut').getContext('2d'), {
     labels:['Negative (46.7%)','Positive (30.8%)','Neutral (22.5%)'],
     datasets:[{data:[825,544,399],backgroundColor:['#FF1F6D','#22C55E','#D1D5DB'],borderWidth:0,hoverOffset:8}]
   },
-  options:{responsive:true,maintainAspectRatio:false,cutout:'72%',plugins:{legend:{position:'bottom',labels:{font:{family: ''Geist', ui-sans-serif, system-ui, sans-serif',size:12},padding:16,boxWidth:12}}}}
+  options:{responsive:true,maintainAspectRatio:false,cutout:'72%',plugins:{legend:{position:'bottom',labels:{font:{family: "'Geist', ui-sans-serif, system-ui, sans-serif",size:12},padding:16,boxWidth:12}}}}
 });
 
 // THEME BAR
@@ -1207,8 +1207,8 @@ new Chart(document.getElementById('themeBar').getContext('2d'), {
     responsive:true,maintainAspectRatio:false,
     plugins:{legend:{display:false}},
     scales:{
-      x:{grid:{display:false},ticks:{font:{family: ''Geist', ui-sans-serif, system-ui, sans-serif',size:11}}},
-      y:{grid:{color:'#F5EEF1'},ticks:{font:{family: ''Geist', ui-sans-serif, system-ui, sans-serif',size:11}}}
+      x:{grid:{display:false},ticks:{font:{family: "'Geist', ui-sans-serif, system-ui, sans-serif",size:11}}},
+      y:{grid:{color:'#F5EEF1'},ticks:{font:{family: "'Geist', ui-sans-serif, system-ui, sans-serif",size:11}}}
     }
   }
 });
@@ -1225,10 +1225,10 @@ new Chart(document.getElementById('monthlyLine').getContext('2d'), {
   },
   options:{
     responsive:true,maintainAspectRatio:false,
-    plugins:{legend:{position:'top',labels:{font:{family: ''Geist', ui-sans-serif, system-ui, sans-serif',size:12},boxWidth:12}},tooltip:{callbacks:{label:ctx=>` ${ctx.dataset.label}: ${ctx.parsed.y}%`}}},
+    plugins:{legend:{position:'top',labels:{font:{family: "'Geist', ui-sans-serif, system-ui, sans-serif",size:12},boxWidth:12}},tooltip:{callbacks:{label:ctx=>` ${ctx.dataset.label}: ${ctx.parsed.y}%`}}},
     scales:{
-      x:{grid:{display:false},ticks:{font:{family: ''Geist', ui-sans-serif, system-ui, sans-serif',size:11}}},
-      y:{max:80,min:0,grid:{color:'#F5EEF1'},ticks:{font:{family: ''Geist', ui-sans-serif, system-ui, sans-serif',size:11},callback:v=>v+'%'}}
+      x:{grid:{display:false},ticks:{font:{family: "'Geist', ui-sans-serif, system-ui, sans-serif",size:11}}},
+      y:{max:80,min:0,grid:{color:'#F5EEF1'},ticks:{font:{family: "'Geist', ui-sans-serif, system-ui, sans-serif",size:11},callback:v=>v+'%'}}
     }
   }
 });

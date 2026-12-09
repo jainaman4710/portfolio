@@ -1104,7 +1104,7 @@ function drawROC() {
 
   // axes labels
   ctx.fillStyle = '#64748b';
-  ctx.font = '10px 'Geist', ui-sans-serif, system-ui, sans-serif';
+  ctx.font = "10px 'Geist', ui-sans-serif, system-ui, sans-serif";
   ctx.textAlign = 'center';
   [0, 0.2, 0.4, 0.6, 0.8, 1.0].forEach(v => {
     const [cx] = toCanvas(v, 0);
@@ -1118,7 +1118,7 @@ function drawROC() {
 
   ctx.fillStyle = '#94a3b8';
   ctx.textAlign = 'center';
-  ctx.font = '11px 'Geist', ui-sans-serif, system-ui, sans-serif';
+  ctx.font = "11px 'Geist', ui-sans-serif, system-ui, sans-serif";
   ctx.fillText('False Positive Rate (FPR)', W/2, H-2);
   ctx.save(); ctx.translate(10, H/2); ctx.rotate(-Math.PI/2);
   ctx.fillText('True Positive Rate (TPR)', 0, 0);
@@ -1130,7 +1130,7 @@ function drawROC() {
     ctx.fillStyle = m.color;
     ctx.fillRect(PAD+10, ly-7, 14, 3);
     ctx.fillStyle = '#e2e8f0';
-    ctx.font = '10px 'Geist Mono', ui-monospace, 'Courier New', monospace';
+    ctx.font = "10px 'Geist Mono', ui-monospace, 'Courier New', monospace";
     ctx.textAlign = 'left';
     ctx.fillText(`${m.label}  AUC=${m.auc}`, PAD+30, ly);
     ly += 16;

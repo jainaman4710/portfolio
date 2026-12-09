@@ -815,9 +815,9 @@ new Chart('maeDeltaChart',{type:'bar',data:{labels:['vs Lin. Reg','vs Random For
       const bx=Math.min(n.x+n.r+10,W-pw-8),by=Math.max(8,Math.min(n.y-ph/2,H-ph-8));
       ctx.fillStyle='rgba(10,20,40,0.96)';ctx.strokeStyle='rgba(46,117,182,0.9)';ctx.lineWidth=1.5;
       ctx.beginPath();ctx.roundRect(bx,by,pw,ph,6);ctx.fill();ctx.stroke();
-      ctx.fillStyle='#fff';ctx.font='bold 10px 'Geist', ui-sans-serif, system-ui, sans-serif';ctx.textAlign='left';ctx.textBaseline='top';
+      ctx.fillStyle='#fff';ctx.font="bold 10px 'Geist', ui-sans-serif, system-ui, sans-serif";ctx.textAlign='left';ctx.textBaseline='top';
       ctx.fillText(lines[0],bx+9,by+7);
-      ctx.fillStyle='rgba(200,215,230,0.85)';ctx.font='9.5px 'Geist', ui-sans-serif, system-ui, sans-serif';
+      ctx.fillStyle='rgba(200,215,230,0.85)';ctx.font="9.5px 'Geist', ui-sans-serif, system-ui, sans-serif";
       lines.slice(1).forEach((l,k)=>ctx.fillText(l,bx+9,by+23+k*15));
     }
   }
