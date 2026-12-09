@@ -1,12 +1,7 @@
 import Image from "next/image"
-import {
-  StressStrainCurve,
-  NeuralNetworkDiagram,
-} from "@/components/icons"
 import { Header } from "@/components/header"
 import { ProjectsShowcase } from "@/components/projects-showcase"
 import { projects } from "@/lib/projects"
-import { Footer } from "@/components/footer"
 
 export default function Home() {
   return (
@@ -17,30 +12,11 @@ export default function Home() {
       {/* ── HERO ── */}
       <section
         id="home"
-        className="relative flex items-center overflow-hidden min-h-[75vh]"
+        className="flex items-center min-h-[75vh]"
         style={{ paddingTop: "60px" }}
       >
-        {/* dot grid */}
-        <div
-          className="absolute inset-0 z-0 pointer-events-none bg-[length:28px_28px]"
-          style={{
-            backgroundImage: "radial-gradient(circle, var(--border) 1px, transparent 1px)",
-            opacity: 0.5,
-          }}
-        />
-
-        {/* bg diagrams */}
-        <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-          <div className="absolute" style={{ left: "-20px", bottom: "0", opacity: 0.10 }}>
-            <StressStrainCurve className="h-[240px] w-[320px] text-primary" />
-          </div>
-          <div className="absolute hidden lg:block" style={{ right: "-10px", bottom: "0", opacity: 0.08 }}>
-            <NeuralNetworkDiagram className="h-[240px] w-[320px] text-primary" />
-          </div>
-        </div>
-
         {/* content */}
-        <div className="relative z-10 w-full px-6 md:px-12 py-24 grid grid-cols-1 lg:grid-cols-[5fr_7fr] gap-6 lg:gap-12 items-start">
+        <div className="w-full px-6 md:px-12 py-24 grid grid-cols-1 lg:grid-cols-[5fr_7fr] gap-6 lg:gap-12 items-start">
           <div>
             <h1 className="t-name mb-2 text-foreground">Aman Tater</h1>
             <p className="t-meta mb-6">Mechanical Engineering &middot; IIT Kharagpur</p>
@@ -185,8 +161,6 @@ export default function Home() {
         </div>
       </section>
       </main>
-
-      <Footer />
     </div>
   )
 }
