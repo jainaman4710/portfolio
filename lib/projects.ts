@@ -11,13 +11,13 @@ export interface Project {
 
 export const CATEGORY_ORDER = [
   "Research",
-  "Product Management",
-  "Business Analytics",
-  "Product Development",
-  "Market Research",
+  "Product management",
+  "Business analytics",
+  "Product development",
+  "Market research",
   "ML/DL",
-  "Business Strategy",
-  "SQL Analytics",
+  "Business strategy",
+  "SQL analytics",
 ]
 
 export const projects: Project[] = [
@@ -28,11 +28,11 @@ export const projects: Project[] = [
     description:
       "A mixed-methods investigation into why enterprise VR adoption accelerates at 24-34% CAGR while consumer headset shipments contract, combining survey analysis, cross-technology case studies, and producer strategy analysis.",
     tags: ["Market Analysis", "B2B vs B2C", "Trend Analysis", "Research"],
-    categories: ["Research", "Market Research"],
+    categories: ["Research", "Market research"],
     stats: [
       { label: "Enterprise CAGR", value: "24-34%" },
-      { label: "Consumer Trend", value: "Contracting" },
-      { label: "Project Type", value: "BTP" },
+      { label: "Consumer trend", value: "Contracting" },
+      { label: "Project type", value: "BTP" },
     ],
     href: "/projects/vr_adoption_btp.html",
   },
@@ -43,10 +43,10 @@ export const projects: Project[] = [
     description:
       "A data-driven investigation into booking behavior, cancellation patterns, and dynamic pricing across a 25-property hotel chain, identifying and quantifying revenue leakage opportunities.",
     tags: ["Revenue Analytics", "Python", "Dynamic Pricing", "EDA"],
-    categories: ["Business Analytics"],
+    categories: ["Business analytics"],
     stats: [
       { label: "Transactions", value: "134,590" },
-      { label: "Revenue Uplift", value: "+20.86%" },
+      { label: "Revenue uplift", value: "+20.86%" },
       { label: "Properties", value: "25" },
     ],
     href: "/projects/hospitality_revenue_report.html",
@@ -58,11 +58,11 @@ export const projects: Project[] = [
     description:
       "A loyalty scoring model, a set of SQL views and a Power BI founder dashboard built on 3,900 retail customers, showing who the best customers are and where promotions can be pulled back safely.",
     tags: ["Python", "SQL Server", "Power BI", "Feature Engineering"],
-    categories: ["Business Analytics", "SQL Analytics"],
+    categories: ["Business analytics", "SQL analytics"],
     stats: [
       { label: "Customers", value: "3,900" },
-      { label: "SQL Views", value: "15" },
-      { label: "Dashboard Pages", value: "5" },
+      { label: "SQL views", value: "15" },
+      { label: "Dashboard pages", value: "5" },
     ],
     href: "/projects/customer_loyalty_portfolio.html",
   },
@@ -73,11 +73,11 @@ export const projects: Project[] = [
     description:
       "Two seasons of ball-by-ball data turned into seven independent ways to look at a player, with all logic in SQL views and a live dashboard, and deliberately no single blended rating.",
     tags: ["SQL", "Postgres", "Evidence.dev", "Dashboard Design"],
-    categories: ["SQL Analytics", "Product Development"],
+    categories: ["SQL analytics", "Product development"],
     stats: [
       { label: "Deliveries", value: "34,812" },
-      { label: "Evaluation Axes", value: "7" },
-      { label: "SQL Views", value: "24" },
+      { label: "Evaluation axes", value: "7" },
+      { label: "SQL views", value: "24" },
     ],
     href: "/projects/ipl_player_analysis.html",
   },
@@ -91,7 +91,7 @@ export const projects: Project[] = [
     categories: ["ML/DL"],
     stats: [
       { label: "Accuracy", value: "74.2%" },
-      { label: "Training Samples", value: "30K" },
+      { label: "Training samples", value: "30K" },
       { label: "Inference", value: "<100ms" },
     ],
     href: "/projects/autoencoder_report.html",
@@ -105,9 +105,9 @@ export const projects: Project[] = [
     tags: ["GNN", "Graph Attention", "Logistics", "Python"],
     categories: ["ML/DL"],
     stats: [
-      { label: "MAE Improvement", value: "38.96%" },
-      { label: "Hit Rate @15%", value: "52.57%" },
-      { label: "Network Facilities", value: "1,639" },
+      { label: "MAE improvement", value: "38.96%" },
+      { label: "Hit rate @15%", value: "52.57%" },
+      { label: "Network facilities", value: "1,639" },
     ],
     href: "/projects/GNN_ETA_prediction.html",
   },
@@ -118,11 +118,11 @@ export const projects: Project[] = [
     description:
       "A Chrome extension that audits a rough prompt, fixes only what the audit finds, checks its own work, and asks before writing anything back into ChatGPT, Gemini or Claude, backed by a hand-labelled evaluation.",
     tags: ["Chrome Extension", "Gemini API", "Python", "Evaluation"],
-    categories: ["Product Management", "Product Development"],
+    categories: ["Product management", "Product development"],
     stats: [
-      { label: "Audit Accuracy", value: "92.1%" },
-      { label: "Labelled Prompts", value: "832" },
-      { label: "Evaluation Runs", value: "9" },
+      { label: "Audit accuracy", value: "92.1%" },
+      { label: "Labelled prompts", value: "832" },
+      { label: "Evaluation runs", value: "9" },
     ],
     href: "/projects/promptassist_case_study.html",
   },
@@ -133,9 +133,9 @@ export const projects: Project[] = [
     description:
       "A 3-year D2C growth strategy for a mid-premium fragrance brand, moving from discount-driven acquisition toward durable brand equity, defensible pricing, and LTV-compounding retention in India's fastest-growing fragrance segment.",
     tags: ["D2C Strategy", "Brand Equity", "LTV:CAC", "GTM"],
-    categories: ["Business Strategy"],
+    categories: ["Business strategy"],
     stats: [
-      { label: "Perfume Market (India)", value: "$1.25B" },
+      { label: "Perfume market (India)", value: "$1.25B" },
       { label: "Mid-Premium CAGR", value: "18-20%" },
       { label: "Target LTV:CAC", value: "3.85:1" },
     ],
@@ -150,9 +150,9 @@ export const projects: Project[] = [
     tags: ["Classification", "SMOTE", "scikit-learn", "EDA"],
     categories: ["ML/DL"],
     stats: [
-      { label: "Raw Transactions", value: "555K" },
+      { label: "Raw transactions", value: "555K" },
       { label: "Period", value: "2019-2020" },
-      { label: "Models Compared", value: "4" },
+      { label: "Models compared", value: "4" },
     ],
     href: "/projects/credit_card_fraud_dashboard.html",
   },
@@ -163,11 +163,11 @@ export const projects: Project[] = [
     description:
       "A full-stack data science case study for an Ontario-based e-commerce firm spanning EDA of 1.65M order records, KPI architecture, Ridge Regression with hypothesis testing, and gradient-ascent budget optimisation across 9 marketing channels.",
     tags: ["Ridge Regression", "Budget Optimisation", "Hypothesis Testing", "KPI Design"],
-    categories: ["Business Analytics"],
+    categories: ["Business analytics"],
     stats: [
       { label: "Ridge R\u00b2", value: "0.968" },
       { label: "Optimised ROI", value: "+128%" },
-      { label: "Order Records", value: "1.65M" },
+      { label: "Order records", value: "1.65M" },
     ],
     href: "/projects/electromart_dashboard.html",
   },
@@ -178,10 +178,10 @@ export const projects: Project[] = [
     description:
       "A deep-dive into the environmental, social, and governance challenges embedded in the global electronics supply chain, tracing an iPhone 13's supply network across 50+ countries and proposing policy, tech, and operational solutions.",
     tags: ["ESG", "Supply Chain", "Sustainability", "Policy"],
-    categories: ["Research", "Business Strategy"],
+    categories: ["Research", "Business strategy"],
     stats: [
-      { label: "Forced Labour (2022)", value: "28Mn people" },
-      { label: "Emissions from Semis", value: "37%" },
+      { label: "Forced labour (2022)", value: "28Mn people" },
+      { label: "Emissions from semis", value: "37%" },
       { label: "CO2 per iPhone", value: "64kg" },
     ],
     href: "/projects/ethical_supply_chain_dashboard.html",
@@ -193,11 +193,11 @@ export const projects: Project[] = [
     description:
       "A strategy to improve user engagement and stickiness for India's largest fitness network, using mobile technology to strengthen retention, personalisation, and community features.",
     tags: ["Retention Strategy", "Personalisation", "Mobile", "GTM"],
-    categories: ["Product Management"],
+    categories: ["Product management"],
     stats: [
       { label: "Downloads", value: "6M+" },
-      { label: "Gym Partners", value: "8,100+" },
-      { label: "Annual Revenue FY23", value: "\u20b929Cr" },
+      { label: "Gym partners", value: "8,100+" },
+      { label: "Annual revenue FY23", value: "\u20b929Cr" },
     ],
     href: "/projects/fitpass_dashboard.html",
   },
@@ -208,10 +208,10 @@ export const projects: Project[] = [
     description:
       "A product roadmap for a language-learning app targeting Indian students headed abroad and domestic learners bridging the English communication gap, taking the product from vision to MVP in 90 days.",
     tags: ["Product Roadmap", "MVP Planning", "Competitive Analysis"],
-    categories: ["Product Management"],
+    categories: ["Product management"],
     stats: [
-      { label: "Launch Languages", value: "2" },
-      { label: "Competitors Analysed", value: "4" },
+      { label: "Launch languages", value: "2" },
+      { label: "Competitors analysed", value: "4" },
       { label: "Days to MVP", value: "90" },
     ],
     href: "/projects/linguafly-casestudy.html",
@@ -223,10 +223,10 @@ export const projects: Project[] = [
     description:
       "A product concept addressing the disappearance of idle, unstructured time in an always-on digital environment, and its cost to creativity and deep thought.",
     tags: ["Product Concept", "Behavioural Design"],
-    categories: ["Product Development"],
+    categories: ["Product development"],
     stats: [
-      { label: "Daily Screen Time", value: "400 min" },
-      { label: "Social Media Time", value: "151 min" },
+      { label: "Daily screen time", value: "400 min" },
+      { label: "Social media time", value: "151 min" },
     ],
     href: "/projects/mirage_dashboard.html",
   },
@@ -237,11 +237,11 @@ export const projects: Project[] = [
     description:
       "A root-cause analysis of Nykaa's user retention problem, built on 1,768 analysed Play Store reviews, identifying three structural drivers of churn across onboarding, loyalty design, and app engagement.",
     tags: ["Product Teardown", "Root Cause Analysis", "Retention"],
-    categories: ["Product Management", "Market Research"],
+    categories: ["Product management", "Market research"],
     stats: [
-      { label: "Market Share", value: "30%" },
-      { label: "Monthly Active Users", value: "35M" },
-      { label: "Reviews Analysed", value: "1,768" },
+      { label: "Market share", value: "30%" },
+      { label: "Monthly active users", value: "35M" },
+      { label: "Reviews analysed", value: "1,768" },
     ],
     href: "/projects/nykaa_dashboard.html",
   },
@@ -252,11 +252,11 @@ export const projects: Project[] = [
     description:
       "A full product analysis of Tata Neu's Daily grocery category and homepage UX, grounded in a 38-person primary survey and 1,300+ Play Store reviews, proposing fixes for discoverability, checkout, and personalisation failures.",
     tags: ["Product Teardown", "UX Research", "Competitive Analysis"],
-    categories: ["Product Management", "Market Research"],
+    categories: ["Product management", "Market research"],
     stats: [
-      { label: "NeuPass Members", value: "75M" },
-      { label: "Super-App Market Share", value: "2%" },
-      { label: "Reviews Analysed", value: "1,300+" },
+      { label: "NeuPass members", value: "75M" },
+      { label: "Super-App market share", value: "2%" },
+      { label: "Reviews analysed", value: "1,300+" },
     ],
     href: "/projects/tata_neu_dashboard.html",
   },
