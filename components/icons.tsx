@@ -22,18 +22,6 @@ export function LinkedinIcon({ className = "" }: { className?: string }) {
   )
 }
 
-export function GearIcon({ className = "" }: { className?: string }) {
-  return (
-    <svg aria-hidden="true"
-      viewBox="0 0 100 100"
-      className={className}
-      fill="currentColor"
-    >
-      <path d="M50 35a15 15 0 1 0 0 30 15 15 0 0 0 0-30zm0 25a10 10 0 1 1 0-20 10 10 0 0 1 0 20z" />
-      <path d="M90 42h-5.7c-.8-3.2-2-6.2-3.6-9l4-4a5 5 0 0 0 0-7.1l-5.6-5.6a5 5 0 0 0-7.1 0l-4 4c-2.8-1.6-5.8-2.8-9-3.6V11a5 5 0 0 0-5-5h-8a5 5 0 0 0-5 5v5.7c-3.2.8-6.2 2-9 3.6l-4-4a5 5 0 0 0-7.1 0l-5.6 5.6a5 5 0 0 0 0 7.1l4 4c-1.6 2.8-2.8 5.8-3.6 9H10a5 5 0 0 0-5 5v8a5 5 0 0 0 5 5h5.7c.8 3.2 2 6.2 3.6 9l-4 4a5 5 0 0 0 0 7.1l5.6 5.6a5 5 0 0 0 7.1 0l4-4c2.8 1.6 5.8 2.8 9 3.6V90a5 5 0 0 0 5 5h8a5 5 0 0 0 5-5v-5.7c3.2-.8 6.2-2 9-3.6l4 4a5 5 0 0 0 7.1 0l5.6-5.6a5 5 0 0 0 0-7.1l-4-4c1.6-2.8 2.8-5.8 3.6-9H90a5 5 0 0 0 5-5v-8a5 5 0 0 0-5-5z" />
-    </svg>
-  )
-}
 
 // Stress-Strain Curve (Mechanical Engineering)
 export function StressStrainCurve({ className = "", style }: { className?: string; style?: CSSProperties }) {
@@ -250,4 +238,3 @@ export function ProductRoadmapDiagram({ className = "", style }: { className?: s
     </svg>
   )
 }
-

@@ -1,0 +1,9 @@
+/* "Back to portfolio" link added to every project page. Colours follow the portfolio style guide. */
+.pf-back{position:fixed;left:16px;bottom:16px;z-index:2147483000;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:44px;box-sizing:border-box;
+  padding:8px 16px;border:1px solid #EBD5DA;border-radius:6px;background:#FFF9FA;color:#1E4E9C;
+  font:400 14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-decoration:none;
+  letter-spacing:0;text-transform:none}
+.pf-back:hover{color:#163C7A;border-color:#1E4E9C}
+.pf-back:focus-visible{outline:2px solid #1E4E9C;outline-offset:2px}
+@media (max-width:600px){.pf-back{left:12px;bottom:12px;padding:8px 12px}.pf-back-t{display:none}}
+@media print{.pf-back{display:none}}

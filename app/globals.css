@@ -55,6 +55,12 @@
   --color-fore2: var(--fore2);
   --color-fore3: var(--fore3);
   --color-amber: var(--amber);
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-text-soft: var(--text-soft);
+  --color-blue: var(--blue);
+  --color-blue-hover: var(--blue-hover);
+  --color-line: var(--line);
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -65,108 +71,70 @@
 }
 
 :root {
-  /* Background — unchanged pink-white */
-  --background: #FFF5F7;
-  --foreground: #1a1a2e;
-  --card: #ffffff;
-  --card-foreground: #1a1a2e;
-  --popover: #ffffff;
-  --popover-foreground: #1a1a2e;
+  /* Portfolio style guide: the only interface colours */
+  --page: #FBEFF1;
+  --surface: #FFF9FA;
+  --text: #232A3B;
+  --text-soft: #555B6E;
+  --blue: #1E4E9C;
+  --blue-hover: #163C7A;
+  --line: #EBD5DA;
+  --font: "Inter", system-ui, sans-serif;
 
-  /* Primary → indigo (hero, nav, footer, contact) */
-  --primary: #5C6BC0;
+  /* shadcn / Tailwind roles mapped onto the palette */
+  --background: var(--page);
+  --foreground: var(--text);
+  --card: var(--surface);
+  --card-foreground: var(--text);
+  --popover: var(--surface);
+  --popover-foreground: var(--text);
+  --primary: var(--blue);
   --primary-foreground: #ffffff;
-
-  /* Secondary → light pink (about/skills section bg) */
-  --secondary: #FCE4EC;
-  --secondary-foreground: #1a1a2e;
-
-  --muted: #F8BBD9;
-  --muted-foreground: #6b5b6e;
-
-  /* Accent → indigo soft (badges, pills) */
-  --accent: #E8EAF6;
-  --accent-foreground: #303F9F;
-
-  --destructive: #ef4444;
-  --border: #F8BBD9;
-  --input: #FCE4EC;
-  --ring: #5C6BC0;
+  --secondary: var(--page);
+  --secondary-foreground: var(--text);
+  --muted: var(--page);
+  --muted-foreground: var(--text-soft);
+  --accent: var(--surface);
+  --accent-foreground: var(--blue);
+  --destructive: var(--text);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--blue);
   --radius: 0.75rem;
 
-  /* Chart colors — teal/purple/amber kept, pink replaced with indigo */
-  --chart-1: #5C6BC0;
-  --chart-2: #00BCD4;
-  --chart-3: #9C27B0;
-  --chart-4: #FF9800;
-  --chart-5: #4CAF50;
+  --chart-1: var(--blue);
+  --chart-2: var(--text);
+  --chart-3: var(--text-soft);
+  --chart-4: var(--line);
+  --chart-5: var(--blue-hover);
 
-  /* Custom tokens used across components */
-  --indigo:       #303F9F;
-  --indigo-mid:   #5C6BC0;
-  --indigo-soft:  #E8EAF6;
-  --indigo-dark:  #1A237E;
-  --teal:         #00BCD4;
-  --teal-soft:    #E0F7FA;
-  --teal-mid:     #80DEEA;
-  --teal-dark:    #006064;
-  --purple:       #9C27B0;
-  --purple-soft:  #F3E5F5;
-  --purple-mid:   #CE93D8;
-  --pink:         #C2185B;
-  --pink-soft:    #FCE4EC;
-  --indigo-border: #9FA8DA;
-  --fore2:        #6b5b6e;
-  --fore3:        #b0a0b4;
+  /* Legacy token names used by components, now resolving to the palette */
+  --indigo: var(--blue);
+  --indigo-mid: var(--blue);
+  --indigo-soft: var(--surface);
+  --indigo-dark: var(--blue-hover);
+  --indigo-border: var(--blue);
+  --teal: var(--text-soft);
+  --teal-soft: var(--surface);
+  --teal-mid: var(--blue);
+  --teal-dark: var(--blue);
+  --purple: var(--blue);
+  --purple-soft: var(--surface);
+  --purple-mid: var(--blue);
+  --pink: var(--blue);
+  --pink-soft: var(--surface);
+  --amber: var(--text-soft);
+  --fore2: var(--text-soft);
+  --fore3: var(--text-soft);
 
-  /* Sidebar — indigo toned */
-  --sidebar: #FFF5F7;
-  --sidebar-foreground: #1a1a2e;
-  --sidebar-primary: #5C6BC0;
+  --sidebar: var(--page);
+  --sidebar-foreground: var(--text);
+  --sidebar-primary: var(--blue);
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #E8EAF6;
-  --sidebar-accent-foreground: #303F9F;
-  --sidebar-border: #F8BBD9;
-  --sidebar-ring: #5C6BC0;
-}
-
-.dark {
-  --background: #1a1a2e;
-  --foreground: #FFF5F7;
-  --card: #16213e;
-  --card-foreground: #FFF5F7;
-  --popover: #16213e;
-  --popover-foreground: #FFF5F7;
-  --primary: #F48FB1;
-  --primary-foreground: #1a1a2e;
-  --secondary: #880E4F;
-  --secondary-foreground: #FFF5F7;
-  --muted: #2d2d44;
-  --muted-foreground: #F8BBD9;
-  --accent: #E91E63;
-  --accent-foreground: #FFF5F7;
-  --destructive: #ef4444;
-  --border: #3d3d5c;
-  --input: #2d2d44;
-  --ring: #F48FB1;
-  --chart-1: #F48FB1;
-  --chart-2: #4DD0E1;
-  --chart-3: #CE93D8;
-  --chart-4: #FFB74D;
-  --chart-5: #81C784;
-  --pink: #F48FB1;
-  --pink-soft: #880E4F;
-  --teal: #4DD0E1;
-  --purple: #CE93D8;
-  --amber: #FFB74D;
-  --sidebar: #16213e;
-  --sidebar-foreground: #FFF5F7;
-  --sidebar-primary: #F48FB1;
-  --sidebar-primary-foreground: #1a1a2e;
-  --sidebar-accent: #880E4F;
-  --sidebar-accent-foreground: #FFF5F7;
-  --sidebar-border: #3d3d5c;
-  --sidebar-ring: #F48FB1;
+  --sidebar-accent: var(--surface);
+  --sidebar-accent-foreground: var(--blue);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--blue);
 }
 
 @layer base {
@@ -178,5 +146,10 @@
   }
   html {
     @apply font-sans;
+  }
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
   }
 }

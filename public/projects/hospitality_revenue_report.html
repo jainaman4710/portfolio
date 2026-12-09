@@ -150,11 +150,11 @@
     .hero-stats{flex-wrap:wrap;gap:1.5rem;}
   }
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="/vendor/portfolio-back.css">
 </head>
 <body>
+<a class="pf-back" href="/#projects" aria-label="Back to portfolio"><span aria-hidden="true">&larr;</span><span class="pf-back-t">Portfolio</span></a>
 <div id="progress-bar"></div>
 <nav>
   <div class="nav-brand">RevOpt · Hospitality</div>
@@ -555,7 +555,7 @@
   <p style="margin-top:0.4rem;">Analysis based on 134,590 booking transactions across 25 properties · Tools: Python, pandas, matplotlib, seaborn</p>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+<script  src="/vendor/chart/chart-4.4.0.umd.js"></script>
 <script>
 window.addEventListener('scroll', () => {
   const p = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;

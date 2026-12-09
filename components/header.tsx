@@ -22,7 +22,7 @@ export function Header() {
       <div className="flex h-[60px] items-center justify-between px-4 sm:px-10">
         <Link
           href="/"
-          className="font-serif font-semibold no-underline text-indigo-dark"
+          className="font-serif font-semibold no-underline text-foreground"
           style={{ fontSize: "1.15rem" }}
           onClick={() => setIsMenuOpen(false)}
         >
@@ -34,7 +34,7 @@ export function Header() {
             <Link
               key={label}
               href={href}
-              className="no-underline transition-colors text-fore2"
+              className="no-underline transition-colors text-primary hover:text-blue-hover"
               style={{ fontSize: "13px", letterSpacing: "0.03em" }}
             >
               {label}
@@ -48,7 +48,7 @@ export function Header() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
-            className="transition-colors text-fore3"
+            className="transition-colors text-primary hover:text-blue-hover"
           >
             <LinkedinIcon className="h-4 w-4" />
           </a>
@@ -57,7 +57,7 @@ export function Header() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
-            className="transition-colors text-fore3"
+            className="transition-colors text-primary hover:text-blue-hover"
           >
             <GithubIcon className="h-4 w-4" />
           </a>
@@ -65,7 +65,7 @@ export function Header() {
             href="https://mail.google.com/mail/?view=cm&fs=1&to=amantater026@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono no-underline transition-colors hidden md:inline text-fore3"
+            className="font-mono no-underline transition-colors hidden md:inline text-primary hover:text-blue-hover"
             style={{ fontSize: "12px" }}
           >
             amantater026@gmail.com
@@ -74,7 +74,7 @@ export function Header() {
           {/* Mobile menu toggle — only shown below the `sm` breakpoint */}
           <button
             type="button"
-            className="flex items-center justify-center sm:hidden text-indigo"
+            className="flex items-center justify-center sm:hidden text-primary"
             aria-label={isMenuOpen ? "Close menu" : "Open menu"}
             aria-expanded={isMenuOpen}
             aria-controls="mobile-nav"
@@ -110,7 +110,7 @@ export function Header() {
               key={label}
               href={href}
               onClick={() => setIsMenuOpen(false)}
-              className="no-underline text-fore2 border-b border-border"
+              className="no-underline text-primary border-b border-border"
               style={{ fontSize: "14px", padding: "14px 20px" }}
             >
               {label}

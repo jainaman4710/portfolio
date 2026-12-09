@@ -189,11 +189,11 @@
   @media(max-width:700px){.nav-links{display:none}.hero{padding:3rem 1.2rem 2rem}
     .section{padding:2rem 1.2rem}.rh-big{font-size:3.5rem}.bar-lbl{min-width:90px;font-size:.68rem}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="/vendor/portfolio-back.css">
 </head>
 <body>
+<a class="pf-back" href="/#projects" aria-label="Back to portfolio"><span aria-hidden="true">&larr;</span><span class="pf-back-t">Portfolio</span></a>
 
 <!-- NAV -->
 <nav>
@@ -933,7 +933,7 @@
 </footer>
 
 <!-- ════ SCRIPTS ════ -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+<script  src="/vendor/chart/chart-4.4.0.umd.js"></script>
 <script>
 // ── Scroll Fade-in ──
 const obs = new IntersectionObserver(entries => {

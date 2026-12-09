@@ -7,7 +7,7 @@ import {
 import { Header } from "@/components/header"
 import { ProjectsShowcase } from "@/components/projects-showcase"
 import { projects } from "@/lib/projects"
-import { GithubIcon, LinkedinIcon } from "@/components/icons"
+import { Footer } from "@/components/footer"
 
 export default function Home() {
   const skills = [
@@ -41,16 +41,16 @@ export default function Home() {
         {/* bg diagrams */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
           <div className="absolute" style={{ left: "-20px", top: "80px", opacity: 0.10 }}>
-            <StressStrainCurve className="h-[420px] w-[520px] text-indigo" />
+            <StressStrainCurve className="h-[420px] w-[520px] text-primary" />
           </div>
           <div className="absolute" style={{ right: "-10px", top: "180px", opacity: 0.08 }}>
-            <NeuralNetworkDiagram className="h-[300px] w-[400px] text-indigo" />
+            <NeuralNetworkDiagram className="h-[300px] w-[400px] text-primary" />
           </div>
           <div className="absolute" style={{ right: "60px", top: "55px", opacity: 0.07 }}>
-            <EulerLagrangeEquation className="h-[120px] w-[400px] text-indigo" />
+            <EulerLagrangeEquation className="h-[120px] w-[400px] text-primary" />
           </div>
           <div className="absolute" style={{ right: "-20px", bottom: "60px", opacity: 0.08 }}>
-            <ProductRoadmapDiagram className="h-[260px] w-[380px] text-indigo" />
+            <ProductRoadmapDiagram className="h-[260px] w-[380px] text-primary" />
           </div>
         </div>
 
@@ -60,7 +60,7 @@ export default function Home() {
             className="font-serif font-normal leading-none whitespace-normal sm:whitespace-nowrap mb-2"
             style={{ fontSize: "clamp(2.5rem, 9vw, 6.5rem)" }}
           >
-            Aman <em className="italic text-primary">Tater</em>
+            Aman <em className="italic">Tater</em>
           </h1>
           <p
             className="font-mono uppercase mb-7 text-fore3"
@@ -81,7 +81,7 @@ export default function Home() {
           </p>
           <a
             href="#"
-            className="inline-flex items-center gap-2 font-medium text-white rounded-full no-underline bg-primary"
+            className="inline-flex items-center gap-2 font-medium text-white rounded-full no-underline bg-primary hover:bg-blue-hover transition-colors"
             style={{ fontSize: "13px", padding: "11px 26px" }}
           >
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
@@ -97,7 +97,7 @@ export default function Home() {
 
       {/* ── PROJECTS ── */}
       <section id="projects" className="px-6 sm:px-12 md:px-16 lg:px-20 pb-20 bg-background" style={{ paddingTop: 0 }}>
-        <p className="font-mono uppercase mb-1 text-teal" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
+        <p className="font-mono uppercase mb-1 text-fore2" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
           Proof of Work
         </p>
         <h2 className="font-serif font-normal mb-10 text-foreground" style={{ fontSize: "clamp(1.9rem,2.8vw,2.6rem)" }}>
@@ -109,10 +109,10 @@ export default function Home() {
       {/* ── ABOUT ── */}
       <section
         id="about"
-        className="px-6 sm:px-12 md:px-16 lg:px-20 py-20 grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-10 lg:gap-16 items-start bg-secondary"
+        className="px-6 sm:px-12 md:px-16 lg:px-20 py-20 grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-10 lg:gap-16 items-start bg-secondary border-y border-border"
       >
         <div>
-          <p className="font-mono uppercase mb-1 text-teal" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
+          <p className="font-mono uppercase mb-1 text-fore2" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
             Background
           </p>
           <h2 className="font-serif font-normal mb-8 text-foreground" style={{ fontSize: "clamp(1.9rem,2.8vw,2.6rem)" }}>
@@ -124,7 +124,7 @@ export default function Home() {
               at IIT Kharagpur. My engineering foundation gives me a unique perspective on
               problem-solving, combining analytical rigour with systems thinking.
             </p>
-            <blockquote className="my-8 border-l-[3px] border-teal pl-5">
+            <blockquote className="my-8 border-l-[3px] border-border pl-5">
               <p className="font-serif italic text-foreground" style={{ fontSize: "1.05rem", lineHeight: "1.75" }}>
                 I enjoy working on ambiguous problems where data meets strategy: optimizing
                 marketing budgets, tearing down products to improve retention, or building
@@ -144,7 +144,7 @@ export default function Home() {
         <div className="lg:pt-[5.5rem]">
           <a
             href="#"
-            className="inline-flex items-center gap-2 font-medium rounded-full no-underline whitespace-nowrap text-indigo bg-accent border border-indigo-border"
+            className="inline-flex items-center gap-2 font-medium rounded-full no-underline whitespace-nowrap text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
             style={{ fontSize: "13px", padding: "11px 22px" }}
           >
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
@@ -160,7 +160,7 @@ export default function Home() {
 
       {/* ── EDUCATION ── */}
       <section id="education" className="px-6 sm:px-12 md:px-16 lg:px-20 py-20 bg-background">
-        <p className="font-mono uppercase mb-1 text-teal" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
+        <p className="font-mono uppercase mb-1 text-fore2" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
           Academic Background
         </p>
         <h2 className="font-serif font-normal mb-10 text-foreground" style={{ fontSize: "clamp(1.9rem,2.8vw,2.6rem)" }}>
@@ -171,7 +171,7 @@ export default function Home() {
           {/* Dual degree — full width */}
           <div className="sm:col-span-2 rounded-2xl p-8 bg-card border border-border">
             <span
-              className="font-mono uppercase inline-block rounded-full mb-4 text-indigo bg-accent border border-indigo-border"
+              className="font-mono uppercase inline-block rounded-full mb-4 text-primary border border-primary"
               style={{ fontSize: "10px", padding: "3px 10px", letterSpacing: "0.06em" }}
             >
               Integrated Dual Degree &middot; B.Tech + M.Tech
@@ -194,7 +194,7 @@ export default function Home() {
           {/* Class XII */}
           <div className="rounded-2xl p-8 bg-card border border-border">
             <span
-              className="font-mono uppercase inline-block rounded-full mb-4 text-indigo bg-accent border border-indigo-border"
+              className="font-mono uppercase inline-block rounded-full mb-4 text-primary border border-primary"
               style={{ fontSize: "10px", padding: "3px 10px", letterSpacing: "0.06em" }}
             >
               Class XII
@@ -209,7 +209,7 @@ export default function Home() {
           {/* Class X */}
           <div className="rounded-2xl p-8 bg-card border border-border">
             <span
-              className="font-mono uppercase inline-block rounded-full mb-4 text-indigo bg-accent border border-indigo-border"
+              className="font-mono uppercase inline-block rounded-full mb-4 text-primary border border-primary"
               style={{ fontSize: "10px", padding: "3px 10px", letterSpacing: "0.06em" }}
             >
               Class X
@@ -225,8 +225,8 @@ export default function Home() {
       </section>
 
       {/* ── SKILLS ── */}
-      <section id="skills" className="px-6 sm:px-12 md:px-16 lg:px-20 py-20 bg-secondary">
-        <p className="font-mono uppercase mb-1 text-teal" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
+      <section id="skills" className="px-6 sm:px-12 md:px-16 lg:px-20 py-20 bg-secondary border-y border-border">
+        <p className="font-mono uppercase mb-1 text-fore2" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
           Toolkit
         </p>
         <h2 className="font-serif font-normal mb-10 text-foreground" style={{ fontSize: "clamp(1.9rem,2.8vw,2.6rem)" }}>
@@ -239,7 +239,7 @@ export default function Home() {
               className="rounded-2xl p-6 bg-card border border-border"
             >
               <span
-                className="font-mono uppercase inline-block rounded-full mb-4 text-teal-dark bg-teal-soft border border-teal-mid"
+                className="font-mono uppercase inline-block rounded-full mb-4 text-primary border border-primary"
                 style={{ fontSize: "10px", padding: "3px 10px", letterSpacing: "0.06em" }}
               >
                 {s.cat}
@@ -262,7 +262,7 @@ export default function Home() {
 
       {/* ── CONTACT ── */}
       <section id="contact" className="px-6 sm:px-12 md:px-16 lg:px-20 py-28 text-center bg-background">
-        <p className="font-mono uppercase mb-1 text-primary" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
+        <p className="font-mono uppercase mb-1 text-fore2" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
           Get in Touch
         </p>
         <h2 className="font-serif font-normal mb-3 text-foreground" style={{ fontSize: "clamp(1.9rem,2.8vw,2.6rem)" }}>
@@ -276,7 +276,7 @@ export default function Home() {
             href="https://mail.google.com/mail/?view=cm&fs=1&to=amantater026@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono inline-block rounded-full no-underline text-indigo bg-accent border border-indigo-border"
+            className="font-mono inline-block rounded-full no-underline text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
             style={{ fontSize: "1rem", padding: "14px 32px" }}
           >
             amantater026@gmail.com
@@ -285,7 +285,7 @@ export default function Home() {
             href="https://www.linkedin.com/in/aman-tater"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono inline-block rounded-full no-underline text-indigo bg-accent border border-indigo-border"
+            className="font-mono inline-block rounded-full no-underline text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
             style={{ fontSize: "1rem", padding: "14px 32px" }}
           >
             LinkedIn
@@ -294,7 +294,7 @@ export default function Home() {
             href="https://github.com/jainaman4710"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono inline-block rounded-full no-underline text-indigo bg-accent border border-indigo-border"
+            className="font-mono inline-block rounded-full no-underline text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
             style={{ fontSize: "1rem", padding: "14px 32px" }}
           >
             GitHub
@@ -302,46 +302,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── FOOTER ── */}
-      <footer
-        className="px-6 sm:px-12 md:px-16 lg:px-20 py-7 flex flex-wrap justify-between items-center gap-4 border-t border-border bg-background"
-      >
-        <div className="flex items-center gap-4">
-          <span className="font-mono text-fore3" style={{ fontSize: "11px" }}>
-            &copy; {new Date().getFullYear()} Aman Tater
-          </span>
-          <a
-            href="https://www.linkedin.com/in/aman-tater"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            className="text-fore3"
-          >
-            <LinkedinIcon className="h-3.5 w-3.5" />
-          </a>
-          <a
-            href="https://github.com/jainaman4710"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            className="text-fore3"
-          >
-            <GithubIcon className="h-3.5 w-3.5" />
-          </a>
-        </div>
-        <div className="flex flex-wrap gap-x-6 gap-y-2">
-          {["home","projects","about","education","skills","contact"].map((l) => (
-            <a
-              key={l}
-              href={`#${l}`}
-              className="font-mono capitalize no-underline text-fore3"
-              style={{ fontSize: "11px" }}
-            >
-              {l}
-            </a>
-          ))}
-        </div>
-      </footer>
+      <Footer />
     </div>
   )
 }

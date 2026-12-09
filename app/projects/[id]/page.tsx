@@ -1,34 +1,15 @@
-import { notFound } from "next/navigation"
+import { notFound, redirect } from "next/navigation"
 import { projects } from "@/lib/projects"
-import { ProjectViewer } from "@/components/project-viewer"
 
+// Project pages are standalone HTML files in /public/projects. This route only keeps
+// older /projects/<id> links working by sending them to the project page itself.
 export async function generateStaticParams() {
-  return projects.map((project) => ({
-    id: project.id,
-  }))
+  return projects.map((project) => ({ id: project.id }))
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
+export default async function ProjectRedirect({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
   const project = projects.find((p) => p.id === id)
-  
-  if (!project) {
-    return { title: "Project Not Found" }
-  }
-
-  return {
-    title: `${project.title} | Aman Tater`,
-    description: project.description,
-  }
-}
-
-export default async function ProjectPage({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params
-  const project = projects.find((p) => p.id === id)
-
-  if (!project) {
-    notFound()
-  }
-
-  return <ProjectViewer project={project} />
+  if (!project) notFound()
+  redirect(project.href)
 }

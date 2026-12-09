@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Loyalty and Demand Analytics</title>
+<meta name="description" content="A loyalty scoring model, SQL views and a Power BI founder dashboard on 3,900 retail customers.">
+<link rel="stylesheet" href="/vendor/fonts/fonts.css">
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--ink:#16202e;--mute:#5b6676;--line:#dde2ea;--org:#0e7a6b;--mix:#9aa5b5;--dis:#c2410c;--hi:#1d3a6b;
+--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#0f141b;--surface:#171e28;--ink:#e8ecf2;--mute:#97a3b5;--line:#2a3442;--org:#35b8a5;--mix:#6b778a;--dis:#f08a52;--hi:#8fb0ee}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans)}
+.w{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);max-width:15ch;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin-bottom:.6rem}
+h3{font-size:1.35rem;margin:0 0 .4rem}
+p{margin:0 0 1rem;max-width:68ch}
+section{padding:56px 0;border-top:1px solid var(--line)}
+header{padding:64px 0 40px}
+.lede{font-size:1.15rem;color:var(--mute);max-width:60ch;margin-top:1.2rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:16px;margin-top:36px}
+.stats div{padding:18px 20px;background:var(--surface);border:1px solid var(--line)}
+.stats b{display:block;font:400 2.2rem/1.1 var(--serif)}.stats span{font-size:.85rem;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px;margin-top:24px}
+.panel{background:var(--surface);border:1px solid var(--line);padding:22px}
+.panel h3{font-size:1.15rem;font-family:var(--sans);font-weight:600}
+.cap{font-size:.85rem;color:var(--mute);margin:4px 0 0}
+.q{font-family:var(--serif);font-size:1.25rem;line-height:1.25;color:var(--hi);margin-bottom:.8rem}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:12px 0 0}
+.chips li{font:500 .78rem ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--line);padding:2px 8px;color:var(--mute)}
+.chips li.n{border-color:var(--hi);color:var(--hi)}
+.bar{display:grid;grid-template-columns:130px 1fr 52px;gap:10px;align-items:center;font-size:.88rem;margin:6px 0}
+.bar i{display:block;height:12px;background:var(--hi)}.bar i.lo{background:var(--mix)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+.pair{margin:0 0 18px}.pair b{font-size:.9rem;font-weight:600}
+svg.ch{width:100%;height:auto;display:block;margin-top:10px}
+svg text{font-family:var(--sans);fill:var(--mute);font-size:11px}
+#tip{min-height:1.6em;font-size:.95rem;margin-top:8px}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:.85rem;color:var(--mute);margin:10px 0 0}
+.key em{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:50%}
+.steps{counter-reset:s;list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px}
+.steps li{counter-increment:s;padding-left:44px;position:relative;max-width:70ch}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border:1px solid var(--hi);color:var(--hi);display:grid;place-items:center;border-radius:50%;font-size:.85rem}
+.note{border-left:3px solid var(--dis);padding:4px 0 4px 18px;margin:18px 0;max-width:70ch}.note p{margin:0}
+code{font:500 .85em ui-monospace,Menlo,Consolas,monospace;background:var(--surface);border:1px solid var(--line);padding:1px 6px}
+pre{background:var(--surface);border:1px solid var(--line);padding:16px;overflow-x:auto;font:400 .82rem/1.5 ui-monospace,Menlo,Consolas,monospace;margin:18px 0 0}
+ul.tight{padding-left:1.2rem;margin:8px 0 0;max-width:68ch}ul.tight li{margin:.3rem 0}
+section:last-of-type{padding-bottom:72px}
+@media print{body{background:#fff;color:#000}section{break-inside:avoid}}
+#tiers{grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr))}
+a{color:var(--hi)}:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
+@media(max-width:560px){.bar{grid-template-columns:100px 1fr 46px}}
+</style><link rel="stylesheet" href="/vendor/portfolio-back.css">
+</head><body>
+<a class="pf-back" href="/#projects" aria-label="Back to portfolio"><span aria-hidden="true">&larr;</span><span class="pf-back-t">Portfolio</span></a>
+<header><div class="w">
+<h1>Who your best customers are, and where they live</h1>
+<p class="lede">A loyalty scoring model, a set of SQL views and a Power BI founder dashboard built on 3,900 retail customers.</p>
+<div class="stats">
+<div><b>3,900</b><span>customers across 50 US states</span></div>
+<div><b>18</b><span>features before feature engineering</span></div>
+<div><b>36</b><span>features after feature engineering</span></div>
+<div><b>75%</b><span>of estimated lifetime value sits in the high-value half</span></div>
+</div></div></header>
+<main>
+<section><div class="w">
+<h2>The problem statement</h2>
+<p>A founder is deciding where acquisition, loyalty and promotion budgets should go, but has only raw purchase records: who bought what, how often, in which state, and whether a discount was used. There is no single measure of customer value and no view of which regions buy on their own merit and which buy because of discounts.</p>
+<p>The task is to turn those records into a defensible definition of value and answer three questions:</p>
+<div class="grid">
+<div class="panel"><div class="q">What separates high-value customers from low-value ones, and which profiles repeat-purchase most?</div><p class="cap">Defines the customer to acquire and retain.</p></div>
+<div class="panel"><div class="q">Which seasons and categories go with low tenure, and which with many previous purchases?</div><p class="cap">Shows where retention is weak or strong in the catalog and calendar.</p></div>
+<div class="panel"><div class="q">Which geographies signal organic demand, and which signal discount-driven volume?</div><p class="cap">Shows where promotions can be pulled back safely.</p></div>
+</div></div></section>
+
+<section><div class="w">
+<h2>How the loyalty score was built</h2>
+<ol class="steps">
+<li><b>Clean.</b> Missing review ratings were filled with the mean rating of the customer's purchase-count tercile, so imputation respects behavior instead of using one global average.</li>
+<li><b>Explore dependencies.</b> Cross-tabs of subscription rate and previous purchases by gender, category, state, season, discount use and age band set the scoring direction for each variable.</li>
+<li><b>Engineer features.</b> <code>estimated_ltv = purchase_amount x (previous_purchases + 1)</code>, then a 1 to 5 score per attribute: quintiles for numeric columns, tiers from observed repeat-purchase averages for categorical ones.</li>
+<li><b>Weight and combine.</b> Scores are multiplied by explicit weights that sum to 1.0. Weights and scores live in two dictionaries, so the model can be retuned when trends shift without rewriting logic.</li>
+<li><b>Answer in SQL.</b> The scored table loads into SQL Server and each question is a view in a <code>cust</code> schema.</li>
+</ol>
+<h3 style="margin-top:36px">Why each attribute carries the weight it does</h3>
+<p class="cap" style="max-width:68ch">Weights sum to 100% and are grouped into four tiers by how directly the attribute reflects loyalty.</p>
+<div class="grid" id="tiers"></div>
+</div></section>
+
+<section><div class="w">
+<p class="cap" style="margin:0 0 6px">Question 1</p><h2>What separates high-value customers from low-value ones, and which profiles repeat-purchase most?</h2>
+<p>Customers at or above the mean score of 3.05 are high value: 1,938 of them against 1,962 low value. They buy more often and spend more per order. Age barely differs (44.8 against 43.4) and review ratings differ only slightly (3.84 against 3.66).</p>
+<div class="panel" style="max-width:640px"><h3>High value versus low value</h3>
+<div class="pair"><b>Average previous purchases</b>
+<div class="bar"><span>High value</span><i style="width:100%"></i><span>35.6</span></div>
+<div class="bar"><span>Low value</span><i class="lo" style="width:42.7%"></i><span>15.2</span></div></div>
+<div class="pair" style="margin:0"><b>Average purchase amount (USD)</b>
+<div class="bar"><span>High value</span><i style="width:100%"></i><span>67.35</span></div>
+<div class="bar"><span>Low value</span><i class="lo" style="width:77.6%"></i><span>52.27</span></div></div></div>
+<h3 style="margin-top:36px">Which customer profiles make the most repeat purchases?</h3>
+<p class="cap" style="margin-bottom:0">Each dot is the average number of previous purchases for that group. The line shows the gap from the overall average of 25.4.</p>
+<div class="grid">
+<div class="panel"><h3>Purchase frequency</h3><svg class="ch" id="c-freq"></svg></div>
+<div class="panel"><h3>Subscription, gender and category</h3><svg class="ch" id="c-attr"></svg></div>
+</div></div></section>
+
+<section><div class="w">
+<p class="cap" style="margin:0 0 6px">Question 2</p><h2>Which seasons and categories go with low customer tenure, and which with many previous purchases?</h2>
+<p>Customers at or above the average of 25.4 previous purchases count as high tenure. The charts show the share of each group that is high tenure, against an even 50 percent split. Summer and Winter lean high; Fall and Spring lean low. Only Accessories leans high among categories.</p>
+<div class="grid">
+<div class="panel"><h3>Season</h3><svg class="ch" id="c-season"></svg></div>
+<div class="panel"><h3>Category</h3><svg class="ch" id="c-cat"></svg></div>
+</div></div></section>
+
+<section><div class="w">
+<p class="cap" style="margin:0 0 6px">Question 3</p><h2>Which geographies signal organic demand, and which signal discount-driven volume?</h2>
+<p>A state is <b>organic</b> when its average loyalty is above the overall mean and fewer than half its customers used a discount, <b>discount-driven</b> when at least half did, and <b>mixed</b> otherwise. Of 50 states, 23 are organic, 23 mixed and 4 discount-driven: Iowa, Indiana, South Carolina and Oregon. Hover, focus or tap a dot for detail.</p>
+<div class="panel">
+<h3>Loyalty against discount usage, by state</h3>
+<svg class="ch" id="c-map" role="img" aria-label="Scatter of average loyalty score against discount usage for each state"></svg>
+<div id="tip" aria-live="polite">Select a state.</div>
+<div class="key"><span><em style="background:var(--org)"></em>Organic</span><span><em style="background:var(--mix)"></em>Mixed</span><span><em style="background:var(--dis)"></em>Discount-driven</span></div>
+</div></div></section>
+
+<section><div class="w">
+<h2>The ideal customer and what to do with it</h2>
+<p>A subscribed, frequent purchaser with a long purchase history, high basket value and a high loyalty score, ideally in a state with strong repeat purchasing. By average previous purchases the strongest states are Hawaii, Arizona, Wyoming, Missouri and Alaska.</p>
+<div class="panel" style="max-width:640px"><h3>Marketing actions</h3><ul class="tight">
+<li>Build lookalike audiences from top-performing states.</li>
+<li>Target on purchase frequency, amount and repeat history before age or gender.</li>
+<li>Expand acquisition around the ideal profile.</li>
+<li>Move budget from discount-heavy campaigns toward loyalty and retention.</li></ul></div>
+</div></section>
+
+<section><div class="w">
+<h2>Reading the results with care</h2>
+<div class="note"><p>Previous purchases and purchase amount carry 55% of the loyalty weight, so high-value customers having more of both is partly built into the score. The score is a judgment-weighted index, not a fitted model.</p></div>
+<div class="note"><p>Differences between states are modest relative to sample size, about 63 to 96 customers each. A one-way ANOVA on previous purchases gives p = 0.28 by state and p = 0.73 by category, so those rankings are directional. Subscription (p = 0.054) and gender (p = 0.025) show small gaps.</p></div>
+<p>Next step: validate the score against a held-out outcome such as repurchase within a fixed window, and test whether state effects survive it.</p>
+</div></section>
+
+<section><div class="w">
+<h2>What was delivered</h2>
+<div class="grid">
+<div class="panel"><h3>Analysis</h3><ul class="tight"><li>Feature engineering notebook: cleaning, scoring, composite loyalty score</li><li>15 SQL views in a <code>cust</code> schema: 10 for question 1, 2 for question 2, 3 for question 3</li><li>Ideal customer profile document</li></ul></div>
+<div class="panel"><h3>Founder dashboard in Power BI</h3><ul class="tight"><li>Customer Pyramid: totals, average loyalty, sales by season</li><li>Geographic Demand Segmentation</li><li>Regional Loyalty and Promo Dependency</li><li>Category Retention Funnel</li><li>Customer Retention Drivers</li></ul></div>
+</div></div></section>
+</main>
+<script>
+const D=[["Alabama",3.43,27.4,40.4,"O"],["Alaska",3.53,28.1,40.3,"O"],["Arizona",3.51,28.4,33.8,"O"],["Arkansas",3.24,27.1,46.8,"O"],["California",2.88,24.5,42.1,"M"],["Colorado",2.82,24.0,41.3,"M"],["Connecticut",2.77,24.0,33.3,"M"],["Delaware",2.86,24.6,45.3,"M"],["Florida",3.17,26.1,45.6,"O"],["Georgia",3.03,25.1,40.5,"M"],["Hawaii",3.42,29.2,49.2,"O"],["Idaho",2.86,24.2,40.9,"M"],["Illinois",3.25,26.6,40.2,"O"],["Indiana",3.09,25.8,57.0,"D"],["Iowa",3.47,27.6,52.2,"D"],["Kansas",2.61,23.4,23.8,"M"],["Kentucky",3.17,26.4,43.0,"O"],["Louisiana",2.7,23.4,41.7,"M"],["Maine",2.62,22.6,35.1,"M"],["Maryland",3.21,26.5,44.2,"O"],["Massachusetts",2.68,23.0,48.6,"M"],["Michigan",3.31,26.9,39.7,"O"],["Minnesota",3.19,26.2,44.3,"O"],["Mississippi",3.26,26.0,47.5,"O"],["Missouri",3.44,28.1,49.4,"O"],["Montana",3.06,25.3,37.5,"O"],["Nebraska",3.02,24.8,42.5,"M"],["Nevada",3.26,26.0,47.1,"O"],["New Hampshire",3.38,27.1,43.7,"O"],["New Jersey",2.8,23.8,40.3,"M"],["New Mexico",3.24,26.0,44.4,"O"],["New York",2.86,24.2,41.4,"M"],["North Carolina",3.04,24.8,44.9,"M"],["North Dakota",2.88,23.8,45.8,"M"],["Ohio",3.06,25.1,44.2,"O"],["Oklahoma",2.65,23.0,48.0,"M"],["Oregon",3.03,25.5,51.4,"D"],["Pennsylvania",3.51,27.4,44.6,"O"],["Rhode Island",2.7,23.6,39.7,"M"],["South Carolina",3.07,26.0,50.0,"D"],["South Dakota",2.85,24.6,37.1,"M"],["Tennessee",3.08,26.0,36.4,"O"],["Texas",2.65,21.5,36.4,"M"],["Utah",3.43,27.2,46.5,"O"],["Vermont",2.85,24.6,38.8,"M"],["Virginia",2.74,23.5,37.7,"M"],["Washington",3.09,24.7,43.8,"O"],["West Virginia",2.72,23.6,49.4,"M"],["Wisconsin",2.64,23.0,48.0,"M"],["Wyoming",3.43,28.2,42.3,"O"]];
+const NS='http://www.w3.org/2000/svg',C={O:'var(--org)',M:'var(--mix)',D:'var(--dis)'},NM={O:'organic',M:'mixed',D:'discount-driven'};
+const $=id=>document.getElementById(id);
+// weight tiers
+const T=[['Tier 1: core drivers',70,'Direct measures of repeat behavior, basket value and regional variation.',[['Previous purchases',35,'The strongest indicator of retention.'],['Purchase amount',20,'The monetary value of the basket.'],['Location',15,'Loyalty varied noticeably between states in the cross-tabs.']]],
+['Tier 2: engagement and satisfaction',20,'Signals that predict future buying but are less direct than purchase history.',[['Review rating',10,'High satisfaction predicts future buying.'],['Purchase frequency',5,'Stated cadence, from weekly to annually.'],['Subscription',5,'Recurring revenue, kept modest because the gap in repeat purchases was small.']]],
+['Tier 3: behavioral flags',5,'Weak but directional differences.',[['Age',2,'A slight upward trend with older customers.'],['Discount applied',2,'A bonus for full-price shoppers.'],['Gender',1,'A minor tracking variable.']]],
+['Tier 4: background detail',5,'Near-flat differences, so they only break ties.',[['Season',1,'Seasonality is flat, Winter slightly higher.'],['Shipping type',1,'Logistics preference.'],['Payment method',1,'Transaction preference.'],['Category, item, size, color',0.5,'0.5% each; product-level preferences.']]]];
+$('tiers').innerHTML=T.map(t=>`<div class="panel"><h3>${t[0]}: ${t[1]}%</h3><p class="cap" style="margin-bottom:10px">${t[2]}</p>${t[3].map(w=>`<div class="bar" style="grid-template-columns:120px 1fr 44px" title="${w[2]}"><span>${w[0]}</span><i style="width:${w[1]/35*100}%"></i><span>${w[1]}%</span></div><p class="cap" style="margin:0 0 6px">${w[2]}</p>`).join('')}</div>`).join('');
+// lollipop (diverging dot) chart
+function lolli(id,rows,min,max,ref,refLabel,dec){
+ const Wd=360,L=96,R=34,rh=28,H=rows.length*rh+52,x=v=>L+(v-min)/(max-min)*(Wd-L-R);let h='';
+ const step=(max-min)>6?2:1;
+ for(let v=Math.ceil(min);v<=max;v+=step)h+=`<line x1="${x(v)}" x2="${x(v)}" y1="4" y2="${H-38}" stroke="var(--line)"/><text x="${x(v)}" y="${H-22}" text-anchor="middle">${v}</text>`;
+ h+=`<line x1="${x(ref)}" x2="${x(ref)}" y1="4" y2="${H-38}" stroke="var(--ink)" stroke-width="1.5"/><text x="${x(ref)}" y="${H-6}" text-anchor="middle">${refLabel}</text>`;
+ rows.forEach((r,i)=>{const y=i*rh+18,c=r[1]>=ref?'var(--hi)':'var(--mix)';
+ h+=`<text x="0" y="${y+4}">${r[0]}</text><line x1="${x(ref)}" x2="${x(r[1])}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="3"/><circle cx="${x(r[1])}" cy="${y}" r="6" fill="${c}"/><text x="${x(r[1])+(r[1]>=ref?12:-12)}" y="${y+4}" text-anchor="${r[1]>=ref?'start':'end'}" style="fill:var(--ink)">${r[1].toFixed(dec)}</text>`});
+ const s=$(id);s.setAttribute('viewBox',`0 0 ${Wd} ${H}`);s.innerHTML=h}
+lolli('c-freq',[['Quarterly',26.85],['Weekly',25.77],['Monthly',25.28],['Fortnightly',25.27],['Every 3 months',24.96],['Bi-weekly',24.79],['Annually',24.56]],24,27.5,25.35,'avg 25.4',1);
+lolli('c-attr',[['Accessories',25.73],['Subscribed',26.08],['Male',25.71],['Footwear',25.23],['Clothing',25.20],['Not subscribed',25.08],['Outerwear',24.96],['Female',24.60]].sort((a,b)=>b[1]-a[1]),24,27.5,25.35,'avg 25.4',1);
+lolli('c-season',[['Summer',51.9],['Winter',51.1],['Spring',47.9],['Fall',47.6]],46,53,50,'50%',1);
+lolli('c-cat',[['Accessories',50.6],['Footwear',49.6],['Clothing',49.1],['Outerwear',48.8]],46,53,50,'50%',1);
+// scatter: discount usage vs loyalty
+(function(){const Wd=640,Hh=380,L=48,R=16,T=16,B=44,mnx=22,mxx=60,mny=2.55,mxy=3.6,
+ x=v=>L+(v-mnx)/(mxx-mnx)*(Wd-L-R),y=v=>Hh-B-(v-mny)/(mxy-mny)*(Hh-B-T);let h='';
+ [2.6,2.8,3.0,3.2,3.4,3.6].forEach(v=>h+=`<line x1="${L}" x2="${Wd-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`);
+ [25,30,35,40,45,50,55,60].forEach(v=>h+=`<text x="${x(v)}" y="${Hh-B+18}" text-anchor="middle">${v}%</text>`);
+ h+=`<line x1="${x(50)}" x2="${x(50)}" y1="${T}" y2="${Hh-B}" stroke="var(--dis)" stroke-dasharray="5 4"/><line x1="${L}" x2="${Wd-R}" y1="${y(3.05)}" y2="${y(3.05)}" stroke="var(--ink)" stroke-dasharray="5 4"/>`;
+ h+=`<text x="${x(50)+6}" y="${T+12}" style="fill:var(--dis)">50% discount use</text><text x="${L+6}" y="${y(3.05)-6}" style="fill:var(--ink)">mean loyalty 3.05</text><text x="${(L+Wd-R)/2}" y="${Hh-4}" text-anchor="middle">Share of customers who used a discount</text><text transform="rotate(-90)" x="${-(T+Hh-B)/2}" y="12" text-anchor="middle">Average loyalty score</text>`;
+ D.forEach((d,i)=>h+=`<circle tabindex="0" data-i="${i}" cx="${x(d[3])}" cy="${y(d[1])}" r="6.5" fill="${C[d[4]]}" fill-opacity=".9" stroke="var(--surface)" stroke-width="1.5"/>`);
+ const s=$('c-map');s.setAttribute('viewBox',`0 0 ${Wd} ${Hh}`);s.innerHTML=h;
+ const show=i=>{const d=D[i];$('tip').textContent=`${d[0]}: loyalty ${d[1]}, ${d[2]} average previous purchases, ${d[3]}% used a discount (${NM[d[4]]}).`};
+ s.querySelectorAll('circle').forEach(c=>{const f=()=>show(+c.dataset.i);['mouseenter','focus','click'].forEach(e=>c.addEventListener(e,f))})})();
+</script></body></html>
