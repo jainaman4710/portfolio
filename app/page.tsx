@@ -1,3 +1,4 @@
+import Image from "next/image"
 import {
   StressStrainCurve,
   EulerLagrangeEquation,
@@ -131,26 +132,35 @@ export default function Home() {
       <section id="education" className="px-6 md:px-12 py-12 bg-background">
         <p className="t-label mb-2">Academic background</p>
         <h2 className="t-h2 mb-6 text-foreground">Education</h2>
-        <div className="rounded-[10px] p-6 bg-card border border-border">
-          <span className="t-tag inline-block rounded-[6px] px-2 mb-4 text-primary border border-primary">
-            Integrated dual degree &middot; B.Tech + M.Tech
-          </span>
-          <h3 className="t-card-title mb-2 text-foreground">
-            Mechanical Engineering &amp; Mechanical System Design
-          </h3>
-          <p className="t-ui font-semibold mb-2 text-foreground">
-            Indian Institute of Technology, Kharagpur
-          </p>
-          <p className="t-meta tnum mb-4">Nov 2022 &ndash; Present</p>
-          <p className="t-body measure text-fore2">
-            A five-year integrated programme combining a B.Tech in Mechanical Engineering
-            with an M.Tech specialisation in Mechanical System Design.
-          </p>
+        <div className="flex items-start gap-6 rounded-[10px] p-6 bg-card border border-border">
+          <Image
+            src="/images/iit-kharagpur-logo.png"
+            alt="IIT Kharagpur logo"
+            width={72}
+            height={81}
+            className="shrink-0 h-auto w-14 sm:w-[72px]"
+          />
+          <div>
+            <span className="t-tag inline-block rounded-[6px] px-2 mb-4 text-primary border border-primary">
+              Integrated dual degree &middot; B.Tech + M.Tech
+            </span>
+            <h3 className="t-card-title mb-2 text-foreground">
+              Mechanical Engineering &amp; Mechanical System Design
+            </h3>
+            <p className="t-ui font-semibold mb-2 text-foreground">
+              Indian Institute of Technology, Kharagpur
+            </p>
+            <p className="t-meta tnum mb-4">Nov 2022 &ndash; Present</p>
+            <p className="t-body measure text-fore2">
+              A five-year integrated programme combining a B.Tech in Mechanical Engineering
+              with an M.Tech specialisation in Mechanical System Design.
+            </p>
+          </div>
         </div>
       </section>
 
       {/* ── CONTACT ── */}
-      <section id="contact" className="px-6 md:px-12 py-12 bg-secondary border-y border-border">
+      <section id="contact" className="px-6 md:px-12 py-12 bg-secondary border-t border-border">
         <p className="t-label mb-2">Get in touch</p>
         <h2 className="t-h2 mb-6 text-foreground">Contact</h2>
         <p className="t-body measure mb-6 text-fore2">
