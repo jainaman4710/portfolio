@@ -4,6 +4,12 @@ import { GithubIcon, LinkedinIcon } from "@/components/icons"
 import { ProjectsShowcase } from "@/components/projects-showcase"
 import { projects } from "@/lib/projects"
 
+// Degree work shown in Education. Add an `href` to make a row a link.
+const degreeWork: { title: string; subtitle: string; href?: string }[] = [
+  { title: "Bachelor thesis", subtitle: "VR adoption divergence", href: "/projects/vr-adoption" },
+  { title: "M.Tech thesis", subtitle: "Four-bar linkage defect scoring and classification" },
+]
+
 export default function Home() {
   return (
     <div className="min-h-screen overflow-x-hidden bg-background">
@@ -23,7 +29,7 @@ export default function Home() {
               id="hero-name"
               className="font-semibold text-foreground"
               style={{
-                fontSize: "clamp(64px, 12vw, 172px)",
+                fontSize: "clamp(48px, 8vw, 112px)",
                 lineHeight: 0.92,
                 letterSpacing: "-0.045em",
               }}
@@ -31,14 +37,14 @@ export default function Home() {
               <span className="block">Aman</span>
               <span className="block">Tater</span>
             </h1>
-            <p className="mt-6 text-fore2" style={{ fontSize: "22px", lineHeight: 1.4 }}>
+            <p className="mt-4 text-fore2" style={{ fontSize: "18px", lineHeight: 1.4 }}>
               Mechanical Engineering &middot; IIT Kharagpur
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <a
                 href="#"
-                className="inline-flex min-h-[52px] items-center gap-2 rounded-[6px] px-6 font-semibold no-underline text-white bg-primary hover:bg-blue-hover transition-colors"
-                style={{ fontSize: "16px", lineHeight: 1.4 }}
+                className="inline-flex min-h-12 items-center gap-2 rounded-[6px] px-6 font-semibold no-underline text-white bg-primary hover:bg-blue-hover transition-colors"
+                style={{ fontSize: "14px", lineHeight: 1.4 }}
               >
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
                   fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -50,8 +56,8 @@ export default function Home() {
               </a>
               <a
                 href="#projects"
-                className="inline-flex min-h-[52px] items-center gap-2 rounded-[6px] border border-border px-6 font-semibold no-underline text-foreground hover:border-primary transition-colors"
-                style={{ fontSize: "16px", lineHeight: 1.4 }}
+                className="inline-flex min-h-12 items-center gap-2 rounded-[6px] border border-border px-6 font-semibold no-underline text-foreground hover:border-primary transition-colors"
+                style={{ fontSize: "14px", lineHeight: 1.4 }}
               >
                 View projects
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
@@ -97,7 +103,7 @@ export default function Home() {
 
           {/* right: paragraph */}
           <div className="flex flex-col justify-center border-t border-border pt-12 min-[1184px]:border-t-0 min-[1184px]:border-l min-[1184px]:pt-0 min-[1184px]:pl-12">
-            <p className="max-w-[660px] text-fore2 text-[20px] sm:text-[24px]" style={{ lineHeight: 1.62 }}>
+            <p className="max-w-[660px] text-fore2 text-[18px] sm:text-[20px]" style={{ lineHeight: 1.62 }}>
               Aspiring to build a career at the intersection of{" "}
               <strong className="font-semibold text-foreground">product management</strong>,{" "}
               <strong className="font-semibold text-foreground">business analytics</strong>, and{" "}
@@ -200,25 +206,44 @@ export default function Home() {
           {/* right: degree work */}
           <div className="border-t border-border pt-6 min-[860px]:border-t-0 min-[860px]:border-l min-[860px]:pt-0 min-[860px]:pl-6">
             <p className="t-label mb-2">Degree work in my portfolio</p>
-            <a
-              href="/projects/vr-adoption"
-              className="group flex items-center justify-between gap-4 py-4 no-underline rounded-[6px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-            >
-              <span>
-                <span className="t-card-title block text-foreground">Bachelor thesis</span>
-                <span className="t-meta block">VR adoption divergence</span>
-              </span>
-              <span
-                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[6px] border border-border text-primary transition-all group-hover:translate-x-[3px] group-hover:bg-primary/10 group-focus-visible:translate-x-[3px] group-focus-visible:bg-primary/10"
-                aria-hidden="true"
-              >
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
-                  fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" />
-                </svg>
-              </span>
-            </a>
+            {degreeWork.map((row, i) => {
+              const inner = (
+                <>
+                  <span>
+                    <span className="t-card-title block text-foreground">{row.title}</span>
+                    <span className="t-meta block">{row.subtitle}</span>
+                  </span>
+                  <span
+                    className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[6px] border border-border text-primary transition-all ${
+                      row.href
+                        ? "group-hover:translate-x-[3px] group-hover:bg-primary/10 group-focus-visible:translate-x-[3px] group-focus-visible:bg-primary/10"
+                        : ""
+                    }`}
+                    aria-hidden="true"
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </span>
+                </>
+              )
+              const rowClass = `group flex items-center justify-between gap-4 py-4 ${i > 0 ? "border-t border-border" : ""}`
+              return row.href ? (
+                <a
+                  key={row.title}
+                  href={row.href}
+                  className={`${rowClass} no-underline rounded-[6px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary`}
+                >
+                  {inner}
+                </a>
+              ) : (
+                <div key={row.title} className={rowClass}>
+                  {inner}
+                </div>
+              )
+            })}
           </div>
         </div>
       </section>
