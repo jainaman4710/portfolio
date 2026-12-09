@@ -23,6 +23,7 @@ export default function Home() {
     <div className="min-h-screen overflow-x-hidden bg-background">
       <Header />
 
+      <main id="main" tabIndex={-1} className="outline-none">
       {/* ── HERO ── */}
       <section
         id="home"
@@ -82,7 +83,7 @@ export default function Home() {
           <a
             href="#"
             className="inline-flex items-center gap-2 font-medium text-white rounded-full no-underline bg-primary hover:bg-blue-hover transition-colors"
-            style={{ fontSize: "13px", padding: "11px 26px" }}
+            style={{ fontSize: "13px", padding: "11px 26px", minHeight: "44px" }}
           >
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
               fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -145,7 +146,7 @@ export default function Home() {
           <a
             href="#"
             className="inline-flex items-center gap-2 font-medium rounded-full no-underline whitespace-nowrap text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
-            style={{ fontSize: "13px", padding: "11px 22px" }}
+            style={{ fontSize: "13px", padding: "11px 22px", minHeight: "44px" }}
           >
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
               fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -273,9 +274,7 @@ export default function Home() {
         </p>
         <div className="flex flex-wrap justify-center gap-3">
           <a
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=amantater026@gmail.com"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="mailto:amantater026@gmail.com"
             className="font-mono inline-block rounded-full no-underline text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
             style={{ fontSize: "1rem", padding: "14px 32px" }}
           >
@@ -301,6 +300,7 @@ export default function Home() {
           </a>
         </div>
       </section>
+      </main>
 
       <Footer />
     </div>

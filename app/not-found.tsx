@@ -6,7 +6,7 @@ export default function NotFound() {
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Header />
-      <main className="flex-1 flex items-center px-6 sm:px-12 md:px-16 lg:px-20 pt-[60px]">
+      <main id="main" tabIndex={-1} className="outline-none flex-1 flex items-center px-6 sm:px-12 md:px-16 lg:px-20 pt-[60px]">
         <div className="max-w-[520px] py-24">
           <p className="font-mono mb-2 text-fore2" style={{ fontSize: "12px" }}>
             Error 404
