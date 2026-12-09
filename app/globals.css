@@ -2,13 +2,49 @@
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
 
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/inter-latin-ext-400-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('./fonts/inter-latin-ext-600-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/inter-latin-400-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('./fonts/inter-latin-600-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-heading: var(--font-playfair);
-  --font-sans: var(--font-geist-sans), 'Geist Fallback';
-  --font-mono: var(--font-geist-mono), 'Geist Mono Fallback';
-  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-heading: 'Inter', system-ui, sans-serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Inter', system-ui, sans-serif;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -146,10 +182,41 @@
   }
   html {
     @apply font-sans;
+    font-synthesis: none;
+  }
+  body {
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 400;
+  }
+  strong,
+  b {
+    font-weight: 600;
+  }
+  em,
+  i {
+    font-style: normal;
   }
   a:focus-visible,
   button:focus-visible {
     outline: 2px solid var(--blue);
     outline-offset: 2px;
   }
+}
+
+/* Portfolio style guide: type scale (Inter 400 / 600 only) */
+@layer components {
+  .t-name { font-size: 32px; line-height: 1.2; font-weight: 600; }
+  @media (min-width: 640px) { .t-name { font-size: 40px; } }
+  .t-h2 { font-size: 24px; line-height: 1.3; font-weight: 600; }
+  .t-card-title { font-size: 18px; line-height: 1.35; font-weight: 600; }
+  .t-body { font-size: 16px; line-height: 1.6; font-weight: 400; }
+  .t-ui { font-size: 14px; line-height: 1.4; font-weight: 400; }
+  .t-btn { font-size: 14px; line-height: 1.4; font-weight: 600; }
+  .t-tag { font-size: 13px; line-height: 1.4; font-weight: 400; }
+  .t-label { font-size: 13px; line-height: 1.4; font-weight: 400; color: var(--text-soft); }
+  .t-meta { font-size: 14px; line-height: 1.4; font-weight: 400; color: var(--text-soft); }
+  .t-stat { font-size: 18px; line-height: 1.35; font-weight: 600; }
+  .tnum { font-variant-numeric: tabular-nums; }
+  .measure { max-width: 65ch; }
 }

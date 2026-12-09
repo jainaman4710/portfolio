@@ -10,15 +10,6 @@ import { projects } from "@/lib/projects"
 import { Footer } from "@/components/footer"
 
 export default function Home() {
-  const skills = [
-    { cat: "Analytics",        items: ["Python","R","SQL","Excel","Google Sheets"] },
-    { cat: "Machine Learning", items: ["TensorFlow","Scikit-learn","XGBoost","Keras","NumPy","Pandas"] },
-    { cat: "Statistics",       items: ["SEM","ANOVA","Regression","EFA / CFA","Hypothesis Testing"] },
-    { cat: "Product",          items: ["PRD Writing","User Research","Agile / Scrum","Roadmapping","Wireframing"] },
-    { cat: "Visualization",    items: ["Matplotlib","Seaborn","Plotly","Tableau","Power BI"] },
-    { cat: "Engineering",      items: ["CAD","FEA","Simulation","Topology Optimisation","MATLAB"] },
-  ]
-
   return (
     <div className="min-h-screen overflow-x-hidden bg-background">
       <Header />
@@ -27,7 +18,7 @@ export default function Home() {
       {/* ── HERO ── */}
       <section
         id="home"
-        className="relative min-h-screen flex items-center overflow-hidden"
+        className="relative flex items-center overflow-hidden"
         style={{ paddingTop: "60px" }}
       >
         {/* dot grid */}
@@ -56,25 +47,12 @@ export default function Home() {
         </div>
 
         {/* content */}
-        <div className="relative z-10 px-6 sm:px-12 md:px-16 lg:px-20 py-16 max-w-[660px]">
-          <h1
-            className="font-serif font-normal leading-none whitespace-normal sm:whitespace-nowrap mb-2"
-            style={{ fontSize: "clamp(2.5rem, 9vw, 6.5rem)" }}
-          >
-            Aman <em className="italic">Tater</em>
-          </h1>
-          <p
-            className="font-mono uppercase mb-7 text-fore3"
-            style={{ fontSize: "12px", letterSpacing: "0.1em" }}
-          >
-            Mechanical Engineering &middot; IIT Kharagpur
-          </p>
-          <p
-            className="leading-[1.85] max-w-[520px] mb-8 text-fore2"
-            style={{ fontSize: "15px" }}
-          >
-            Aspiring to build a career at the intersection of Product Management, Business
-            Analytics, and Data Science, and open to roles across all three. I enjoy solving
+        <div className="relative z-10 px-6 md:px-12 pt-12 pb-0">
+          <h1 className="t-name mb-2 text-foreground">Aman Tater</h1>
+          <p className="t-meta mb-6">Mechanical Engineering &middot; IIT Kharagpur</p>
+          <p className="t-body measure mb-6 text-fore2">
+            Aspiring to build a career at the intersection of product management, business
+            analytics, and data science, and open to roles across all three. I enjoy solving
             ambiguous problems with data-driven approaches and translating insights into
             actionable strategies. My engineering background sharpens how I think about
             systems, trade-offs, and scale, while my work in analytics and product has
@@ -82,11 +60,10 @@ export default function Home() {
           </p>
           <a
             href="#"
-            className="inline-flex items-center gap-2 font-medium text-white rounded-full no-underline bg-primary hover:bg-blue-hover transition-colors"
-            style={{ fontSize: "13px", padding: "11px 26px", minHeight: "44px" }}
+            className="t-btn inline-flex min-h-11 items-center gap-2 rounded-[6px] px-6 no-underline text-white bg-primary hover:bg-blue-hover transition-colors"
           >
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
-              fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
               <polyline points="7 10 12 15 17 10"/>
               <line x1="12" y1="15" x2="12" y2="3"/>
@@ -97,36 +74,28 @@ export default function Home() {
       </section>
 
       {/* ── PROJECTS ── */}
-      <section id="projects" className="px-6 sm:px-12 md:px-16 lg:px-20 pb-20 bg-background" style={{ paddingTop: 0 }}>
-        <p className="font-mono uppercase mb-1 text-fore2" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
-          Proof of Work
-        </p>
-        <h2 className="font-serif font-normal mb-10 text-foreground" style={{ fontSize: "clamp(1.9rem,2.8vw,2.6rem)" }}>
-          Projects
-        </h2>
+      <section id="projects" className="px-6 md:px-12 py-12 bg-background">
+        <p className="t-label mb-2">Proof of work</p>
+        <h2 className="t-h2 mb-6 text-foreground">Projects</h2>
         <ProjectsShowcase projects={projects} />
       </section>
 
       {/* ── ABOUT ── */}
       <section
         id="about"
-        className="px-6 sm:px-12 md:px-16 lg:px-20 py-20 grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-10 lg:gap-16 items-start bg-secondary border-y border-border"
+        className="px-6 md:px-12 py-12 grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-6 lg:gap-12 items-start bg-secondary border-y border-border"
       >
         <div>
-          <p className="font-mono uppercase mb-1 text-fore2" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
-            Background
-          </p>
-          <h2 className="font-serif font-normal mb-8 text-foreground" style={{ fontSize: "clamp(1.9rem,2.8vw,2.6rem)" }}>
-            About Me
-          </h2>
-          <div className="text-fore2" style={{ fontSize: "15px", lineHeight: "1.9" }}>
-            <p className="mb-5">
+          <p className="t-label mb-2">Background</p>
+          <h2 className="t-h2 mb-6 text-foreground">About me</h2>
+          <div className="t-body measure text-fore2">
+            <p className="mb-4">
               I&apos;m pursuing a five-year B.Tech + M.Tech Dual Degree in Mechanical Engineering
               at IIT Kharagpur. My engineering foundation gives me a unique perspective on
               problem-solving, combining analytical rigour with systems thinking.
             </p>
-            <blockquote className="my-8 border-l-[3px] border-border pl-5">
-              <p className="font-serif italic text-foreground" style={{ fontSize: "1.05rem", lineHeight: "1.75" }}>
+            <blockquote className="my-6 border-l-[3px] border-border pl-4">
+              <p className="text-foreground">
                 I enjoy working on ambiguous problems where data meets strategy: optimizing
                 marketing budgets, tearing down products to improve retention, or building
                 deep learning models for engineering applications.
@@ -134,22 +103,21 @@ export default function Home() {
             </blockquote>
             <p>
               I&apos;ve interned as a{" "}
-              <strong className="text-foreground" style={{ fontWeight: 500 }}>Product Management Intern at DevLaunch</strong>,
+              <strong className="text-foreground">Product Management Intern at DevLaunch</strong>,
               where I architected user flows, authored PRDs for 15+ features, and coordinated
               a 17-member cross-functional team. Previously, I worked as a{" "}
-              <strong className="text-foreground" style={{ fontWeight: 500 }}>Business Analyst Intern at SCMYuga Technologies</strong>,
+              <strong className="text-foreground">Business Analyst Intern at SCMYuga Technologies</strong>,
               evaluating India&apos;s logistics infrastructure.
             </p>
           </div>
         </div>
-        <div className="lg:pt-[5.5rem]">
+        <div className="lg:pt-6">
           <a
             href="#"
-            className="inline-flex items-center gap-2 font-medium rounded-full no-underline whitespace-nowrap text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
-            style={{ fontSize: "13px", padding: "11px 22px", minHeight: "44px" }}
+            className="t-btn inline-flex min-h-11 items-center gap-2 rounded-[6px] px-6 no-underline whitespace-nowrap text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
           >
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
-              fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
               <polyline points="7 10 12 15 17 10"/>
               <line x1="12" y1="15" x2="12" y2="3"/>
@@ -160,123 +128,38 @@ export default function Home() {
       </section>
 
       {/* ── EDUCATION ── */}
-      <section id="education" className="px-6 sm:px-12 md:px-16 lg:px-20 py-20 bg-background">
-        <p className="font-mono uppercase mb-1 text-fore2" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
-          Academic Background
-        </p>
-        <h2 className="font-serif font-normal mb-10 text-foreground" style={{ fontSize: "clamp(1.9rem,2.8vw,2.6rem)" }}>
-          Education
-        </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-
-          {/* Dual degree — full width */}
-          <div className="sm:col-span-2 rounded-2xl p-8 bg-card border border-border">
-            <span
-              className="font-mono uppercase inline-block rounded-full mb-4 text-primary border border-primary"
-              style={{ fontSize: "10px", padding: "3px 10px", letterSpacing: "0.06em" }}
-            >
-              Integrated Dual Degree &middot; B.Tech + M.Tech
-            </span>
-            <h3 className="font-serif font-normal mb-1 leading-snug text-foreground" style={{ fontSize: "1.2rem" }}>
-              Mechanical Engineering &amp; Mechanical System Design
-            </h3>
-            <p className="font-medium mb-1 text-foreground" style={{ fontSize: "14px" }}>
-              Indian Institute of Technology, Kharagpur
-            </p>
-            <p className="font-mono mb-3 text-fore3" style={{ fontSize: "11px" }}>
-              Nov 2022 &ndash; Present
-            </p>
-            <p className="leading-[1.7] text-fore2" style={{ fontSize: "13px" }}>
-              A five-year integrated programme combining a B.Tech in Mechanical Engineering
-              with an M.Tech specialisation in Mechanical System Design.
-            </p>
-          </div>
-
-          {/* Class XII */}
-          <div className="rounded-2xl p-8 bg-card border border-border">
-            <span
-              className="font-mono uppercase inline-block rounded-full mb-4 text-primary border border-primary"
-              style={{ fontSize: "10px", padding: "3px 10px", letterSpacing: "0.06em" }}
-            >
-              Class XII
-            </span>
-            <h3 className="font-serif font-normal mb-2 text-foreground" style={{ fontSize: "1.2rem" }}>
-              Senior Secondary
-            </h3>
-            <p className="text-fore2" style={{ fontSize: "14px" }}>&#x2022; H.R. Memorial Sr. Sec. School, Lunkaransar, Bikaner, Rajasthan</p>
-            <p className="font-mono mt-1 text-fore3" style={{ fontSize: "11px" }}>&#x2022; 2021</p>
-          </div>
-
-          {/* Class X */}
-          <div className="rounded-2xl p-8 bg-card border border-border">
-            <span
-              className="font-mono uppercase inline-block rounded-full mb-4 text-primary border border-primary"
-              style={{ fontSize: "10px", padding: "3px 10px", letterSpacing: "0.06em" }}
-            >
-              Class X
-            </span>
-            <h3 className="font-serif font-normal mb-2 text-foreground" style={{ fontSize: "1.2rem" }}>
-              Secondary
-            </h3>
-            <p className="text-fore2" style={{ fontSize: "14px" }}>&#x2022; Govt. Sr. Sec. School, Lunkaransar, Bikaner, Rajasthan</p>
-            <p className="font-mono mt-1 text-fore3" style={{ fontSize: "11px" }}>&#x2022; 2019</p>
-          </div>
-
-        </div>
-      </section>
-
-      {/* ── SKILLS ── */}
-      <section id="skills" className="px-6 sm:px-12 md:px-16 lg:px-20 py-20 bg-secondary border-y border-border">
-        <p className="font-mono uppercase mb-1 text-fore2" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
-          Toolkit
-        </p>
-        <h2 className="font-serif font-normal mb-10 text-foreground" style={{ fontSize: "clamp(1.9rem,2.8vw,2.6rem)" }}>
-          Skills
-        </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {skills.map((s) => (
-            <div
-              key={s.cat}
-              className="rounded-2xl p-6 bg-card border border-border"
-            >
-              <span
-                className="font-mono uppercase inline-block rounded-full mb-4 text-primary border border-primary"
-                style={{ fontSize: "10px", padding: "3px 10px", letterSpacing: "0.06em" }}
-              >
-                {s.cat}
-              </span>
-              <div className="flex flex-wrap gap-2">
-                {s.items.map((item) => (
-                  <span
-                    key={item}
-                    className="rounded-full text-fore2 bg-background border border-border"
-                    style={{ fontSize: "12px", padding: "4px 12px" }}
-                  >
-                    {item}
-                  </span>
-                ))}
-              </div>
-            </div>
-          ))}
+      <section id="education" className="px-6 md:px-12 py-12 bg-background">
+        <p className="t-label mb-2">Academic background</p>
+        <h2 className="t-h2 mb-6 text-foreground">Education</h2>
+        <div className="rounded-[10px] p-6 bg-card border border-border">
+          <span className="t-tag inline-block rounded-[6px] px-2 mb-4 text-primary border border-primary">
+            Integrated dual degree &middot; B.Tech + M.Tech
+          </span>
+          <h3 className="t-card-title mb-2 text-foreground">
+            Mechanical Engineering &amp; Mechanical System Design
+          </h3>
+          <p className="t-ui font-semibold mb-2 text-foreground">
+            Indian Institute of Technology, Kharagpur
+          </p>
+          <p className="t-meta tnum mb-4">Nov 2022 &ndash; Present</p>
+          <p className="t-body measure text-fore2">
+            A five-year integrated programme combining a B.Tech in Mechanical Engineering
+            with an M.Tech specialisation in Mechanical System Design.
+          </p>
         </div>
       </section>
 
       {/* ── CONTACT ── */}
-      <section id="contact" className="px-6 sm:px-12 md:px-16 lg:px-20 py-28 text-center bg-background">
-        <p className="font-mono uppercase mb-1 text-fore2" style={{ fontSize: "11px", letterSpacing: "0.12em" }}>
-          Get in Touch
-        </p>
-        <h2 className="font-serif font-normal mb-3 text-foreground" style={{ fontSize: "clamp(1.9rem,2.8vw,2.6rem)" }}>
-          Contact
-        </h2>
-        <p className="mb-10 text-fore2" style={{ fontSize: "15px" }}>
+      <section id="contact" className="px-6 md:px-12 py-12 bg-secondary border-y border-border">
+        <p className="t-label mb-2">Get in touch</p>
+        <h2 className="t-h2 mb-6 text-foreground">Contact</h2>
+        <p className="t-body measure mb-6 text-fore2">
           Interested in discussing opportunities, collaborations, or just want to connect?
         </p>
-        <div className="flex flex-wrap justify-center gap-3">
+        <div className="flex flex-wrap gap-4">
           <a
             href="mailto:amantater026@gmail.com"
-            className="font-mono inline-block rounded-full no-underline text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
-            style={{ fontSize: "1rem", padding: "14px 32px" }}
+            className="t-btn inline-flex min-h-11 items-center rounded-[6px] px-6 no-underline text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
           >
             amantater026@gmail.com
           </a>
@@ -284,8 +167,7 @@ export default function Home() {
             href="https://www.linkedin.com/in/aman-tater"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono inline-block rounded-full no-underline text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
-            style={{ fontSize: "1rem", padding: "14px 32px" }}
+            className="t-btn inline-flex min-h-11 items-center rounded-[6px] px-6 no-underline text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
           >
             LinkedIn
           </a>
@@ -293,8 +175,7 @@ export default function Home() {
             href="https://github.com/jainaman4710"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono inline-block rounded-full no-underline text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
-            style={{ fontSize: "1rem", padding: "14px 32px" }}
+            className="t-btn inline-flex min-h-11 items-center rounded-[6px] px-6 no-underline text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
           >
             GitHub
           </a>
