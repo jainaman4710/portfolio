@@ -1,9 +1,7 @@
 import Image from "next/image"
 import {
   StressStrainCurve,
-  EulerLagrangeEquation,
   NeuralNetworkDiagram,
-  ProductRoadmapDiagram,
 } from "@/components/icons"
 import { Header } from "@/components/header"
 import { ProjectsShowcase } from "@/components/projects-showcase"
@@ -33,25 +31,33 @@ export default function Home() {
 
         {/* bg diagrams */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-          <div className="absolute" style={{ left: "-20px", top: "80px", opacity: 0.10 }}>
-            <StressStrainCurve className="h-[420px] w-[520px] text-primary" />
+          <div className="absolute" style={{ left: "-20px", bottom: "0", opacity: 0.10 }}>
+            <StressStrainCurve className="h-[240px] w-[320px] text-primary" />
           </div>
-          <div className="absolute" style={{ right: "-10px", top: "180px", opacity: 0.08 }}>
-            <NeuralNetworkDiagram className="h-[300px] w-[400px] text-primary" />
-          </div>
-          <div className="absolute" style={{ right: "60px", top: "55px", opacity: 0.07 }}>
-            <EulerLagrangeEquation className="h-[120px] w-[400px] text-primary" />
-          </div>
-          <div className="absolute" style={{ right: "-20px", bottom: "60px", opacity: 0.08 }}>
-            <ProductRoadmapDiagram className="h-[260px] w-[380px] text-primary" />
+          <div className="absolute hidden lg:block" style={{ right: "-10px", bottom: "0", opacity: 0.08 }}>
+            <NeuralNetworkDiagram className="h-[240px] w-[320px] text-primary" />
           </div>
         </div>
 
         {/* content */}
-        <div className="relative z-10 px-6 md:px-12 pt-12 pb-0">
-          <h1 className="t-name mb-2 text-foreground">Aman Tater</h1>
-          <p className="t-meta mb-6">Mechanical Engineering &middot; IIT Kharagpur</p>
-          <p className="t-body measure mb-6 text-fore2">
+        <div className="relative z-10 w-full px-6 md:px-12 py-12 grid grid-cols-1 lg:grid-cols-[5fr_7fr] gap-6 lg:gap-12 items-start">
+          <div>
+            <h1 className="t-name mb-2 text-foreground">Aman Tater</h1>
+            <p className="t-meta mb-6">Mechanical Engineering &middot; IIT Kharagpur</p>
+            <a
+              href="#"
+              className="t-btn inline-flex min-h-11 items-center gap-2 rounded-[6px] px-6 no-underline text-white bg-primary hover:bg-blue-hover transition-colors"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+              Download CV
+            </a>
+          </div>
+          <p className="t-body measure text-fore2">
             Aspiring to build a career at the intersection of product management, business
             analytics, and data science, and open to roles across all three. I enjoy solving
             ambiguous problems with data-driven approaches and translating insights into
@@ -59,18 +65,6 @@ export default function Home() {
             systems, trade-offs, and scale, while my work in analytics and product has
             grounded me in the craft of building things people actually need.
           </p>
-          <a
-            href="#"
-            className="t-btn inline-flex min-h-11 items-center gap-2 rounded-[6px] px-6 no-underline text-white bg-primary hover:bg-blue-hover transition-colors"
-          >
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-              fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-              <polyline points="7 10 12 15 17 10"/>
-              <line x1="12" y1="15" x2="12" y2="3"/>
-            </svg>
-            Download CV
-          </a>
         </div>
       </section>
 
@@ -84,7 +78,7 @@ export default function Home() {
       {/* ── ABOUT ── */}
       <section
         id="about"
-        className="px-6 md:px-12 py-12 grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-6 lg:gap-12 items-start bg-secondary border-y border-border"
+        className="px-6 md:px-12 py-12 grid grid-cols-1 lg:grid-cols-[7fr_5fr] gap-6 lg:gap-12 items-start bg-secondary border-y border-border"
       >
         <div>
           <p className="t-label mb-2">Background</p>
@@ -95,36 +89,35 @@ export default function Home() {
               at IIT Kharagpur. My engineering foundation gives me a unique perspective on
               problem-solving, combining analytical rigour with systems thinking.
             </p>
-            <blockquote className="my-6 border-l-[3px] border-border pl-4">
+            <blockquote className="mt-6 border-l-[3px] border-border pl-4">
               <p className="text-foreground">
                 I enjoy working on ambiguous problems where data meets strategy: optimizing
                 marketing budgets, tearing down products to improve retention, or building
                 deep learning models for engineering applications.
               </p>
             </blockquote>
-            <p>
-              I&apos;ve interned as a{" "}
-              <strong className="text-foreground">Product Management Intern at DevLaunch</strong>,
-              where I architected user flows, authored PRDs for 15+ features, and coordinated
-              a 17-member cross-functional team. Previously, I worked as a{" "}
-              <strong className="text-foreground">Business Analyst Intern at SCMYuga Technologies</strong>,
-              evaluating India&apos;s logistics infrastructure.
-            </p>
           </div>
         </div>
-        <div className="lg:pt-6">
-          <a
-            href="#"
-            className="t-btn inline-flex min-h-11 items-center gap-2 rounded-[6px] px-6 no-underline whitespace-nowrap text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
-          >
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-              fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-              <polyline points="7 10 12 15 17 10"/>
-              <line x1="12" y1="15" x2="12" y2="3"/>
-            </svg>
-            Download CV
-          </a>
+        <div className="grid gap-4 lg:pt-[26px]">
+          <div className="rounded-[10px] p-6 bg-card border border-border">
+            <span className="t-tag inline-block rounded-[6px] px-2 mb-2 text-primary border border-primary">
+              Internship
+            </span>
+            <h3 className="t-card-title text-foreground">Product Management Intern</h3>
+            <p className="t-meta mb-2">DevLaunch</p>
+            <p className="t-body text-fore2">
+              Architected user flows, authored PRDs for 15+ features, and coordinated a
+              17-member cross-functional team.
+            </p>
+          </div>
+          <div className="rounded-[10px] p-6 bg-card border border-border">
+            <span className="t-tag inline-block rounded-[6px] px-2 mb-2 text-primary border border-primary">
+              Internship
+            </span>
+            <h3 className="t-card-title text-foreground">Business Analyst Intern</h3>
+            <p className="t-meta mb-2">SCMYuga Technologies</p>
+            <p className="t-body text-fore2">Evaluated India&apos;s logistics infrastructure.</p>
+          </div>
         </div>
       </section>
 
