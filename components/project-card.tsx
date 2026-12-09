@@ -7,7 +7,7 @@ export function ProjectCard({ project }: { project: Project }) {
   return (
     <a
       href={href}
-      className="group flex flex-col overflow-hidden rounded-[10px] border border-border bg-card no-underline transition-colors hover:border-primary"
+      className="group flex flex-col overflow-hidden rounded-[10px] border border-border bg-card shadow-md no-underline transition-[border-color,box-shadow] hover:border-primary hover:shadow-lg"
     >
       <div className="relative aspect-[16/10] w-full bg-secondary">
         {thumbnail && (

@@ -1,6 +1,7 @@
 import Image from "next/image"
 import { Header } from "@/components/header"
 import { GithubIcon, LinkedinIcon } from "@/components/icons"
+import { InternshipCard, type Internship } from "@/components/internship-card"
 import { ProjectsShowcase } from "@/components/projects-showcase"
 import { projects } from "@/lib/projects"
 
@@ -8,6 +9,22 @@ import { projects } from "@/lib/projects"
 const degreeWork: { title: string; subtitle: string; href?: string }[] = [
   { title: "Bachelor thesis", subtitle: "VR adoption divergence", href: "/projects/vr-adoption" },
   { title: "M.Tech thesis", subtitle: "Four-bar linkage defect scoring and classification" },
+]
+
+// Four internship slots shown in About. Slots without a role show a placeholder until their details are added.
+const internships: Internship[] = [
+  {
+    role: "Product Management Intern",
+    company: "DevLaunch",
+    summary: "Architected user flows, authored PRDs for 15+ features, and coordinated a 17-member cross-functional team.",
+  },
+  {
+    role: "Business Analyst Intern",
+    company: "SCMYuga Technologies",
+    summary: "Evaluated India's logistics infrastructure.",
+  },
+  {},
+  {},
 ]
 
 export default function Home() {
@@ -34,8 +51,7 @@ export default function Home() {
                 letterSpacing: "-0.045em",
               }}
             >
-              <span className="block">Aman</span>
-              <span className="block">Tater</span>
+              <span>Aman</span> <span>Tater</span>
             </h1>
             <p className="mt-4 text-fore2" style={{ fontSize: "18px", lineHeight: 1.4 }}>
               Mechanical Engineering &middot; IIT Kharagpur
@@ -103,7 +119,7 @@ export default function Home() {
 
           {/* right: paragraph */}
           <div className="flex flex-col justify-center border-t border-border pt-12 min-[1184px]:border-t-0 min-[1184px]:border-l min-[1184px]:pt-0 min-[1184px]:pl-12">
-            <p className="max-w-[660px] text-fore2 text-[18px] sm:text-[20px]" style={{ lineHeight: 1.62 }}>
+            <p className="max-w-[660px] text-fore2 text-[16px] sm:text-[17px]" style={{ lineHeight: 1.62 }}>
               Aspiring to build a career at the intersection of{" "}
               <strong className="font-semibold text-foreground">product management</strong>,{" "}
               <strong className="font-semibold text-foreground">business analytics</strong>, and{" "}
@@ -149,25 +165,9 @@ export default function Home() {
           </div>
         </div>
         <div className="grid gap-4 lg:pt-[26px]">
-          <div className="rounded-[10px] p-6 bg-card border border-border">
-            <span className="t-tag inline-block rounded-[6px] px-2 mb-2 text-primary border border-primary">
-              Internship
-            </span>
-            <h3 className="t-card-title text-foreground">Product Management Intern</h3>
-            <p className="t-meta mb-2">DevLaunch</p>
-            <p className="t-body text-fore2">
-              Architected user flows, authored PRDs for 15+ features, and coordinated a
-              17-member cross-functional team.
-            </p>
-          </div>
-          <div className="rounded-[10px] p-6 bg-card border border-border">
-            <span className="t-tag inline-block rounded-[6px] px-2 mb-2 text-primary border border-primary">
-              Internship
-            </span>
-            <h3 className="t-card-title text-foreground">Business Analyst Intern</h3>
-            <p className="t-meta mb-2">SCMYuga Technologies</p>
-            <p className="t-body text-fore2">Evaluated India&apos;s logistics infrastructure.</p>
-          </div>
+          {internships.map((internship, index) => (
+            <InternshipCard key={index} internship={internship} />
+          ))}
         </div>
       </section>
 
