@@ -73,7 +73,7 @@ export const projects: Project[] = [
     description:
       "Two seasons of ball-by-ball data turned into seven independent ways to look at a player, with all logic in SQL views and a live dashboard, and deliberately no single blended rating.",
     tags: ["SQL", "Postgres", "Evidence.dev", "Dashboard Design"],
-    categories: ["SQL Analytics", "Business Analytics"],
+    categories: ["SQL Analytics", "Product Development"],
     stats: [
       { label: "Deliveries", value: "34,812" },
       { label: "Evaluation Axes", value: "7" },
