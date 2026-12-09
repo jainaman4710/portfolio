@@ -8,7 +8,6 @@ const NAV_LINKS = [
   { label: "Projects",  href: "/#projects"  },
   { label: "About",     href: "/#about"     },
   { label: "Education", href: "/#education" },
-  { label: "Skills",    href: "/#skills"    },
   { label: "Contact",   href: "/#contact"   },
 ]
 
@@ -19,23 +18,21 @@ export function Header() {
     <header
       className="fixed left-0 right-0 top-0 z-50 backdrop-blur-md border-b border-border bg-background/88"
     >
-      <div className="flex h-[60px] items-center justify-between px-4 sm:px-10">
+      <div className="flex h-[60px] items-center justify-between px-6 md:px-12">
         <Link
           href="/"
-          className="font-serif font-semibold no-underline text-foreground"
-          style={{ fontSize: "1.15rem" }}
+          className="t-card-title no-underline text-foreground"
           onClick={() => setIsMenuOpen(false)}
         >
           Aman Tater
         </Link>
 
-        <nav className="hidden items-center gap-8 sm:flex">
+        <nav className="hidden items-center gap-6 sm:flex">
           {NAV_LINKS.map(({ label, href }) => (
             <Link
               key={label}
               href={href}
-              className="py-3 no-underline transition-colors text-primary hover:text-blue-hover"
-              style={{ fontSize: "13px", letterSpacing: "0.03em" }}
+              className="t-ui py-3 no-underline transition-colors text-primary hover:text-blue-hover"
             >
               {label}
             </Link>
@@ -63,8 +60,7 @@ export function Header() {
           </a>
           <a
             href="mailto:amantater026@gmail.com"
-            className="font-mono no-underline transition-colors hidden md:inline-flex items-center min-h-11 px-2 text-primary hover:text-blue-hover"
-            style={{ fontSize: "12px" }}
+            className="t-ui no-underline transition-colors hidden md:inline-flex items-center min-h-11 px-2 text-primary hover:text-blue-hover"
           >
             amantater026@gmail.com
           </a>
@@ -108,8 +104,8 @@ export function Header() {
               key={label}
               href={href}
               onClick={() => setIsMenuOpen(false)}
-              className="no-underline text-primary border-b border-border"
-              style={{ fontSize: "14px", padding: "14px 20px" }}
+              className="t-ui no-underline text-primary border-b border-border"
+              style={{ padding: "16px 24px" }}
             >
               {label}
             </Link>

@@ -13,7 +13,7 @@ export function ProjectsShowcase({ projects }: { projects: Project[] }) {
   return (
     <div>
       {/* Filter pills */}
-      <div className="flex flex-wrap gap-2 mb-8">
+      <div className="flex flex-wrap gap-2 mb-6">
         {categories.map((cat) => {
           const isActive = cat === active
           return (
@@ -21,12 +21,11 @@ export function ProjectsShowcase({ projects }: { projects: Project[] }) {
               key={cat}
               onClick={() => setActive(cat)}
               aria-pressed={isActive}
-              className={`font-mono uppercase rounded-full transition-colors border ${
+              className={`t-ui rounded-[6px] px-4 py-2 transition-colors border ${
                 isActive
                   ? "border-primary bg-primary text-white"
                   : "border-border bg-card text-primary hover:border-primary hover:text-blue-hover"
               }`}
-              style={{ fontSize: "10px", letterSpacing: "0.06em", padding: "6px 14px" }}
             >
               {cat}
             </button>
@@ -39,41 +38,42 @@ export function ProjectsShowcase({ projects }: { projects: Project[] }) {
           <a
             key={p.id}
             href={p.href}
-            className="relative block rounded-2xl no-underline transition-colors bg-card border border-border hover:border-primary"
-            style={{ padding: "2rem" }}
+            className="relative block rounded-[10px] p-6 no-underline transition-colors bg-card border border-border hover:border-primary"
           >
-            <span className="absolute top-6 right-6 text-primary" aria-hidden="true">
-              &#x2197;
-            </span>
+            <svg
+              className="absolute top-6 right-6 text-primary"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg>
             <div className="flex flex-wrap gap-2 mb-4 pr-8">
               {p.categories.map((c) => (
                 <span
                   key={c}
-                  className="font-mono uppercase inline-block rounded-full text-primary border border-primary"
-                  style={{ fontSize: "10px", padding: "3px 10px", letterSpacing: "0.06em" }}
+                  className="t-tag inline-block rounded-[6px] px-2 text-primary border border-primary"
                 >
                   {c}
                 </span>
               ))}
             </div>
-            <h3 className="font-serif font-normal mb-1 leading-snug text-foreground" style={{ fontSize: "1.2rem" }}>
-              {p.title}
-            </h3>
-            <p className="font-mono mb-3 text-fore2" style={{ fontSize: "11px" }}>
-              {p.subtitle}
-            </p>
-            <p className="leading-[1.75] mb-6 text-fore2" style={{ fontSize: "13px" }}>
-              {p.description}
-            </p>
-            <div className="flex flex-wrap gap-5">
+            <h3 className="t-card-title mb-2 text-foreground">{p.title}</h3>
+            <p className="t-meta mb-4">{p.subtitle}</p>
+            <p className="t-body mb-6 text-fore2">{p.description}</p>
+            <div className="flex flex-wrap gap-x-6 gap-y-4">
               {p.stats.map((s) => (
                 <div key={s.label}>
-                  <span className="font-mono font-medium block text-foreground" style={{ fontSize: "15px" }}>
-                    {s.value}
-                  </span>
-                  <span className="uppercase text-fore2" style={{ fontSize: "10px", letterSpacing: "0.05em" }}>
-                    {s.label}
-                  </span>
+                  <span className="t-stat tnum block text-foreground">{s.value}</span>
+                  <span className="t-label">{s.label}</span>
                 </div>
               ))}
             </div>
