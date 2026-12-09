@@ -68,6 +68,7 @@ export const projects: Project[] = [
       { value: "4 of 50", label: "Discount-led states" },
     ],
     tools: ["Python", "SQL", "Power BI"],
+    thumbnail: thumbnailPath("customer-loyalty-thumbnail.png"),
     href: "/projects/customer_loyalty_portfolio.html",
   },
   {
@@ -97,6 +98,7 @@ export const projects: Project[] = [
       { value: "8,192", label: "Latent dimensions" },
     ],
     tools: ["TensorFlow", "Keras", "Autoencoder", "Dice Loss"],
+    thumbnail: thumbnailPath("autoencoder-topology-thumbnail.png"),
     href: "/projects/autoencoder_report.html",
   },
   {
@@ -111,6 +113,7 @@ export const projects: Project[] = [
       { value: "1,639", label: "hubs and 2,750 corridors modelled" },
     ],
     tools: ["PyTorch Geometric", "GATv2", "NetworkX", "Streamlit"],
+    thumbnail: thumbnailPath("gnn-eta-prediction-thumbnail.png"),
     href: "/projects/GNN_ETA_prediction.html",
   },
   {
@@ -140,6 +143,7 @@ export const projects: Project[] = [
       { value: "3.85:1", label: "Target LTV:CAC by Year 3, up from 1.49:1" },
     ],
     tools: ["Unit economics", "LTV:CAC model", "Oliver loyalty model", "Pricing architecture"],
+    thumbnail: thumbnailPath("amorist-perfumes-thumbnail.png"),
     href: "/projects/amorist_case_study.html",
   },
   {
@@ -184,6 +188,7 @@ export const projects: Project[] = [
       { value: "6", label: "Companies benchmarked across sectors" },
     ],
     tools: ["Benchmarking", "LCA", "Policy design", "Chart.js"],
+    thumbnail: thumbnailPath("ethical-supply-chain-electronics-thumbnail.png"),
     href: "/projects/ethical_supply_chain_dashboard.html",
   },
   {
@@ -227,6 +232,7 @@ export const projects: Project[] = [
       { value: "151 min", label: "Social media time" },
     ],
     tools: [],
+    thumbnail: thumbnailPath("mirage-boredom-thumbnail.png"),
     href: "/projects/mirage_dashboard.html",
   },
   {
