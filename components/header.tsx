@@ -34,7 +34,7 @@ export function Header() {
             <Link
               key={label}
               href={href}
-              className="no-underline transition-colors text-primary hover:text-blue-hover"
+              className="py-3 no-underline transition-colors text-primary hover:text-blue-hover"
               style={{ fontSize: "13px", letterSpacing: "0.03em" }}
             >
               {label}
@@ -42,13 +42,13 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-1">
           <a
             href="https://www.linkedin.com/in/aman-tater"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
-            className="transition-colors text-primary hover:text-blue-hover"
+            className="inline-flex h-11 w-11 items-center justify-center transition-colors text-primary hover:text-blue-hover"
           >
             <LinkedinIcon className="h-4 w-4" />
           </a>
@@ -57,15 +57,13 @@ export function Header() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
-            className="transition-colors text-primary hover:text-blue-hover"
+            className="inline-flex h-11 w-11 items-center justify-center transition-colors text-primary hover:text-blue-hover"
           >
             <GithubIcon className="h-4 w-4" />
           </a>
           <a
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=amantater026@gmail.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-mono no-underline transition-colors hidden md:inline text-primary hover:text-blue-hover"
+            href="mailto:amantater026@gmail.com"
+            className="font-mono no-underline transition-colors hidden md:inline-flex items-center min-h-11 px-2 text-primary hover:text-blue-hover"
             style={{ fontSize: "12px" }}
           >
             amantater026@gmail.com
@@ -74,7 +72,7 @@ export function Header() {
           {/* Mobile menu toggle — only shown below the `sm` breakpoint */}
           <button
             type="button"
-            className="flex items-center justify-center sm:hidden text-primary"
+            className="flex h-11 w-11 items-center justify-center sm:hidden text-primary"
             aria-label={isMenuOpen ? "Close menu" : "Open menu"}
             aria-expanded={isMenuOpen}
             aria-controls="mobile-nav"

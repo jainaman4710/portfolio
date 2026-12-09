@@ -2,7 +2,7 @@ import { GithubIcon, LinkedinIcon } from "./icons"
 
 export function Footer() {
   return (
-    <footer className="px-6 sm:px-12 md:px-16 lg:px-20 py-7 flex flex-wrap items-center gap-4 border-t border-border bg-background">
+    <footer className="px-6 sm:px-12 md:px-16 lg:px-20 py-3 flex flex-wrap items-center gap-2 border-t border-border bg-background">
       <span className="font-mono text-fore2" style={{ fontSize: "11px" }}>
         &copy; {new Date().getFullYear()} Aman Tater
       </span>
@@ -11,7 +11,7 @@ export function Footer() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="LinkedIn"
-        className="text-primary hover:text-blue-hover transition-colors"
+        className="inline-flex h-11 w-11 items-center justify-center text-primary hover:text-blue-hover transition-colors"
       >
         <LinkedinIcon className="h-3.5 w-3.5" />
       </a>
@@ -20,7 +20,7 @@ export function Footer() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="GitHub"
-        className="text-primary hover:text-blue-hover transition-colors"
+        className="inline-flex h-11 w-11 items-center justify-center text-primary hover:text-blue-hover transition-colors"
       >
         <GithubIcon className="h-3.5 w-3.5" />
       </a>
