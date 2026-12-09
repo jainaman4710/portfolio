@@ -17,7 +17,7 @@ export default function Home() {
       {/* ── HERO ── */}
       <section
         id="home"
-        className="relative flex items-center overflow-hidden"
+        className="relative flex items-center overflow-hidden min-h-[75vh]"
         style={{ paddingTop: "60px" }}
       >
         {/* dot grid */}
@@ -40,7 +40,7 @@ export default function Home() {
         </div>
 
         {/* content */}
-        <div className="relative z-10 w-full px-6 md:px-12 py-12 grid grid-cols-1 lg:grid-cols-[5fr_7fr] gap-6 lg:gap-12 items-start">
+        <div className="relative z-10 w-full px-6 md:px-12 py-24 grid grid-cols-1 lg:grid-cols-[5fr_7fr] gap-6 lg:gap-12 items-start">
           <div>
             <h1 className="t-name mb-2 text-foreground">Aman Tater</h1>
             <p className="t-meta mb-6">Mechanical Engineering &middot; IIT Kharagpur</p>
@@ -153,13 +153,13 @@ export default function Home() {
       </section>
 
       {/* ── CONTACT ── */}
-      <section id="contact" className="px-6 md:px-12 py-12 bg-secondary border-t border-border">
+      <section id="contact" className="px-6 md:px-12 py-12 text-center bg-secondary border-t border-border">
         <p className="t-label mb-2">Get in touch</p>
         <h2 className="t-h2 mb-6 text-foreground">Contact</h2>
-        <p className="t-body measure mb-6 text-fore2">
+        <p className="t-body measure mx-auto mb-6 text-fore2">
           Interested in discussing opportunities, collaborations, or just want to connect?
         </p>
-        <div className="flex flex-wrap gap-4">
+        <div className="flex flex-wrap justify-center gap-4">
           <a
             href="mailto:amantater026@gmail.com"
             className="t-btn inline-flex min-h-11 items-center rounded-[6px] px-6 no-underline text-primary border border-primary hover:text-blue-hover hover:border-blue-hover transition-colors"
