@@ -2,7 +2,7 @@ import { Analytics } from '@vercel/analytics/next'
 import type { Metadata } from 'next'
 import './globals.css'
 
-const SITE_URL = 'https://v0-aman-tater.vercel.app'
+const SITE_URL = 'https://aman-tater-portfolio.vercel.app'
 const SITE_TITLE = 'Aman Tater | Product, Analytics & Data Science'
 const SITE_DESCRIPTION =
   'Portfolio of Aman Tater - M.Tech Dual Degree at IIT Kharagpur. Showcasing work in Product Management, Business Analytics, and Data Science.'

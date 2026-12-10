@@ -195,7 +195,7 @@ export default function Home() {
               <p className="t-ui font-semibold mb-2 text-foreground">
                 Indian Institute of Technology, Kharagpur
               </p>
-              <p className="t-meta tnum mb-4">Nov 2022 &ndash; 2027 (expected)</p>
+              <p className="t-meta tnum mb-4">Nov 2022 &ndash; May 2027 (expected)</p>
               <p className="t-body measure text-fore2">
                 A five-year integrated programme combining a B.Tech in Mechanical Engineering
                 with an M.Tech specialisation in Mechanical System Design.
