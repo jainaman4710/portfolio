@@ -220,3 +220,19 @@
   .tnum { font-variant-numeric: tabular-nums; }
   .measure { max-width: 65ch; }
 }
+
+/* Page gutters: 24px on phones, 48px from 768px, and content capped at --content-max
+   on wide screens (padding grows so backgrounds and borders still span the full width). */
+:root { --content-max: 1184px; }
+@layer components {
+  .px-page {
+    padding-left: max(24px, calc((100% - var(--content-max)) / 2));
+    padding-right: max(24px, calc((100% - var(--content-max)) / 2));
+  }
+  @media (min-width: 768px) {
+    .px-page {
+      padding-left: max(48px, calc((100% - var(--content-max)) / 2));
+      padding-right: max(48px, calc((100% - var(--content-max)) / 2));
+    }
+  }
+}

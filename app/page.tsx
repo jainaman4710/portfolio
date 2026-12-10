@@ -39,7 +39,7 @@ export default function Home() {
         className="flex min-h-[calc(100svh-96px)] [@media(max-height:640px)]:min-h-0"
         style={{ paddingTop: "60px" }}
       >
-        <div className="w-full px-6 md:px-12 pt-6 pb-12 grid grid-cols-1 min-[1184px]:grid-cols-2 gap-12">
+        <div className="w-full px-page pt-6 pb-12 grid grid-cols-1 min-[1184px]:grid-cols-2 gap-12">
           {/* left: name, subtitle, actions */}
           <div className="flex flex-col justify-center">
             <h1
@@ -135,7 +135,7 @@ export default function Home() {
       </section>
 
       {/* ── PROJECTS ── */}
-      <section id="projects" className="px-6 md:px-12 pt-6 pb-12 bg-background border-t border-border">
+      <section id="projects" className="px-page pt-6 pb-12 bg-background border-t border-border">
         <p className="t-label mb-2">Proof of work</p>
         <h2 className="t-h2 mb-6 text-foreground">Projects</h2>
         <ProjectsShowcase projects={projects} />
@@ -144,7 +144,7 @@ export default function Home() {
       {/* ── ABOUT ── */}
       <section
         id="about"
-        className="px-6 md:px-12 py-12 grid grid-cols-1 lg:grid-cols-[7fr_5fr] gap-6 lg:gap-12 items-start bg-secondary border-y border-border"
+        className="px-page py-12 grid grid-cols-1 lg:grid-cols-[7fr_5fr] gap-6 lg:gap-12 items-start bg-secondary border-y border-border"
       >
         <div>
           <p className="t-label mb-2">Background</p>
@@ -172,7 +172,7 @@ export default function Home() {
       </section>
 
       {/* ── EDUCATION ── */}
-      <section id="education" className="px-6 md:px-12 py-12 bg-background">
+      <section id="education" className="px-page py-12 bg-background">
         <p className="t-label mb-2">Academic background</p>
         <h2 className="t-h2 mb-6 text-foreground">Education</h2>
         <div className="grid grid-cols-1 min-[860px]:grid-cols-[1fr_minmax(420px,34%)] gap-6 rounded-[10px] p-6 bg-card border border-border">
@@ -249,7 +249,7 @@ export default function Home() {
       </section>
 
       {/* ── CONTACT ── */}
-      <section id="contact" className="px-6 md:px-12 py-12 text-center bg-secondary border-t border-border">
+      <section id="contact" className="px-page py-12 text-center bg-secondary border-t border-border">
         <p className="t-label mb-2">Get in touch</p>
         <h2 className="t-h2 mb-6 text-foreground">Contact</h2>
         <p className="t-body measure mx-auto mb-6 text-fore2">
