@@ -135,7 +135,7 @@ export default function Home() {
       </section>
 
       {/* ── PROJECTS ── */}
-      <section id="projects" className="px-6 md:px-12 pt-6 pb-12 bg-card border-t border-border">
+      <section id="projects" className="px-6 md:px-12 pt-6 pb-12 bg-background border-t border-border">
         <p className="t-label mb-2">Proof of work</p>
         <h2 className="t-h2 mb-6 text-foreground">Projects</h2>
         <ProjectsShowcase projects={projects} />
