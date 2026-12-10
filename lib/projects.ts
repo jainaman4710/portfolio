@@ -204,7 +204,7 @@ export const projects: Project[] = [
     ],
     tools: ["Benchmarking", "LCA", "Policy design", "Chart.js"],
     thumbnail: thumbnailPath("ethical-supply-chain-electronics-thumbnail.png"),
-    thumbnailBg: "#E4F2EA",
+    thumbnailBg: "#F2F7EE",
     href: "/projects/ethical_supply_chain_dashboard.html",
   },
   {
