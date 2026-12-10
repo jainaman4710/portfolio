@@ -21,7 +21,7 @@ export function ProjectsShowcase({ projects }: { projects: Project[] }) {
               key={filter}
               onClick={() => setActive(filter)}
               aria-pressed={isActive}
-              className={`t-ui rounded-[6px] px-4 py-2 transition-colors border ${
+              className={`t-ui rounded-[6px] px-3 py-2 transition-colors border ${
                 isActive
                   ? "border-primary bg-primary text-white"
                   : "border-border bg-card text-primary hover:border-primary hover:text-blue-hover"
@@ -33,7 +33,7 @@ export function ProjectsShowcase({ projects }: { projects: Project[] }) {
         })}
       </div>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
         {visible.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}

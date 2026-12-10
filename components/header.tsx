@@ -18,7 +18,7 @@ export function Header() {
     <header
       className="fixed left-0 right-0 top-0 z-50 backdrop-blur-md border-b border-border bg-background/88"
     >
-      <div className="flex h-[60px] items-center justify-between px-6 md:px-12">
+      <div className="flex h-[60px] items-center justify-between px-page">
         <Link
           href="/"
           className="t-card-title no-underline text-foreground"
