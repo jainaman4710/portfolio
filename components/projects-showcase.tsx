@@ -1,15 +1,15 @@
 "use client"
 
 import { useState } from "react"
-import { PRIMARY_TYPE_ORDER, type Project } from "@/lib/projects"
+import { CATEGORY_ORDER, type Project } from "@/lib/projects"
 import { ProjectCard } from "@/components/project-card"
 
 export function ProjectsShowcase({ projects }: { projects: Project[] }) {
-  const usedTypes = new Set(projects.map((p) => p.primaryType))
-  const filters = ["All", ...PRIMARY_TYPE_ORDER.filter((type) => usedTypes.has(type))]
+  const usedCategories = new Set(projects.flatMap((p) => p.categories))
+  const filters = ["All", ...CATEGORY_ORDER.filter((c) => usedCategories.has(c))]
   const [active, setActive] = useState("All")
 
-  const visible = active === "All" ? projects : projects.filter((p) => p.primaryType === active)
+  const visible = active === "All" ? projects : projects.filter((p) => p.categories.includes(active))
 
   return (
     <div>
@@ -33,7 +33,7 @@ export function ProjectsShowcase({ projects }: { projects: Project[] }) {
         })}
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
         {visible.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}
