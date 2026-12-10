@@ -6,21 +6,26 @@ export interface ProjectImpact {
 export interface Project {
   id: string
   title: string
-  primaryType: string
+  categories: string[]
   summary: string
   impact: ProjectImpact[]
   tools: string[]
   thumbnail?: string
+  // Flat background colour of the thumbnail image, so the frame blends with it
+  thumbnailBg?: string
   href: string
 }
 
-export const PRIMARY_TYPE_ORDER = [
-  "PM",
-  "Analytics",
+// Filter labels (Title Case). A project can carry more than one.
+export const CATEGORY_ORDER = [
+  "Research",
+  "Product Management",
   "Business Analytics",
-  "DS/ML",
-  "Strategy",
   "Product Development",
+  "Market Research",
+  "ML/DL",
+  "Business Strategy",
+  "SQL Analytics",
 ]
 
 const thumbnailPath = (file: string) => `/projects/thumbnails/${file}`
@@ -29,7 +34,7 @@ export const projects: Project[] = [
   {
     id: "vr-adoption",
     title: "VR Adoption Divergence: B2B vs B2C",
-    primaryType: "Business Analytics",
+    categories: ["Research", "Market Research"],
     summary:
       "Investigated why enterprise VR adoption grows while consumer VR stalls, across consumers, technologies and producers.",
     impact: [
@@ -39,12 +44,13 @@ export const projects: Project[] = [
     ],
     tools: ["Modified UTAUT2", "SEM", "ANOVA", "R"],
     thumbnail: thumbnailPath("vr-adoption-divergence-thumbnail.png"),
+    thumbnailBg: "#EAF1FD",
     href: "/projects/vr_adoption_btp.html",
   },
   {
     id: "hospitality-revenue",
     title: "Hotel Revenue Leakage and Pricing",
-    primaryType: "Analytics",
+    categories: ["Business Analytics"],
     summary:
       "Found and sized revenue leakage across a 25-hotel chain, then back-tested a cancellation policy and dynamic pricing.",
     impact: [
@@ -54,12 +60,13 @@ export const projects: Project[] = [
     ],
     tools: ["Python", "pandas", "matplotlib", "seaborn"],
     thumbnail: thumbnailPath("hospitality-revenue-optimization-thumbnail.png"),
+    thumbnailBg: "#FAF7F2",
     href: "/projects/hospitality_revenue_report.html",
   },
   {
     id: "customer-loyalty-analytics",
     title: "Customer Loyalty and Demand Analytics",
-    primaryType: "Analytics",
+    categories: ["Business Analytics", "SQL Analytics"],
     summary:
       "Built a weighted loyalty score on 3,900 retail customers to separate organic demand from discount-driven states.",
     impact: [
@@ -68,12 +75,14 @@ export const projects: Project[] = [
       { value: "4 of 50", label: "Discount-led states" },
     ],
     tools: ["Python", "SQL", "Power BI"],
+    thumbnail: thumbnailPath("customer-loyalty-thumbnail.png"),
+    thumbnailBg: "#E1F5EE",
     href: "/projects/customer_loyalty_portfolio.html",
   },
   {
     id: "ipl-player-analysis",
     title: "IPL Pre-Auction Player Evaluation",
-    primaryType: "Analytics",
+    categories: ["SQL Analytics", "Product Development"],
     summary:
       "Built a pre-auction tool that helps decide whether to retain, release or bid on an IPL player, from ball-by-ball data.",
     impact: [
@@ -83,12 +92,13 @@ export const projects: Project[] = [
     ],
     tools: ["PostgreSQL", "Evidence.dev", "Cloudflare"],
     thumbnail: thumbnailPath("ipl-thumbnail.png"),
+    thumbnailBg: "#EAF0FA",
     href: "/projects/ipl_player_analysis.html",
   },
   {
     id: "autoencoder",
     title: "Autoencoder for Topology Optimization",
-    primaryType: "DS/ML",
+    categories: ["ML/DL"],
     summary:
       "Trained a convolutional autoencoder to predict optimal 2D layouts from loads and supports, as a fast FEM surrogate.",
     impact: [
@@ -97,12 +107,14 @@ export const projects: Project[] = [
       { value: "8,192", label: "Latent dimensions" },
     ],
     tools: ["TensorFlow", "Keras", "Autoencoder", "Dice Loss"],
+    thumbnail: thumbnailPath("autoencoder-thumbnail.png"),
+    thumbnailBg: "#EFE9FB",
     href: "/projects/autoencoder_report.html",
   },
   {
     id: "gnn-eta-prediction",
     title: "Graph-Based ETA Prediction",
-    primaryType: "DS/ML",
+    categories: ["ML/DL"],
     summary:
       "Built a graph attention model to predict Delhivery delivery delays across a 1,639-hub logistics network.",
     impact: [
@@ -111,12 +123,14 @@ export const projects: Project[] = [
       { value: "1,639", label: "hubs and 2,750 corridors modelled" },
     ],
     tools: ["PyTorch Geometric", "GATv2", "NetworkX", "Streamlit"],
+    thumbnail: thumbnailPath("graph-eta-prediction-thumbnail.png"),
+    thumbnailBg: "#F8FAFC",
     href: "/projects/GNN_ETA_prediction.html",
   },
   {
     id: "promptassist",
     title: "PromptAssist",
-    primaryType: "PM",
+    categories: ["Product Management", "Product Development"],
     summary:
       "Built a Chrome extension that audits a rough prompt, fixes only what it finds, and asks before rewriting.",
     impact: [
@@ -126,12 +140,13 @@ export const projects: Project[] = [
     ],
     tools: ["Gemini API", "Chrome MV3", "Eval harness"],
     thumbnail: thumbnailPath("promptassist-pipeline-thumbnail.png"),
+    thumbnailBg: "#E8EFFC",
     href: "/projects/promptassist_case_study.html",
   },
   {
     id: "amorist-perfumes",
     title: "Scaling Desire: Amorist Perfumes",
-    primaryType: "Strategy",
+    categories: ["Business Strategy"],
     summary:
       "Diagnosed a discount-dependent D2C fragrance brand and planned a 3-year rebuild of pricing, portfolio and retention.",
     impact: [
@@ -140,12 +155,14 @@ export const projects: Project[] = [
       { value: "3.85:1", label: "Target LTV:CAC by Year 3, up from 1.49:1" },
     ],
     tools: ["Unit economics", "LTV:CAC model", "Oliver loyalty model", "Pricing architecture"],
+    thumbnail: thumbnailPath("amorist-thumbnail.png"),
+    thumbnailBg: "#F3F4F6",
     href: "/projects/amorist_case_study.html",
   },
   {
     id: "credit-card-fraud",
     title: "Credit Card Fraud Detection",
-    primaryType: "DS/ML",
+    categories: ["ML/DL"],
     summary:
       "Compared fraud classifiers on SMOTE-balanced card transaction data to find the best detector for rare fraud.",
     impact: [
@@ -155,12 +172,13 @@ export const projects: Project[] = [
     ],
     tools: ["XGBoost", "SMOTE", "Keras", "Feature engineering"],
     thumbnail: thumbnailPath("credit-card-fraud-detection-thumbnail.png"),
+    thumbnailBg: "#F4F6FA",
     href: "/projects/credit_card_fraud_dashboard.html",
   },
   {
     id: "electromart-analytics",
     title: "ElectroMart Budget Optimisation",
-    primaryType: "Analytics",
+    categories: ["Business Analytics"],
     summary:
       "Reallocated an electronics retailer’s fixed ₹846 Cr marketing budget across 9 channels to lift projected revenue.",
     impact: [
@@ -170,12 +188,13 @@ export const projects: Project[] = [
     ],
     tools: ["Python", "Ridge regression", "Gradient ascent", "dCor"],
     thumbnail: thumbnailPath("electromart-budget-optimisation-thumbnail.png"),
+    thumbnailBg: "#F3F5F7",
     href: "/projects/electromart_dashboard.html",
   },
   {
     id: "ethical-supply-chain",
     title: "Ethical Supply Chain in Electronics",
-    primaryType: "PM",
+    categories: ["Research", "Business Strategy"],
     summary:
       "Mapped ethical and carbon risks across six electronics supply chain stages and proposed five fix areas.",
     impact: [
@@ -184,12 +203,14 @@ export const projects: Project[] = [
       { value: "6", label: "Companies benchmarked across sectors" },
     ],
     tools: ["Benchmarking", "LCA", "Policy design", "Chart.js"],
+    thumbnail: thumbnailPath("ethical-supply-chain-electronics-thumbnail.png"),
+    thumbnailBg: "#E4F2EA",
     href: "/projects/ethical_supply_chain_dashboard.html",
   },
   {
     id: "fitpass-engagement",
     title: "FITPASS User Engagement Strategy",
-    primaryType: "PM",
+    categories: ["Product Management"],
     summary:
       "Planned how FITPASS can keep users coming back, fixing generic plans, no community and a costly first step.",
     impact: [
@@ -199,12 +220,13 @@ export const projects: Project[] = [
     ],
     tools: ["User personas", "MoSCoW", "RICE", "Go-to-market"],
     thumbnail: thumbnailPath("fitpass-engagement-thumbnail.png"),
+    thumbnailBg: "#F7F8FA",
     href: "/projects/fitpass_dashboard.html",
   },
   {
     id: "linguafly-roadmap",
     title: "LinguaFly Product Roadmap",
-    primaryType: "PM",
+    categories: ["Product Management"],
     summary:
       "Planned a 90-day MVP roadmap for a language app that fast-tracks Indian students heading abroad on a deadline.",
     impact: [
@@ -214,25 +236,29 @@ export const projects: Project[] = [
     ],
     tools: ["RICE", "MoSCoW", "Business Model Canvas"],
     thumbnail: thumbnailPath("linguafly-roadmap-thumbnail.png"),
+    thumbnailBg: "#F5F2EC",
     href: "/projects/linguafly-casestudy.html",
   },
   {
     id: "mirage-boredom",
     title: "Mirage: Bringing Boredom Back",
-    primaryType: "Product Development",
+    categories: ["Product Development"],
     summary:
-      "A product concept addressing the disappearance of idle, unstructured time in an always-on digital environment, and its cost to creativity and deep thought.",
+      "Designed a smart mirror that turns idle moments into calm visuals, plus its rollout plan and success metrics.",
     impact: [
-      { value: "400 min", label: "Daily screen time" },
-      { value: "151 min", label: "Social media time" },
+      { value: "2", label: "product variants: home and public spaces" },
+      { value: "24 mo", label: "phased go-to-market plan" },
+      { value: "₹15K", label: "est. unit cost, home variant" },
     ],
-    tools: [],
+    tools: ["Product design", "GTM", "Metrics", "Pi + ToF"],
+    thumbnail: thumbnailPath("mirage-thumbnail.png"),
+    thumbnailBg: "#F7F4F0",
     href: "/projects/mirage_dashboard.html",
   },
   {
     id: "nykaa-teardown",
     title: "Nykaa Product Teardown",
-    primaryType: "PM",
+    categories: ["Product Management", "Market Research"],
     summary:
       "Analysed 1,768 Nykaa Play Store reviews to find why users do not return and ranked four product fixes by RICE.",
     impact: [
@@ -242,12 +268,13 @@ export const projects: Project[] = [
     ],
     tools: ["TextBlob", "Root cause", "MoSCoW", "RICE"],
     thumbnail: thumbnailPath("nykaa-teardown-thumbnail.png"),
+    thumbnailBg: "#F7F5F3",
     href: "/projects/nykaa_dashboard.html",
   },
   {
     id: "tata-neu-teardown",
     title: "Tata Neu Super App Teardown",
-    primaryType: "PM",
+    categories: ["Product Management", "Market Research"],
     summary:
       "Redesigned Tata Neu's homepage and grocery flow to fix discoverability and personalisation gaps in the super app.",
     impact: [
@@ -257,6 +284,7 @@ export const projects: Project[] = [
     ],
     tools: ["Survey", "Review analysis", "Wireframes", "RICE"],
     thumbnail: thumbnailPath("tata-neu-teardown-thumbnail.png"),
+    thumbnailBg: "#F4F2FA",
     href: "/projects/tata_neu_dashboard.html",
   },
 ]
