@@ -7,6 +7,8 @@ export interface Project {
   id: string
   title: string
   categories: string[]
+  // Optional shorter text for a category badge on this card. Filters keep the full name.
+  categoryLabels?: Record<string, string>
   summary: string
   impact: ProjectImpact[]
   tools: string[]
@@ -61,7 +63,7 @@ export const projects: Project[] = [
     tools: ["Python", "pandas", "matplotlib", "seaborn"],
     thumbnail: thumbnailPath("hospitality-revenue-optimization-thumbnail.png"),
     thumbnailBg: "#FAF7F2",
-    href: "/projects/hospitality_revenue_report.html",
+    href: "/projects/hospitality-revenue",
   },
   {
     id: "customer-loyalty-analytics",
@@ -131,6 +133,7 @@ export const projects: Project[] = [
     id: "promptassist",
     title: "PromptAssist",
     categories: ["Product Management", "Product Development"],
+    categoryLabels: { "Product Management": "PM" },
     summary:
       "Built a Chrome extension that audits a rough prompt, fixes only what it finds, and asks before rewriting.",
     impact: [
