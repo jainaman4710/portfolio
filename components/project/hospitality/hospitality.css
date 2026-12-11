@@ -1,0 +1,71 @@
+/* Page-only styles for the Hospitality revenue project. Shared styles are in app/projects/project.css. */
+
+/* Dataset cards */
+.data-card-icon { width: 40px; height: 40px; border-radius: var(--pf-r-sm); background: var(--pf-page); border: 1px solid var(--pf-line); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; margin-bottom: var(--pf-s2); }
+.data-card .rows { font-size: 1.25rem; font-weight: 600; line-height: 1.3; margin-bottom: 4px; }
+.data-card h3 { font-family: var(--pf-sans); font-size: 1rem; font-weight: 600; line-height: 1.4; margin-bottom: 4px; }
+.pf-card p { font-size: 14px; color: var(--pf-soft); line-height: 1.6; }
+.pf-note p { font-size: 14px; color: var(--pf-soft); line-height: 1.6; }
+
+/* Findings */
+.finding-card { display: flex; gap: var(--pf-s2); }
+.finding-num { font-family: var(--pf-serif); font-size: 2rem; font-weight: 600; color: var(--pf-soft); line-height: 1; flex-shrink: 0; width: 2.5rem; }
+.finding-card h4 { margin-bottom: 4px; }
+
+/* Solutions */
+.sol-panel { animation: pfFade .3s ease; }
+@keyframes pfFade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .sol-panel { animation: none; } }
+.policy-card { transition: border-color .2s; }
+.policy-card.selected { border-color: var(--pf-blue); }
+.policy-card .pf-chip { margin-bottom: var(--pf-s2); }
+.policy-card h4 { margin-bottom: var(--pf-s2); }
+.policy-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--pf-line); font-size: 14px; }
+.policy-row .label { color: var(--pf-soft); }
+.policy-row .val { color: var(--pf-text); font-weight: 600; }
+.policy-row.total { margin-top: 8px; border-bottom: 0; }
+.sat-label { display: flex; justify-content: space-between; font-size: 13px; color: var(--pf-soft); margin: var(--pf-s2) 0 4px; }
+.sat-track { height: 6px; background: var(--pf-line); border-radius: 3px; overflow: hidden; }
+.sat-fill { height: 100%; border-radius: 3px; background: var(--pf-blue); }
+.pricing-model { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--pf-s3); align-items: start; }
+@media (max-width: 1023px) { .pricing-model { grid-template-columns: minmax(0, 1fr); } }
+.var-card { margin-bottom: var(--pf-s2); }
+.var-card h4 { margin-bottom: var(--pf-s1); }
+.var-card .pf-code { margin-top: var(--pf-s2); }
+.var-card .pf-table { margin-top: var(--pf-s2); }
+.var-card .pf-table td:first-child { font-weight: 600; white-space: nowrap; }
+.var-card .pf-table td:nth-child(2) { white-space: nowrap; }
+.tier-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; }
+.tier-dot.t1 { background: #1E4E9C; } .tier-dot.t2 { background: #C4521F; } .tier-dot.t3 { background: #14958A; } /* same order as the scatter chart */
+.tier-notes h4 { margin-bottom: var(--pf-s1); }
+
+/* Results */
+.result-num { font-size: 2rem; font-weight: 600; line-height: 1.1; margin-bottom: 4px; }
+.result-icon { font-size: 1.25rem; margin-bottom: var(--pf-s1); }
+.result-label { font-size: 14px; color: var(--pf-soft); line-height: 1.4; }
+.result-card.pf-stat-key .result-num { color: var(--pf-accent); }
+.assume-row { display: flex; gap: var(--pf-s2); padding: 12px 0; border-bottom: 1px solid var(--pf-line); font-size: 14px; color: var(--pf-soft); line-height: 1.6; }
+.assume-row.assume-last { border-bottom: 0; }
+.assume-key { min-width: 80px; font-weight: 600; color: var(--pf-text); }
+.assume-row small { font-size: 13px; }
+.assume-note { font-size: 13px; color: var(--pf-soft); margin-top: var(--pf-s2); }
+
+/* Workflow */
+.workflow-steps { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--pf-s2); margin-bottom: var(--pf-s4); position: relative; }
+.workflow-steps::before { content: ''; position: absolute; top: 28px; left: 8%; right: 8%; height: 1px; background: var(--pf-line); }
+.wf-step { text-align: center; position: relative; }
+.wf-dot { width: 56px; height: 56px; border-radius: 50%; background: var(--pf-surface); border: 1px solid var(--pf-line); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; margin: 0 auto var(--pf-s2); transition: border-color .2s; }
+.wf-step:hover .wf-dot { border-color: var(--pf-blue); }
+.wf-step h4 { margin-bottom: 4px; }
+.wf-step p { font-size: 14px; color: var(--pf-soft); line-height: 1.5; }
+@media (max-width: 1023px) { .workflow-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } .workflow-steps::before { display: none; } }
+@media (max-width: 767px) { .workflow-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.phase-card { position: relative; overflow: hidden; }
+.phase-num { font-family: var(--pf-serif); font-size: 3.5rem; font-weight: 600; position: absolute; top: 0; right: var(--pf-s2); color: var(--pf-line); line-height: 1; }
+.phase-card .pf-chip { margin-bottom: var(--pf-s2); }
+.phase-card h4 { margin-bottom: 4px; }
+.phase-time { font-size: 14px; color: var(--pf-soft); margin-bottom: var(--pf-s2); }
+.phase-item { display: flex; gap: var(--pf-s1); align-items: flex-start; font-size: 14px; color: var(--pf-soft); margin-bottom: var(--pf-s1); line-height: 1.5; }
+.phase-item::before { content: '\2192'; color: var(--pf-soft); flex-shrink: 0; }
+.pf-footer p + p { margin-top: 4px; }
+@media (min-width: 768px) { .data-card-wide { grid-column: span 2; } }
