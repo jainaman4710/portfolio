@@ -236,3 +236,19 @@
     }
   }
 }
+
+/* Tighter page gutters for every section except Projects.
+   Phones 16px, 24px from 768px, content capped at --content-max-tight. */
+:root { --content-max-tight: 1312px; }
+@layer components {
+  .px-page-tight {
+    padding-left: max(16px, calc((100% - var(--content-max-tight)) / 2));
+    padding-right: max(16px, calc((100% - var(--content-max-tight)) / 2));
+  }
+  @media (min-width: 768px) {
+    .px-page-tight {
+      padding-left: max(24px, calc((100% - var(--content-max-tight)) / 2));
+      padding-right: max(24px, calc((100% - var(--content-max-tight)) / 2));
+    }
+  }
+}
