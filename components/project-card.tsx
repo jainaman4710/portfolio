@@ -25,12 +25,12 @@ const CATEGORY_ICONS: Record<string, LucideIcon> = {
 }
 
 export function ProjectCard({ project }: { project: Project }) {
-  const { href, title, categories, summary, impact, tools, thumbnail, thumbnailBg } = project
+  const { href, title, categories, categoryLabels, summary, impact, tools, thumbnail, thumbnailBg } = project
 
   return (
     <a
       href={href}
-      className="group flex h-full flex-col overflow-hidden rounded-[10px] border border-border bg-card no-underline transition-colors hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      className="group flex h-full flex-col overflow-hidden rounded-[10px] border-2 border-border bg-card no-underline transition-colors hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
     >
       {/* Thumbnail: image sits inside a matted frame; spare room at the bottom keeps the badges clear of it */}
       <div
@@ -58,10 +58,11 @@ export function ProjectCard({ project }: { project: Project }) {
             return (
               <li
                 key={category}
+                title={category}
                 className="t-tag inline-flex items-center gap-2 rounded-[6px] border border-primary bg-card px-2 py-1 text-primary ring-4 ring-card"
               >
                 {Icon && <Icon size={14} strokeWidth={2} aria-hidden="true" />}
-                {category}
+                {categoryLabels?.[category] ?? category}
               </li>
             )
           })}

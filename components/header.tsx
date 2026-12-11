@@ -5,10 +5,10 @@ import Link from "next/link"
 import { GithubIcon, LinkedinIcon } from "./icons"
 
 const NAV_LINKS = [
-  { label: "Projects",  href: "/#projects"  },
-  { label: "About",     href: "/#about"     },
-  { label: "Education", href: "/#education" },
-  { label: "Contact",   href: "/#contact"   },
+  { label: "Projects",    href: "/#projects"    },
+  { label: "Internships", href: "/#internships" },
+  { label: "Education",   href: "/#education"   },
+  { label: "Contact",     href: "/#contact"     },
 ]
 
 export function Header() {
@@ -18,7 +18,7 @@ export function Header() {
     <header
       className="fixed left-0 right-0 top-0 z-50 backdrop-blur-md border-b border-border bg-background/88"
     >
-      <div className="flex h-[60px] items-center justify-between px-page">
+      <div className="flex h-[60px] items-center justify-between px-page-tight">
         <Link
           href="/"
           className="t-card-title no-underline text-foreground"
