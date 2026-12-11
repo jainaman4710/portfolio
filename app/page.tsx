@@ -5,26 +5,70 @@ import { InternshipCard, type Internship } from "@/components/internship-card"
 import { ProjectsShowcase } from "@/components/projects-showcase"
 import { projects } from "@/lib/projects"
 
-// Degree work shown in Education. Add an `href` to make a row a link.
+// Degree work shown in Education. Every row links to its report PDF (opens in a new tab).
 const degreeWork: { title: string; subtitle: string; href?: string }[] = [
-  { title: "Bachelor thesis", subtitle: "VR adoption divergence", href: "/projects/vr-adoption" },
-  { title: "M.Tech thesis", subtitle: "Four-bar linkage defect scoring and classification" },
+  {
+    title: "Bachelor's Thesis Project (BTP)",
+    subtitle: "Exploring VR Adoption Divergence Between B2B and B2C Markets",
+    href: "/documents/bachelors-thesis-btp-report.pdf",
+  },
+  {
+    title: "Master's Thesis Project (MTP)",
+    subtitle: "Defect-Aware Representations of Planar Four-Bar Coupler Curves",
+    href: "/documents/masters-thesis-mtp-report.pdf",
+  },
 ]
 
-// Four internship slots shown in About. Slots without a role show a placeholder until their details are added.
+// Internships shown in their own section, newest first (from the CV).
+// Omit `impact` for an internship without numbers.
 const internships: Internship[] = [
+  {
+    role: "Business Analyst Intern",
+    company: "Jeevan Polymers",
+    period: "May 2026 \u2013 Jul 2026",
+    summary:
+      "Built a bottom-up cost model in Pandas to find which uPVC pipe SKUs are mispriced, then re-ranked them on demand-weighted profit pools and stress-tested the ranking against resin price swings.",
+    impact: [
+      { value: "47%", label: "of contribution from the thinnest-margin SKU" },
+      { value: "3", label: "resin price scenarios tested" },
+      { value: "2", label: "SKUs flip from cushion to erosion" },
+    ],
+  },
+  {
+    role: "Data Science Intern",
+    company: "Drippit",
+    period: "Dec 2025 \u2013 Jan 2026",
+    summary:
+      "Turned raw swipe logs into per-user style personas that an LLM can narrate without hallucinating, using a LangGraph and Gemini pipeline gated by a deterministic grounding validator.",
+    impact: [
+      { value: "224", label: "manually labelled records benchmarked" },
+      { value: "2", label: "evaluation sets" },
+    ],
+  },
   {
     role: "Product Management Intern",
     company: "DevLaunch",
-    summary: "Architected user flows, authored PRDs for 15+ features, and coordinated a 17-member cross-functional team.",
+    period: "May 2025 \u2013 Aug 2025",
+    summary:
+      "Designed features for a breakup-recovery therapy app, adapting Alcoholics Anonymous peer meetings into Loud Room, a peer-support feature, and handed specs to developers as user stories and Figma flows.",
+    impact: [
+      { value: "3 + 5", label: "major and minor features scoped" },
+      { value: "7", label: "stakeholder meetings" },
+      { value: "2", label: "industry experts onboarded as mentors" },
+    ],
   },
   {
     role: "Business Analyst Intern",
     company: "SCMYuga Technologies",
-    summary: "Evaluated India's logistics infrastructure.",
+    period: "Jul 2024 \u2013 Aug 2024",
+    summary:
+      "Analysed a 20K-order Order-to-Cash dataset to find what drives late deliveries, testing three engineered features and fitting a logistic regression with SHAP attribution.",
+    impact: [
+      { value: "23.9x", label: "odds ratio for shipping mode" },
+      { value: "15.6x", label: "SHAP attribution gap" },
+      { value: "20K", label: "orders analysed" },
+    ],
   },
-  {},
-  {},
 ]
 
 export default function Home() {
@@ -39,16 +83,17 @@ export default function Home() {
         className="flex min-h-[calc(100svh-96px)] [@media(max-height:640px)]:min-h-0"
         style={{ paddingTop: "60px" }}
       >
-        <div className="w-full px-page pt-6 pb-12 grid grid-cols-1 min-[1184px]:grid-cols-2 gap-12">
+        <div className="w-full px-page-tight pt-6 pb-12 grid grid-cols-1 min-[1184px]:grid-cols-2 gap-12">
           {/* left: name, subtitle, actions */}
           <div className="flex flex-col justify-center">
             <h1
               id="hero-name"
               className="font-semibold text-foreground"
               style={{
-                fontSize: "clamp(48px, 8vw, 112px)",
+                fontSize: "clamp(44px, 7vw, 100px)",
                 lineHeight: 0.92,
                 letterSpacing: "-0.045em",
+                whiteSpace: "nowrap",
               }}
             >
               <span>Aman</span> <span>Tater</span>
@@ -141,30 +186,11 @@ export default function Home() {
         <ProjectsShowcase projects={projects} />
       </section>
 
-      {/* ── ABOUT ── */}
-      <section
-        id="about"
-        className="px-page py-12 grid grid-cols-1 lg:grid-cols-[7fr_5fr] gap-6 lg:gap-12 items-start bg-secondary border-y border-border"
-      >
-        <div>
-          <p className="t-label mb-2">Background</p>
-          <h2 className="t-h2 mb-6 text-foreground">About me</h2>
-          <div className="t-body measure text-fore2">
-            <p className="mb-4">
-              I&apos;m pursuing a five-year B.Tech + M.Tech Dual Degree in Mechanical Engineering
-              at IIT Kharagpur. My engineering foundation gives me a unique perspective on
-              problem-solving, combining analytical rigour with systems thinking.
-            </p>
-            <blockquote className="mt-6 border-l-[3px] border-border pl-4">
-              <p className="text-foreground">
-                I enjoy working on ambiguous problems where data meets strategy: optimizing
-                marketing budgets, tearing down products to improve retention, or building
-                deep learning models for engineering applications.
-              </p>
-            </blockquote>
-          </div>
-        </div>
-        <div className="grid gap-4 lg:pt-[26px]">
+      {/* ── INTERNSHIPS ── */}
+      <section id="internships" className="px-page-tight py-12 bg-background border-t border-border">
+        <p className="t-label mb-2">Work experience</p>
+        <h2 className="t-h2 mb-6 text-foreground">Internships</h2>
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {internships.map((internship, index) => (
             <InternshipCard key={index} internship={internship} />
           ))}
@@ -172,7 +198,7 @@ export default function Home() {
       </section>
 
       {/* ── EDUCATION ── */}
-      <section id="education" className="px-page py-12 bg-background">
+      <section id="education" className="px-page-tight py-12 bg-background border-t border-border">
         <p className="t-label mb-2">Academic background</p>
         <h2 className="t-h2 mb-6 text-foreground">Education</h2>
         <div className="grid grid-cols-1 min-[860px]:grid-cols-[1fr_minmax(420px,34%)] gap-6 rounded-[10px] p-6 bg-card border border-border">
@@ -234,6 +260,8 @@ export default function Home() {
                 <a
                   key={row.title}
                   href={row.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className={`${rowClass} no-underline rounded-[6px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary`}
                 >
                   {inner}
@@ -249,7 +277,7 @@ export default function Home() {
       </section>
 
       {/* ── CONTACT ── */}
-      <section id="contact" className="px-page py-12 text-center bg-secondary border-t border-border">
+      <section id="contact" className="px-page-tight py-12 text-center bg-secondary border-t border-border">
         <p className="t-label mb-2">Get in touch</p>
         <h2 className="t-h2 mb-6 text-foreground">Contact</h2>
         <p className="t-body measure mx-auto mb-6 text-fore2">
