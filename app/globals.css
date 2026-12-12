@@ -237,18 +237,18 @@
   }
 }
 
-/* Tighter page gutters for every section except Projects.
-   Phones 16px, 24px from 768px, content capped at --content-max-tight. */
-:root { --content-max-tight: 1312px; }
+/* Half-width page gutters for every section except Projects.
+   Exactly half of .px-page at every width: 12px on phones, 24px from 768px, and on wide
+   screens a quarter of the free space per side (Projects takes a half). */
 @layer components {
   .px-page-tight {
-    padding-left: max(16px, calc((100% - var(--content-max-tight)) / 2));
-    padding-right: max(16px, calc((100% - var(--content-max-tight)) / 2));
+    padding-left: max(12px, calc((100% - var(--content-max)) / 4));
+    padding-right: max(12px, calc((100% - var(--content-max)) / 4));
   }
   @media (min-width: 768px) {
     .px-page-tight {
-      padding-left: max(24px, calc((100% - var(--content-max-tight)) / 2));
-      padding-right: max(24px, calc((100% - var(--content-max-tight)) / 2));
+      padding-left: max(24px, calc((100% - var(--content-max)) / 4));
+      padding-right: max(24px, calc((100% - var(--content-max)) / 4));
     }
   }
 }

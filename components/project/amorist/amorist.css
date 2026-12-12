@@ -1,0 +1,251 @@
+/* Ported from amorist_case_study.html. All rules scoped to .pf-page.pg-amorist. */
+/* Browser defaults that the site reset removes; the original page relied on them. Zero specificity. */
+:where(.pf-page.pg-amorist) :where(p, blockquote, dl, figure, pre, ul, ol) { margin-block: 1em; }
+:where(.pf-page.pg-amorist) :where(ul, ol) { padding-inline-start: 40px; }
+:where(.pf-page.pg-amorist) :where(ul) { list-style: disc; }
+:where(.pf-page.pg-amorist) :where(ol) { list-style: decimal; }
+:where(.pf-page.pg-amorist) :where(dd) { margin-inline-start: 40px; }
+:where(.pf-page.pg-amorist) :where(h1) { font-size: 2em; margin-block: .67em; }
+:where(.pf-page.pg-amorist) :where(h2) { font-size: 1.5em; margin-block: .83em; }
+:where(.pf-page.pg-amorist) :where(h3) { font-size: 1.17em; margin-block: 1em; }
+:where(.pf-page.pg-amorist) :where(h4) { margin-block: 1.33em; }
+:where(.pf-page.pg-amorist) :where(img) { display: inline; }
+:where(.pf-page.pg-amorist) :where(div, section, article, li, p, span) { min-width: 0; }
+
+.pf-page.pg-amorist {--p1:#1E4E9C;--p2:#4C73B3;--p3:#4C73B3;--p4:#E8EEF9;--p5:#F1F5FB;
+  --dark:#232A3B;--mid:#2E3547;--deep:#232A3B;
+  --text:#232A3B;--muted:#555B6E;--subtle:#6F7587;--light:#FBEFF1;
+  --pink:#B3382C;
+  --green:#2E7D4F;
+  --red:#B3382C;
+  --gold:#A8861A;
+  --border:#EBD5DA;--border2:#D9BDC4;
+  --nav-h:60px;
+  --serif: var(--pf-serif);
+  --sans: var(--pf-sans);
+  --mono: var(--pf-sans);}
+.pf-page.pg-amorist {scroll-behavior:smooth}
+.pf-page.pg-amorist {font-family: var(--pf-sans);color:var(--text);background:var(--light);overflow-x:hidden}
+.pf-page.pg-amorist ::-webkit-scrollbar {width:6px;height:6px}
+.pf-page.pg-amorist ::-webkit-scrollbar-track {background:#F3E3E6}
+.pf-page.pg-amorist ::-webkit-scrollbar-thumb {background:var(--p3);border-radius:3px}
+.pf-page.pg-amorist nav {position:sticky;top:0;z-index:200;background:rgba(35,42,59,0.97);height:var(--nav-h);display:flex;align-items:center;padding:0 2.5rem;border-bottom:1px solid rgba(30,78,156,0.35);}
+.pf-page.pg-amorist .nav-brand {display:flex;align-items:center;gap:10px;margin-right:2.5rem;flex-shrink:0}
+.pf-page.pg-amorist .nav-logo {width:32px;height:32px;border:1.5px solid var(--p2);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.pf-page.pg-amorist .nav-name {font-family: var(--pf-serif);font-size:17px;color:#FFF9FA;letter-spacing:.03em}
+.pf-page.pg-amorist .nav-sub {font-size:10px;color:var(--p3);letter-spacing:.12em;font-weight:500}
+.pf-page.pg-amorist .nav-links {display:flex;gap:2px;flex:1;overflow-x:auto}
+.pf-page.pg-amorist .nav-links::-webkit-scrollbar {display:none}
+.pf-page.pg-amorist .nav-link {font-size:12px;font-weight:500;color:rgba(139,163,204,0.75);padding:7px 13px;border-radius:6px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s;text-decoration:none}
+.pf-page.pg-amorist .nav-link:hover,
+.pf-page.pg-amorist .nav-link.active {background:rgba(30,78,156,0.4);color:#FFF9FA}
+.pf-page.pg-amorist .hero {background:linear-gradient(135deg,var(--dark) 0%,#232A3B 40%,#2E3547 70%,#2E4A7C 100%);padding:5rem 2.5rem 4rem;position:relative;overflow:hidden}
+.pf-page.pg-amorist .hero::before {content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 80% 50%,rgba(30,78,156,0.18) 0%,transparent 70%);pointer-events:none}
+.pf-page.pg-amorist .hero-ring {position:absolute;border-radius:50%;border:1px solid;pointer-events:none}
+.pf-page.pg-amorist .hero-inner {max-width:920px;margin:0 auto;position:relative;z-index:1}
+.pf-page.pg-amorist .hero-eyebrow {display:inline-flex;align-items:center;gap:8px;background:rgba(30,78,156,0.18);border:1px solid rgba(30,78,156,0.4);border-radius:30px;padding:5px 14px;margin-bottom:1.5rem;font-size:11px;font-weight:600;color:var(--p3);letter-spacing:.1em;}
+.pf-page.pg-amorist .hero-eyebrow-dot {width:6px;height:6px;border-radius:50%;background:var(--p2)}
+.pf-page.pg-amorist .hero h1 {font-family: var(--pf-serif);font-size:52px;line-height:1.1;color:#FFF9FA;margin-bottom:.75rem}
+.pf-page.pg-amorist .hero h1 em {color:var(--p3);}
+.pf-page.pg-amorist .hero-tagline {font-size:16px;color:rgba(139,163,204,0.85);line-height:1.7;max-width:620px;margin-bottom:2rem;font-weight:300}
+.pf-page.pg-amorist .hero-meta-row {display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.pf-page.pg-amorist .hero-meta-chip {display:flex;align-items:center;gap:6px;font-size:12px;color:rgba(110,140,192,0.8)}
+.pf-page.pg-amorist .hero-kpi-grid {display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pf-page.pg-amorist .hero-kpi {background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:1.1rem 1.25rem;}
+.pf-page.pg-amorist .hero-kpi-val {font-family: var(--pf-serif);font-size:26px;color:#FFF9FA;line-height:1}
+.pf-page.pg-amorist .hero-kpi-lbl {font-size:11px;color:rgba(139,163,204,0.7);margin-top:5px;line-height:1.4}
+.pf-page.pg-amorist .section {padding:3.5rem 2.5rem;max-width:960px;margin:0 auto}
+.pf-page.pg-amorist .sec-header {margin-bottom:2.25rem}
+.pf-page.pg-amorist .sec-eyebrow {display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:700;color:var(--p2);letter-spacing:.12em;margin-bottom:.6rem}
+.pf-page.pg-amorist .sec-eyebrow-line {width:24px;height:1px;background:var(--p2)}
+.pf-page.pg-amorist .sec-title {font-family: var(--pf-serif);font-size:30px;color:var(--text);line-height:1.15}
+.pf-page.pg-amorist .sec-subtitle {font-size:14px;color:var(--muted);margin-top:.4rem;line-height:1.6;max-width:640px}
+.pf-page.pg-amorist .divider {border:none;border-top:1px solid var(--border);max-width:960px;margin:0 auto}
+.pf-page.pg-amorist .card {background:#FFF9FA;border:1px solid var(--border);border-radius:14px;padding:1.5rem}
+.pf-page.pg-amorist .card-title {font-size:13px;font-weight:700;color:var(--p1);margin-bottom:1rem}
+.pf-page.pg-amorist .g2 {display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pf-page.pg-amorist .g3 {display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.pf-page.pg-amorist .g4 {display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pf-page.pg-amorist .stat-card {background:var(--p5);border:1px solid var(--border2);border-radius:12px;padding:1.1rem 1.25rem}
+.pf-page.pg-amorist .stat-val {font-family: var(--pf-serif);font-size:28px;color:var(--p1);line-height:1}
+.pf-page.pg-amorist .stat-lbl {font-size:11px;color:var(--muted);margin-top:4px}
+.pf-page.pg-amorist .badge {display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:600;padding:3px 9px;border-radius:20px;letter-spacing:.03em}
+.pf-page.pg-amorist .badge-purple {background:#E8EEF9;color:#163C7A}
+.pf-page.pg-amorist .badge-green {background:#D1FAE5;color:#065F46}
+.pf-page.pg-amorist .badge-pink {background:#FCE7F3;color:#9D174D}
+.pf-page.pg-amorist .framework-tag {display:inline-flex;align-items:center;gap:5px;font-size:9px;font-weight:700;letter-spacing:.1em;padding:3px 9px;border-radius:4px;border:1px solid;margin-bottom:4px}
+.pf-page.pg-amorist .ft-oliver {background:#F3E3E6;border-color:#B9C8E3;color:#1E4E9C}
+.pf-page.pg-amorist .ft-synesthesia {background:#EFF6FF;border-color:#BFDBFE;color:#1E40AF}
+.pf-page.pg-amorist .ft-gestalt {background:#ECFDF5;border-color:#A7F3D0;color:#065F46}
+.pf-page.pg-amorist .ft-bps {background:#FFFBEB;border-color:#FDE68A;color:#92400E}
+.pf-page.pg-amorist .oliver-strip {background:var(--deep);border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:1.5rem;border:1px solid rgba(30,78,156,0.3)}
+.pf-page.pg-amorist .oliver-title {font-size:10px;font-weight:700;letter-spacing:.1em;color:var(--p3);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.pf-page.pg-amorist .oliver-title::after {content:'';flex:1;height:1px;background:rgba(30,78,156,0.25)}
+.pf-page.pg-amorist .oliver-stages {display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.pf-page.pg-amorist .oliver-stage {border-radius:8px;padding:10px 12px;border:1px solid;position:relative}
+.pf-page.pg-amorist .os-1 {background:rgba(30,78,156,0.12);border-color:rgba(30,78,156,0.3)}
+.pf-page.pg-amorist .os-2 {background:rgba(30,78,156,0.15);border-color:rgba(30,78,156,0.35)}
+.pf-page.pg-amorist .os-3 {background:rgba(110,140,192,0.18);border-color:rgba(110,140,192,0.4)}
+.pf-page.pg-amorist .os-4 {background:rgba(139,163,204,0.2);border-color:rgba(139,163,204,0.45)}
+.pf-page.pg-amorist .os-phase-lbl {font-size:9px;font-weight:700;letter-spacing:.08em;color:var(--p3);margin-bottom:3px}
+.pf-page.pg-amorist .os-loyalty-type {font-size:12px;font-weight:700;color:#D6E0F2;margin-bottom:4px}
+.pf-page.pg-amorist .os-desc {font-size:10px;color:rgba(139,163,204,0.7);line-height:1.5}
+.pf-page.pg-amorist .os-connector {display:flex;align-items:center;justify-content:center;color:rgba(30,78,156,0.5);font-size:16px;align-self:center}
+.pf-page.pg-amorist .driver {display:flex;align-items:flex-start;gap:12px;padding:12px;background:var(--p5);border-radius:10px;border-left:3px solid}
+.pf-page.pg-amorist .driver-num {width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#FFF9FA;flex-shrink:0}
+.pf-page.pg-amorist .driver-name {font-size:13px;font-weight:600;color:var(--text)}
+.pf-page.pg-amorist .driver-sub {font-size:11px;color:var(--muted);margin-top:1px}
+.pf-page.pg-amorist .pos-map {position:relative;background:var(--p5);border:1px solid var(--border2);border-radius:12px;height:300px;overflow:hidden}
+.pf-page.pg-amorist .pos-axis-h {position:absolute;top:50%;left:0;right:0;height:1px;background:var(--border2)}
+.pf-page.pg-amorist .pos-axis-v {position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--border2)}
+.pf-page.pg-amorist .axis-lbl {position:absolute;font-size:10px;color:var(--muted);font-weight:500;letter-spacing:.04em;}
+.pf-page.pg-amorist .bubble {position:absolute;border-radius:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;text-align:center;line-height:1.3;transition:transform .2s}
+.pf-page.pg-amorist .bubble:hover {transform:translate(-50%,-50%) scale(1.08)}
+.pf-page.pg-amorist .spiral-step {display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid #FEE2E2}
+.pf-page.pg-amorist .spiral-step:last-child {border-bottom:none}
+.pf-page.pg-amorist .spiral-icon {width:32px;height:32px;border-radius:50%;background:#FEE2E2;color:#DC2626;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:13px;font-weight:700}
+.pf-page.pg-amorist .spiral-text {font-size:12px;color:var(--text);line-height:1.5;padding-top:6px}
+.pf-page.pg-amorist .spiral-arrow {text-align:center;color:#DC2626;font-size:13px;padding:2px 0 2px 44px}
+.pf-page.pg-amorist .wf-row {display:flex;align-items:center;gap:10px;margin-bottom:7px}
+.pf-page.pg-amorist .wf-lbl {width:110px;text-align:right;font-size:11px;color:var(--muted);flex-shrink:0}
+.pf-page.pg-amorist .wf-track {flex:1;background:#F3E3E6;border-radius:5px;height:28px;overflow:hidden}
+.pf-page.pg-amorist .wf-bar {height:100%;display:flex;align-items:center;padding:0 10px;font-size:11px;font-weight:600;color:#FFF9FA;border-radius:5px}
+.pf-page.pg-amorist .scent-tbl {width:100%;border-collapse:collapse;font-size:12px}
+.pf-page.pg-amorist .scent-tbl th {background:var(--deep);color:rgba(139,163,204,0.9);padding:10px 14px;text-align:left;font-weight:500;font-size:11px;letter-spacing:.04em}
+.pf-page.pg-amorist .scent-tbl td {padding:12px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+.pf-page.pg-amorist .scent-tbl tr:last-child td {border-bottom:none}
+.pf-page.pg-amorist .scent-tbl tr:hover td {background:#FBEFF1}
+.pf-page.pg-amorist .season-lbl {font-size:10px;font-weight:700;color:var(--p1);letter-spacing:.07em}
+.pf-page.pg-amorist .scent-name {font-size:13px;font-weight:700;color:var(--text);margin:.2rem 0}
+.pf-page.pg-amorist .scent-notes {font-size:11px;color:var(--muted);line-height:1.6}
+.pf-page.pg-amorist .men-td {border-left:3px solid var(--p1)}
+.pf-page.pg-amorist .women-td {border-left:3px solid var(--pink)}
+.pf-page.pg-amorist .ptier {border-radius:14px;padding:1.5rem;text-align:center;border:1px solid;display:flex;flex-direction:column;align-items:center}
+.pf-page.pg-amorist .pt-entry {background:#F1F5FB;border-color:#D6E0F2}
+.pf-page.pg-amorist .pt-core {background:#E8EEF9;border-color:#B9C8E3}
+.pf-page.pg-amorist .pt-hero {background:var(--deep);border-color:var(--p2)}
+.pf-page.pg-amorist .ptier-price {font-family: var(--pf-serif);font-size:28px;color:var(--p1);margin:.5rem 0}
+.pf-page.pg-amorist .pt-hero .ptier-price {color:#D6E0F2}
+.pf-page.pg-amorist .ptier-name {font-size:11px;color:var(--muted);margin-bottom:.4rem}
+.pf-page.pg-amorist .pt-hero .ptier-name {color:rgba(139,163,204,0.7)}
+.pf-page.pg-amorist .ptier-role-lbl {font-size:10px;font-weight:700;letter-spacing:.07em;padding:3px 10px;border-radius:20px;display:inline-block;margin:.5rem 0}
+.pf-page.pg-amorist .pt-entry .ptier-role-lbl,
+.pf-page.pg-amorist .pt-core .ptier-role-lbl {background:#E8EEF9;color:#163C7A}
+.pf-page.pg-amorist .pt-hero .ptier-role-lbl {background:rgba(30,78,156,0.25);color:#B9C8E3}
+.pf-page.pg-amorist .ptier-desc {font-size:11px;line-height:1.6;margin-top:.5rem}
+.pf-page.pg-amorist .pt-entry .ptier-desc,
+.pf-page.pg-amorist .pt-core .ptier-desc {color:var(--muted)}
+.pf-page.pg-amorist .pt-hero .ptier-desc {color:rgba(139,163,204,0.7)}
+.pf-page.pg-amorist .bottle-wrap {margin-bottom:.75rem}
+.pf-page.pg-amorist .tl {position:relative;padding-left:2.5rem}
+.pf-page.pg-amorist .tl::before {content:'';position:absolute;left:10px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--p1),rgba(110,140,192,0.2))}
+.pf-page.pg-amorist .tl-item {position:relative;margin-bottom:1.75rem}
+.pf-page.pg-amorist .tl-item:last-child {margin-bottom:0}
+.pf-page.pg-amorist .tl-dot {position:absolute;left:-2.5rem;top:3px;width:18px;height:18px;border-radius:50%;background:var(--p1);border:3px solid var(--p5);}
+.pf-page.pg-amorist .tl-dot-final {background:var(--green);}
+.pf-page.pg-amorist .tl-when {font-size:10px;font-weight:700;color:var(--p1);letter-spacing:.08em;margin-bottom:3px}
+.pf-page.pg-amorist .tl-what {font-size:14px;font-weight:600;color:var(--text)}
+.pf-page.pg-amorist .tl-detail {font-size:12px;color:var(--muted);margin-top:3px;line-height:1.5}
+.pf-page.pg-amorist .phase {border-radius:12px;padding:1.25rem;background:var(--p5);border:1px solid var(--border);border-left:4px solid}
+.pf-page.pg-amorist .phase-num {font-size:10px;font-weight:700;letter-spacing:.08em;margin-bottom:.25rem}
+.pf-page.pg-amorist .phase-title {font-size:15px;font-weight:700;color:var(--text);margin:.25rem 0}
+.pf-page.pg-amorist .phase-months {font-size:11px;color:var(--muted);margin-bottom:.75rem;font-family: var(--pf-sans)}
+.pf-page.pg-amorist .phase-item {font-size:12px;color:var(--muted);padding:3px 0;display:flex;align-items:flex-start;gap:6px;line-height:1.5}
+.pf-page.pg-amorist .phase-item-arrow {color:var(--p2);flex-shrink:0;font-size:12px}
+.pf-page.pg-amorist .loyalty-tier {border-radius:12px;padding:1.25rem;border:1px solid}
+.pf-page.pg-amorist .lt-explorer {background:#F1F5FB;border-color:#D6E0F2}
+.pf-page.pg-amorist .lt-collector {background:#E8EEF9;border-color:#B9C8E3}
+.pf-page.pg-amorist .lt-curator {background:var(--deep);border-color:var(--p2)}
+.pf-page.pg-amorist .lt-tier-name {font-size:15px;font-weight:700;color:var(--p1);margin-bottom:2px}
+.pf-page.pg-amorist .lt-curator .lt-tier-name {color:#D6E0F2}
+.pf-page.pg-amorist .lt-tier-sub {font-size:10px;color:var(--muted);margin-bottom:.75rem;font-family: var(--pf-sans)}
+.pf-page.pg-amorist .lt-curator .lt-tier-sub {color:rgba(110,140,192,0.6)}
+.pf-page.pg-amorist .lt-perks {list-style:none}
+.pf-page.pg-amorist .lt-perk {font-size:12px;color:var(--muted);padding:4px 0;display:flex;align-items:flex-start;gap:7px}
+.pf-page.pg-amorist .lt-perk::before {content:"·";color:var(--p2);font-size:16px;line-height:1;flex-shrink:0}
+.pf-page.pg-amorist .lt-curator .lt-perk {color:rgba(139,163,204,0.75)}
+.pf-page.pg-amorist .journey-step {border-radius:10px;padding:10px 14px;border-left:3px solid}
+.pf-page.pg-amorist .js-onboard {background:#F0FDF4;border-color:#2E7D4F}
+.pf-page.pg-amorist .js-edu {background:#EFF6FF;border-color:#5B7DB8}
+.pf-page.pg-amorist .js-sentiment {background:#F3E3E6;border-color:#8E4FB0}
+.pf-page.pg-amorist .js-refill {background:#FFFBEB;border-color:#A8861A}
+.pf-page.pg-amorist .js-when {font-size:9px;font-weight:700;letter-spacing:.1em;margin-bottom:2px}
+.pf-page.pg-amorist .js-title {font-size:12px;font-weight:700;color:var(--text);margin-bottom:2px}
+.pf-page.pg-amorist .js-detail {font-size:11px;color:var(--muted);line-height:1.5}
+.pf-page.pg-amorist .gwp {border-radius:12px;padding:1.25rem;border:1px solid}
+.pf-page.pg-amorist .gwp-1 {background:#F0FDF4;border-color:#BBF7D0}
+.pf-page.pg-amorist .gwp-2 {background:#EFF6FF;border-color:#BFDBFE}
+.pf-page.pg-amorist .gwp-3 {background:#FBEFF1;border-color:#D6E0F2}
+.pf-page.pg-amorist .gwp-name {font-size:14px;font-weight:700;color:var(--text);margin:.4rem 0}
+.pf-page.pg-amorist .gwp-range {font-size:10px;color:var(--muted);font-family: var(--pf-sans)}
+.pf-page.pg-amorist .gwp-gift {font-size:12px;font-weight:600;color:var(--p1);margin:.5rem 0}
+.pf-page.pg-amorist .gwp-desc {font-size:11px;color:var(--muted);line-height:1.5}
+.pf-page.pg-amorist .gwp-chips {display:flex;gap:5px;flex-wrap:wrap;margin-top:.6rem}
+.pf-page.pg-amorist .gwp-chip {font-size:9px;padding:2px 8px;border-radius:20px;background:#E8EEF9;color:#163C7A;font-weight:600}
+.pf-page.pg-amorist .fin-tbl {width:100%;border-collapse:collapse;font-size:12px}
+.pf-page.pg-amorist .fin-tbl th {background:var(--deep);color:rgba(139,163,204,0.9);padding:10px 14px;text-align:left;font-weight:500;font-size:11px;letter-spacing:.04em}
+.pf-page.pg-amorist .fin-tbl td {padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:middle}
+.pf-page.pg-amorist .fin-tbl tr:last-child td {border-bottom:none;font-weight:700}
+.pf-page.pg-amorist .fin-tbl tr:hover td {background:#FBEFF1}
+.pf-page.pg-amorist .fin-metric {font-weight:600;color:var(--text)}
+.pf-page.pg-amorist .fin-current {color:var(--red);font-family: var(--pf-sans);font-size:13px}
+.pf-page.pg-amorist .fin-target {color:var(--green);font-weight:700;font-family: var(--pf-sans);font-size:13px}
+.pf-page.pg-amorist .fin-driver {color:var(--muted);font-size:10px;}
+.pf-page.pg-amorist .compound-box {background:var(--p5);border:1px solid var(--border2);border-radius:10px;padding:1rem;text-align:center}
+.pf-page.pg-amorist .cb-label {font-size:10px;color:var(--muted);margin-bottom:4px}
+.pf-page.pg-amorist .cb-from {font-size:13px;color:var(--red);font-family: var(--pf-sans)}
+.pf-page.pg-amorist .cb-arrow {font-size:14px;color:var(--muted);margin:2px 0}
+.pf-page.pg-amorist .cb-to {font-size:20px;font-weight:700;color:var(--green);font-family: var(--pf-sans)}
+.pf-page.pg-amorist .risk-panel {background:#FFF9FA;border:1px solid var(--border);border-radius:16px;overflow:hidden;margin-bottom:1.5rem}
+.pf-page.pg-amorist .risk-panel-header {display:grid;grid-template-columns:1fr 40px 1fr;align-items:stretch;background:#FBEFF1;border-bottom:1px solid var(--border)}
+.pf-page.pg-amorist .rph-col {padding:10px 16px;font-size:10px;font-weight:700;letter-spacing:.09em}
+.pf-page.pg-amorist .rph-risk {color:#B91C1C;border-right:1px solid var(--border)}
+.pf-page.pg-amorist .rph-mid {display:flex;align-items:center;justify-content:center;border-right:1px solid var(--border)}
+.pf-page.pg-amorist .rph-mit {color:#15803D}
+.pf-page.pg-amorist .risk-panel-body {display:grid;grid-template-columns:1fr 40px 1fr;align-items:stretch}
+.pf-page.pg-amorist .rpb-risk {padding:1.25rem 1.5rem;border-right:1px solid var(--border);background:#FFF5F5}
+.pf-page.pg-amorist .rpb-mid {display:flex;align-items:center;justify-content:center;border-right:1px solid var(--border);background:#FBEFF1;font-size:18px;color:var(--p2)}
+.pf-page.pg-amorist .rpb-mit {padding:1.25rem 1.5rem;background:#F0FDF4}
+.pf-page.pg-amorist .risk-num {font-size:9px;font-weight:700;letter-spacing:.1em;margin-bottom:5px}
+.pf-page.pg-amorist .rpb-risk .risk-num {color:#DC2626}
+.pf-page.pg-amorist .rpb-mit .risk-num {color:#15803D}
+.pf-page.pg-amorist .risk-heading {font-size:13px;font-weight:700;margin-bottom:6px}
+.pf-page.pg-amorist .rpb-risk .risk-heading {color:#991B1B}
+.pf-page.pg-amorist .rpb-mit .risk-heading {color:#166534}
+.pf-page.pg-amorist .risk-detail {font-size:11px;color:var(--muted);line-height:1.65}
+.pf-page.pg-amorist .risk-tag {display:inline-block;font-size:9px;font-weight:700;padding:2px 8px;border-radius:4px;margin-top:8px;letter-spacing:.06em}
+.pf-page.pg-amorist .risk-tag-r {background:#FEE2E2;color:#991B1B}
+.pf-page.pg-amorist .risk-tag-m {background:#D1FAE5;color:#065F46}
+.pf-page.pg-amorist footer {background:var(--deep);border-top:1px solid rgba(30,78,156,0.3);padding:2rem 2.5rem;text-align:center}
+.pf-page.pg-amorist .footer-brand {font-family: var(--pf-serif);font-size:20px;color:#FFF9FA;margin-bottom:.4rem}
+.pf-page.pg-amorist .footer-sub {font-size:11px;color:rgba(110,140,192,0.7);line-height:1.8}
+.pf-page.pg-amorist .footer-sep {display:inline-block;margin:0 8px;color:rgba(30,78,156,0.4)}
+.pf-page.pg-amorist .hbox {border-radius:10px;padding:12px 16px;margin-top:.75rem;font-size:12px;line-height:1.6}
+.pf-page.pg-amorist .hbox-purple {background:#F1F5FB;border:1px solid var(--border2);color:var(--text)}
+.pf-page.pg-amorist .hbox-red {background:#FFF5F5;border:1px solid #FECACA;color:#B91C1C}
+.pf-page.pg-amorist .hbox-green {background:#F0FDF4;border:1px solid #BBF7D0;color:#15803D}
+.pf-page.pg-amorist .hbox-gold {background:#FFFBEB;border:1px solid #FDE68A;color:#92400E}
+.pf-page.pg-amorist .mt1 {margin-top:1rem}
+.pf-page.pg-amorist .mt15 {margin-top:1.5rem}
+/* Phones: the original page had no small-screen layout for these */
+@media (max-width: 700px) {
+.pf-page.pg-amorist .hero-kpi-grid { grid-template-columns: minmax(0, 1fr); }
+.pf-page.pg-amorist .g2 { grid-template-columns: minmax(0, 1fr); }
+.pf-page.pg-amorist .g3 { grid-template-columns: minmax(0, 1fr); }
+.pf-page.pg-amorist .g4 { grid-template-columns: minmax(0, 1fr); }
+.pf-page.pg-amorist .oliver-stages { grid-template-columns: minmax(0, 1fr); }
+.pf-page.pg-amorist .risk-panel-header { grid-template-columns: minmax(0, 1fr); }
+.pf-page.pg-amorist .risk-panel-body { grid-template-columns: minmax(0, 1fr); }
+}
+
+.pf-page.pg-amorist {
+  padding-top: var(--pf-header-h);
+}
+
+.pf-page.pg-amorist h1, .pf-page.pg-amorist h2, .pf-page.pg-amorist h3 { font-weight: 600; }
+.pf-page.pg-amorist h1:first-of-type::before { content: ''; display: block; width: 48px; height: 3px; background: var(--pf-accent); margin-bottom: 16px; }
+
+.pf-page.pg-amorist .nav-link { opacity: 1 !important; transform: none !important; }
+.pf-page.pg-amorist .phase-num { color: #4C73B3 !important; }
+.pf-page.pg-amorist .hero-ring { display: none; }
+.pf-page.pg-amorist [style*="gap:4px"] { flex-wrap: wrap; }
