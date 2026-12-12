@@ -47,7 +47,7 @@ export const projects: Project[] = [
     tools: ["Modified UTAUT2", "SEM", "ANOVA", "R"],
     thumbnail: thumbnailPath("vr-adoption-divergence-thumbnail.png"),
     thumbnailBg: "#EAF1FD",
-    href: "/projects/vr_adoption_btp.html",
+    href: "/projects/vr-adoption",
   },
   {
     id: "hospitality-revenue",
@@ -66,22 +66,6 @@ export const projects: Project[] = [
     href: "/projects/hospitality-revenue",
   },
   {
-    id: "customer-loyalty-analytics",
-    title: "Customer Loyalty and Demand Analytics",
-    categories: ["Business Analytics", "SQL Analytics"],
-    summary:
-      "Built a weighted loyalty score on 3,900 retail customers to separate organic demand from discount-driven states.",
-    impact: [
-      { value: "3,900", label: "Customers" },
-      { value: "1,938", label: "High-value" },
-      { value: "4 of 50", label: "Discount-led states" },
-    ],
-    tools: ["Python", "SQL", "Power BI"],
-    thumbnail: thumbnailPath("customer-loyalty-thumbnail.png"),
-    thumbnailBg: "#E1F5EE",
-    href: "/projects/customer_loyalty_portfolio.html",
-  },
-  {
     id: "ipl-player-analysis",
     title: "IPL Pre-Auction Player Evaluation",
     categories: ["SQL Analytics", "Product Development"],
@@ -95,7 +79,7 @@ export const projects: Project[] = [
     tools: ["PostgreSQL", "Evidence.dev", "Cloudflare"],
     thumbnail: thumbnailPath("ipl-thumbnail.png"),
     thumbnailBg: "#EAF0FA",
-    href: "/projects/ipl_player_analysis.html",
+    href: "/projects/ipl-player-analysis",
   },
   {
     id: "autoencoder",
@@ -111,7 +95,7 @@ export const projects: Project[] = [
     tools: ["TensorFlow", "Keras", "Autoencoder", "Dice Loss"],
     thumbnail: thumbnailPath("autoencoder-thumbnail.png"),
     thumbnailBg: "#EFE9FB",
-    href: "/projects/autoencoder_report.html",
+    href: "/projects/autoencoder",
   },
   {
     id: "gnn-eta-prediction",
@@ -127,7 +111,7 @@ export const projects: Project[] = [
     tools: ["PyTorch Geometric", "GATv2", "NetworkX", "Streamlit"],
     thumbnail: thumbnailPath("graph-eta-prediction-thumbnail.png"),
     thumbnailBg: "#F8FAFC",
-    href: "/projects/GNN_ETA_prediction.html",
+    href: "/projects/gnn-eta-prediction",
   },
   {
     id: "promptassist",
@@ -144,7 +128,7 @@ export const projects: Project[] = [
     tools: ["Gemini API", "Chrome MV3", "Eval harness"],
     thumbnail: thumbnailPath("promptassist-pipeline-thumbnail.png"),
     thumbnailBg: "#E8EFFC",
-    href: "/projects/promptassist_case_study.html",
+    href: "/projects/promptassist",
   },
   {
     id: "amorist-perfumes",
@@ -160,23 +144,7 @@ export const projects: Project[] = [
     tools: ["Unit economics", "LTV:CAC model", "Oliver loyalty model", "Pricing architecture"],
     thumbnail: thumbnailPath("amorist-thumbnail.png"),
     thumbnailBg: "#F3F4F6",
-    href: "/projects/amorist_case_study.html",
-  },
-  {
-    id: "credit-card-fraud",
-    title: "Credit Card Fraud Detection",
-    categories: ["ML/DL"],
-    summary:
-      "Compared fraud classifiers on SMOTE-balanced card transaction data to find the best detector for rare fraud.",
-    impact: [
-      { value: "0.99998", label: "XGBoost test AUC" },
-      { value: "8", label: "engineered feature groups" },
-      { value: "14", label: "top features selected" },
-    ],
-    tools: ["XGBoost", "SMOTE", "Keras", "Feature engineering"],
-    thumbnail: thumbnailPath("credit-card-fraud-detection-thumbnail.png"),
-    thumbnailBg: "#F4F6FA",
-    href: "/projects/credit_card_fraud_dashboard.html",
+    href: "/projects/amorist-perfumes",
   },
   {
     id: "electromart-analytics",
@@ -192,7 +160,7 @@ export const projects: Project[] = [
     tools: ["Python", "Ridge regression", "Gradient ascent", "dCor"],
     thumbnail: thumbnailPath("electromart-budget-optimisation-thumbnail.png"),
     thumbnailBg: "#F3F5F7",
-    href: "/projects/electromart_dashboard.html",
+    href: "/projects/electromart-analytics",
   },
   {
     id: "ethical-supply-chain",
@@ -208,23 +176,7 @@ export const projects: Project[] = [
     tools: ["Benchmarking", "LCA", "Policy design", "Chart.js"],
     thumbnail: thumbnailPath("ethical-supply-chain-electronics-thumbnail.png"),
     thumbnailBg: "#F2F7EE",
-    href: "/projects/ethical_supply_chain_dashboard.html",
-  },
-  {
-    id: "fitpass-engagement",
-    title: "FITPASS User Engagement Strategy",
-    categories: ["Product Management"],
-    summary:
-      "Planned how FITPASS can keep users coming back, fixing generic plans, no community and a costly first step.",
-    impact: [
-      { value: "+35%", label: "6-month user growth target" },
-      { value: "4.5K–7.5K", label: "est. downloads per challenge" },
-      { value: "5", label: "features ranked using RICE" },
-    ],
-    tools: ["User personas", "MoSCoW", "RICE", "Go-to-market"],
-    thumbnail: thumbnailPath("fitpass-engagement-thumbnail.png"),
-    thumbnailBg: "#F7F8FA",
-    href: "/projects/fitpass_dashboard.html",
+    href: "/projects/ethical-supply-chain",
   },
   {
     id: "linguafly-roadmap",
@@ -240,7 +192,7 @@ export const projects: Project[] = [
     tools: ["RICE", "MoSCoW", "Business Model Canvas"],
     thumbnail: thumbnailPath("linguafly-roadmap-thumbnail.png"),
     thumbnailBg: "#F5F2EC",
-    href: "/projects/linguafly-casestudy.html",
+    href: "/projects/linguafly-roadmap",
   },
   {
     id: "mirage-boredom",
@@ -256,7 +208,7 @@ export const projects: Project[] = [
     tools: ["Product design", "GTM", "Metrics", "Pi + ToF"],
     thumbnail: thumbnailPath("mirage-thumbnail.png"),
     thumbnailBg: "#F7F4F0",
-    href: "/projects/mirage_dashboard.html",
+    href: "/projects/mirage-boredom",
   },
   {
     id: "nykaa-teardown",
@@ -272,22 +224,6 @@ export const projects: Project[] = [
     tools: ["TextBlob", "Root cause", "MoSCoW", "RICE"],
     thumbnail: thumbnailPath("nykaa-teardown-thumbnail.png"),
     thumbnailBg: "#F7F5F3",
-    href: "/projects/nykaa_dashboard.html",
-  },
-  {
-    id: "tata-neu-teardown",
-    title: "Tata Neu Super App Teardown",
-    categories: ["Product Management", "Market Research"],
-    summary:
-      "Redesigned Tata Neu's homepage and grocery flow to fix discoverability and personalisation gaps in the super app.",
-    impact: [
-      { value: "25%", label: "fewer grocery steps (proposed)" },
-      { value: "1,301", label: "Play Store reviews analysed" },
-      { value: "55%", label: "felt personalisation was lacking" },
-    ],
-    tools: ["Survey", "Review analysis", "Wireframes", "RICE"],
-    thumbnail: thumbnailPath("tata-neu-teardown-thumbnail.png"),
-    thumbnailBg: "#F4F2FA",
-    href: "/projects/tata_neu_dashboard.html",
+    href: "/projects/nykaa-teardown",
   },
 ]

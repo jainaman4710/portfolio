@@ -1,0 +1,129 @@
+/* Ported from promptassist_case_study.html. All rules scoped to .pf-page.pg-promptassist. */
+/* Browser defaults that the site reset removes; the original page relied on them. Zero specificity. */
+:where(.pf-page.pg-promptassist) :where(p, blockquote, dl, figure, pre, ul, ol) { margin-block: 1em; }
+:where(.pf-page.pg-promptassist) :where(ul, ol) { padding-inline-start: 40px; }
+:where(.pf-page.pg-promptassist) :where(ul) { list-style: disc; }
+:where(.pf-page.pg-promptassist) :where(ol) { list-style: decimal; }
+:where(.pf-page.pg-promptassist) :where(dd) { margin-inline-start: 40px; }
+:where(.pf-page.pg-promptassist) :where(h1) { font-size: 2em; margin-block: .67em; }
+:where(.pf-page.pg-promptassist) :where(h2) { font-size: 1.5em; margin-block: .83em; }
+:where(.pf-page.pg-promptassist) :where(h3) { font-size: 1.17em; margin-block: 1em; }
+:where(.pf-page.pg-promptassist) :where(h4) { margin-block: 1.33em; }
+:where(.pf-page.pg-promptassist) :where(img) { display: inline; }
+
+.pf-page.pg-promptassist {--bg:#FBEFF1;--surface:#FFF9FA;--ink:#232A3B;--mute:#555B6E;--line:#EBD5DA;--acc:#1E4E9C;--acc-ink:#163C7A;--acc-soft:#E8EEF9;--warn:#9a5a08;--warn-soft:#fbf0dc;--bad:#a63d37;--bad-soft:#f9e8e6;
+font-family:var(--pf-sans)}
+.pf-page.pg-promptassist {scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce) {
+.pf-page.pg-promptassist {scroll-behavior:auto}
+}
+.pf-page.pg-promptassist {margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5;font-variant-numeric:tabular-nums}
+.pf-page.pg-promptassist .wrap {max-width:1120px;margin:0 auto;padding:0 20px 48px}
+.pf-page.pg-promptassist nav {position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.pf-page.pg-promptassist nav .in {max-width:1120px;margin:0 auto;padding:0 20px;display:flex;gap:4px;align-items:center;overflow-x:auto;white-space:nowrap}
+.pf-page.pg-promptassist nav b {margin-right:10px;font-size:.95rem}
+.pf-page.pg-promptassist nav a {color:var(--mute);text-decoration:none;font-size:.85rem;font-weight:500;padding:12px 8px;border-bottom:2px solid transparent}
+.pf-page.pg-promptassist nav a:hover {color:var(--ink);border-bottom-color:var(--acc)}
+.pf-page.pg-promptassist h1 {font-size:clamp(2.4rem,6vw,3.8rem);line-height:1;letter-spacing:-.035em;font-weight:800;margin:0 0 12px}
+.pf-page.pg-promptassist h2 {font-size:1.4rem;letter-spacing:-.015em;margin:0 0 6px;font-weight:700;line-height:1.2}
+.pf-page.pg-promptassist h3 {font-size:.98rem;margin:0 0 4px;font-weight:700}
+.pf-page.pg-promptassist p {margin:0 0 8px;max-width:70ch}
+.pf-page.pg-promptassist .lede {font-size:1.2rem;line-height:1.4;max-width:56ch;margin-bottom:16px}
+.pf-page.pg-promptassist .hero {display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;padding:36px 0 24px}
+.pf-page.pg-promptassist .meta {display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:.88rem;margin:0}
+.pf-page.pg-promptassist .meta dt {color:var(--mute)}
+.pf-page.pg-promptassist .meta dd {margin:0;font-weight:500}
+.pf-page.pg-promptassist .shot {border:1.5px dashed var(--line);border-radius:12px;background:var(--surface);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--mute);font-size:.85rem}
+.pf-page.pg-promptassist .shot b {display:block;color:var(--ink);font-size:.92rem;margin-bottom:2px}
+.pf-page.pg-promptassist .shot img {max-width:100%;border-radius:8px;display:block}
+.pf-page.pg-promptassist .shot.tall {min-height:300px}
+.pf-page.pg-promptassist .shot.mid {min-height:170px}
+.pf-page.pg-promptassist .stats {display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.pf-page.pg-promptassist .stats div {padding:14px 16px;border-left:1px solid var(--line)}
+.pf-page.pg-promptassist .stats div:first-child {border-left:0}
+.pf-page.pg-promptassist .stats strong {display:block;font-size:2rem;line-height:1.1;letter-spacing:-.02em;color:var(--acc)}
+.pf-page.pg-promptassist .stats span {font-size:.82rem;color:var(--mute);display:block}
+.pf-page.pg-promptassist section {display:grid;grid-template-columns:230px 1fr;gap:32px;padding:34px 0 0;margin-top:34px;border-top:2px solid var(--ink)}
+.pf-page.pg-promptassist .head {position:sticky;top:64px;align-self:start}
+.pf-page.pg-promptassist .head p {font-size:.88rem;color:var(--mute)}
+.pf-page.pg-promptassist .body>*+* {margin-top:14px}
+.pf-page.pg-promptassist .g2 {display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pf-page.pg-promptassist .g3 {display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pf-page.pg-promptassist .box {background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.pf-page.pg-promptassist .box p {font-size:.9rem;margin-bottom:5px}
+.pf-page.pg-promptassist .box ul {margin:4px 0 0;padding-left:18px;font-size:.9rem}
+.pf-page.pg-promptassist .box li {margin-bottom:4px}
+.pf-page.pg-promptassist .note {color:var(--mute);font-size:.85rem}
+.pf-page.pg-promptassist .steps {list-style:none;margin:0;padding:0;counter-reset:s}
+.pf-page.pg-promptassist .steps li {display:grid;grid-template-columns:30px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line);counter-increment:s}
+.pf-page.pg-promptassist .steps li:first-child {border-top:0;padding-top:0}
+.pf-page.pg-promptassist .steps li::before {content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--acc);color:var(--surface);font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.pf-page.pg-promptassist .steps p {font-size:.9rem;margin:0}
+.pf-page.pg-promptassist .callout {border-left:4px solid var(--acc);background:var(--acc-soft);padding:10px 14px;border-radius:0 10px 10px 0;font-size:.9rem}
+.pf-page.pg-promptassist .callout p {margin:0}
+.pf-page.pg-promptassist .pipe {list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:p}
+.pf-page.pg-promptassist .pipe li {background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:.82rem;line-height:1.4;position:relative;counter-increment:p}
+.pf-page.pg-promptassist .pipe li::before {content:counter(p);position:absolute;top:10px;right:12px;font-weight:700;color:var(--line);font-size:1.3rem;line-height:1}
+.pf-page.pg-promptassist .pipe li:not(:nth-child(4n)):not(:last-child)::after {content:"";position:absolute;right:-10px;top:50%;width:8px;height:8px;border-top:2px solid var(--mute);border-right:2px solid var(--mute);transform:translateY(-50%) rotate(45deg)}
+.pf-page.pg-promptassist .pipe b {display:block;font-size:.95rem;margin-bottom:3px;padding-right:20px}
+.pf-page.pg-promptassist .tag {display:inline-block;font-size:.72rem;font-weight:600;padding:1px 8px;border-radius:99px;background:var(--acc-soft);color:var(--acc-ink);margin-bottom:6px}
+.pf-page.pg-promptassist .tag.opt {background:var(--warn-soft);color:var(--warn)}
+.pf-page.pg-promptassist .dec {display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pf-page.pg-promptassist .dec .box dl {margin:6px 0 0;font-size:.88rem;display:grid;grid-template-columns:48px 1fr;gap:6px 10px}
+.pf-page.pg-promptassist .dec dt {color:var(--mute);font-weight:600}
+.pf-page.pg-promptassist .dec dd {margin:0}
+.pf-page.pg-promptassist .dec h3 {font-size:1rem}
+.pf-page.pg-promptassist .charts {display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pf-page.pg-promptassist .chart {background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 12px 6px}
+.pf-page.pg-promptassist .chart p {font-size:.8rem;color:var(--mute);margin-bottom:2px}
+.pf-page.pg-promptassist svg {width:100%;height:auto;display:block;overflow:visible}
+.pf-page.pg-promptassist svg text {font-family:var(--pf-sans);fill:var(--mute);font-size:11px}
+.pf-page.pg-promptassist svg .v {fill:var(--ink);font-weight:700}
+.pf-page.pg-promptassist .tw {overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.pf-page.pg-promptassist table {border-collapse:collapse;width:100%;font-size:.88rem}
+.pf-page.pg-promptassist th,
+.pf-page.pg-promptassist td {text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.pf-page.pg-promptassist th {font-size:.8rem;color:var(--mute);font-weight:600;background:var(--bg)}
+.pf-page.pg-promptassist tr:last-child td {border-bottom:0}
+.pf-page.pg-promptassist td:first-child {font-weight:600}
+.pf-page.pg-promptassist .n {text-align:right}
+.pf-page.pg-promptassist .split {display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.pf-page.pg-promptassist .status .box {border-top-width:4px}
+.pf-page.pg-promptassist .s-ok {border-top-color:var(--acc)}
+.pf-page.pg-promptassist .s-no {border-top-color:var(--warn)}
+.pf-page.pg-promptassist .status ul {list-style:none;padding:0}
+.pf-page.pg-promptassist .status li {padding:6px 0;border-top:1px solid var(--line);margin:0}
+.pf-page.pg-promptassist .status li:first-child {border-top:0}
+.pf-page.pg-promptassist .foot {margin-top:40px;padding-top:12px;border-top:1px solid var(--line);font-size:.82rem;color:var(--mute)}
+.pf-page.pg-promptassist :focus-visible {outline:3px solid var(--acc);outline-offset:2px}
+@media (max-width:900px) {
+.pf-page.pg-promptassist section {grid-template-columns:1fr;gap:12px}
+.pf-page.pg-promptassist .head {position:static}
+.pf-page.pg-promptassist .hero,
+.pf-page.pg-promptassist .g2,
+.pf-page.pg-promptassist .g3,
+.pf-page.pg-promptassist .dec,
+.pf-page.pg-promptassist .charts,
+.pf-page.pg-promptassist .split {grid-template-columns:1fr}
+.pf-page.pg-promptassist .stats {grid-template-columns:1fr 1fr}
+.pf-page.pg-promptassist .stats div:nth-child(3) {border-left:0}
+.pf-page.pg-promptassist .stats div:nth-child(n+3) {border-top:1px solid var(--line)}
+.pf-page.pg-promptassist .pipe {grid-template-columns:1fr 1fr}
+.pf-page.pg-promptassist .pipe li::after {display:none}
+}
+@media print {
+.pf-page.pg-promptassist nav {display:none}
+.pf-page.pg-promptassist .head {position:static}
+.pf-page.pg-promptassist .box,
+.pf-page.pg-promptassist .chart,
+.pf-page.pg-promptassist .pipe li {break-inside:avoid}
+.pf-page.pg-promptassist {background:#FFF9FA}
+}
+.pf-page.pg-promptassist {
+  padding-top: var(--pf-header-h);
+}
+
+.pf-page.pg-promptassist h1, .pf-page.pg-promptassist h2, .pf-page.pg-promptassist h3 { font-weight: 600; }
+.pf-page.pg-promptassist h1:first-of-type::before { content: ''; display: block; width: 48px; height: 3px; background: var(--pf-accent); margin-bottom: 16px; }
+
+
