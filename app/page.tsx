@@ -165,15 +165,14 @@ export default function Home() {
           {/* right: paragraph */}
           <div className="flex flex-col justify-center border-t border-border pt-12 min-[1184px]:border-t-0 min-[1184px]:border-l min-[1184px]:pt-0 min-[1184px]:pl-12">
             <p className="max-w-[660px] text-fore2 text-[16px] sm:text-[17px]" style={{ lineHeight: 1.62 }}>
-              Aspiring to build a career at the intersection of{" "}
+              Aspiring to build a career at the intersection of technology and strategy, across{" "}
               <strong className="font-semibold text-foreground">product management</strong>,{" "}
-              <strong className="font-semibold text-foreground">business analytics</strong>, and{" "}
-              <strong className="font-semibold text-foreground">data science</strong>, and open to
-              roles across all three. I enjoy solving ambiguous problems with data-driven
-              approaches and translating insights into actionable strategies. My engineering
-              background sharpens how I think about systems, trade-offs, and scale, while my work
-              in analytics and product has grounded me in the craft of building things people
-              actually need.
+              <strong className="font-semibold text-foreground">business analytics</strong>,{" "}
+              <strong className="font-semibold text-foreground">data analytics</strong>, and
+              beyond. My engineering background has given me strong fundamentals for tackling
+              complex problems and trained me to think from first principles. I enjoy taking on
+              unfamiliar, unstructured problems and turning them into clear decisions and products
+              people actually use.
             </p>
           </div>
         </div>
