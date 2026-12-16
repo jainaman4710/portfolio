@@ -1,16 +1,17 @@
-import type { CSSProperties, ReactNode } from "react"
+import type { ReactNode } from "react"
 import { Header } from "@/components/header"
 import "../../app/projects/project.css"
 
 /**
  * Shell for every project page: the site header, then the page body in the project-page theme.
- * `accent` is the project's brand colour. It is used only for the short rule above the title and the one key stat.
+ * All projects use the shared portfolio palette. The legacy accent prop is accepted
+ * for compatibility with existing project components, but no longer overrides the theme.
  */
-export function ProjectPage({ accent, className, children }: { accent: string; className?: string; children: ReactNode }) {
+export function ProjectPage({ className, children }: { accent: string; className?: string; children: ReactNode }) {
   return (
     <>
       <Header />
-      <main id="main" className={className ? `pf-page ${className}` : "pf-page"} style={{ "--pf-accent": accent } as CSSProperties}>
+      <main id="main" className={className ? `pf-page pf-unified ${className}` : "pf-page pf-unified"}>
         {children}
       </main>
     </>
