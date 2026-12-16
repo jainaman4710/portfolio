@@ -1200,7 +1200,7 @@ export function LinguaflyPage() {
                 </div>
                 <div className="flow-nav">
                   <div className="flow-breadcrumb" id="breadcrumb"></div>
-                  <button className="flow-nav-btn next">Get started →</button>
+                  <button className="flow-nav-btn next" data-action="next">Get started →</button>
                 </div>
               </div>
               <div className="flow-step" id="fs-2">
@@ -1216,15 +1216,15 @@ export function LinguaflyPage() {
                   {" "}
                   <span className="flow-opt">🇦🇪 Arabic</span>
                   {" "}
-                  <span className="flow-opt">🚩 Notify me when German launches</span>
+                  <span className="flow-opt" data-secondary="">🚩 Notify me when German launches</span>
                   {" "}
-                  <span className="flow-opt">🚩 Notify me when French launches</span>
+                  <span className="flow-opt" data-secondary="">🚩 Notify me when French launches</span>
                 </div>
                 <div className="flow-nav">
                   <div className="flow-breadcrumb" id="bc2"></div>
                   <div style={{ display: 'flex', gap: '.5rem' }}>
-                    <button className="flow-nav-btn back">← Back</button>
-                    <button className="flow-nav-btn next">Continue →</button>
+                    <button className="flow-nav-btn back" data-action="back">← Back</button>
+                    <button className="flow-nav-btn next" data-action="next">Continue →</button>
                   </div>
                 </div>
               </div>
@@ -1248,8 +1248,8 @@ export function LinguaflyPage() {
                 <div className="flow-nav">
                   <div></div>
                   <div style={{ display: 'flex', gap: '.5rem' }}>
-                    <button className="flow-nav-btn back">← Back</button>
-                    <button className="flow-nav-btn next">Continue →</button>
+                    <button className="flow-nav-btn back" data-action="back">← Back</button>
+                    <button className="flow-nav-btn next" data-action="next">Continue →</button>
                   </div>
                 </div>
               </div>
@@ -1276,8 +1276,8 @@ export function LinguaflyPage() {
                 <div className="flow-nav">
                   <div></div>
                   <div style={{ display: 'flex', gap: '.5rem' }}>
-                    <button className="flow-nav-btn back">← Back</button>
-                    <button className="flow-nav-btn next">Continue →</button>
+                    <button className="flow-nav-btn back" data-action="back">← Back</button>
+                    <button className="flow-nav-btn next" data-action="next">Continue →</button>
                   </div>
                 </div>
               </div>
@@ -1301,8 +1301,8 @@ export function LinguaflyPage() {
                 <div className="flow-nav">
                   <div></div>
                   <div style={{ display: 'flex', gap: '.5rem' }}>
-                    <button className="flow-nav-btn back">← Back</button>
-                    <button className="flow-nav-btn next">Continue →</button>
+                    <button className="flow-nav-btn back" data-action="back">← Back</button>
+                    <button className="flow-nav-btn next" data-action="next">Continue →</button>
                   </div>
                 </div>
               </div>
@@ -1325,8 +1325,8 @@ export function LinguaflyPage() {
                 <div className="flow-nav">
                   <div></div>
                   <div style={{ display: 'flex', gap: '.5rem' }}>
-                    <button className="flow-nav-btn back">← Back</button>
-                    <button className="flow-nav-btn next">Continue →</button>
+                    <button className="flow-nav-btn back" data-action="back">← Back</button>
+                    <button className="flow-nav-btn next" data-action="next">Continue →</button>
                   </div>
                 </div>
               </div>
@@ -1352,8 +1352,8 @@ export function LinguaflyPage() {
                 <div className="flow-nav">
                   <div></div>
                   <div style={{ display: 'flex', gap: '.5rem' }}>
-                    <button className="flow-nav-btn back">← Back</button>
-                    <button className="flow-nav-btn next">Start Learning →</button>
+                    <button className="flow-nav-btn back" data-action="back">← Back</button>
+                    <button className="flow-nav-btn next" data-action="finish">Start Learning →</button>
                   </div>
                 </div>
               </div>
@@ -1373,7 +1373,7 @@ export function LinguaflyPage() {
                 </div>
                 <div className="flow-nav">
                   <div></div>
-                  <button className="flow-nav-btn restart">↻ Restart Demo</button>
+                  <button className="flow-nav-btn restart" data-action="restart">↻ Restart Demo</button>
                 </div>
               </div>
             </div>

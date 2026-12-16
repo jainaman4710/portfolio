@@ -37,16 +37,17 @@ export function LinguaflyBehaviors() {
       }
       const opt = target.closest<HTMLElement>(".flow-opt")
       if (opt && root.contains(opt)) {
-        const secondary = (opt.textContent || "").includes("Notify me")
+        const secondary = opt.dataset.secondary !== undefined
         opt.parentElement?.querySelectorAll(".flow-opt").forEach((s) => s.classList.remove("selected", "selected2"))
         opt.classList.add(secondary ? "selected2" : "selected")
         return
       }
       const btn = target.closest<HTMLElement>(".flow-nav-btn")
       if (btn && root.contains(btn)) {
-        if (btn.classList.contains("restart")) step = 1
-        else if (btn.classList.contains("back")) step = Math.max(1, step - 1)
-        else if ((btn.textContent || "").includes("Start Learning")) step = total + 1
+        const action = btn.dataset.action
+        if (action === "restart") step = 1
+        else if (action === "back") step = Math.max(1, step - 1)
+        else if (action === "finish") step = total + 1
         else step = Math.min(total + 1, step + 1)
         paint()
       }
