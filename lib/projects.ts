@@ -132,10 +132,10 @@ export const projects: Project[] = [
   },
   {
     id: "amorist-perfumes",
-    title: "Amorist Perfumes Brand Strategy",
+    title: "Scaling Desire: Amorist Perfumes",
     categories: ["Business Strategy"],
     summary:
-      "Designed a 3-year brand-building strategy for a D2C fragrance brand, aimed at turning customers into loyal repeat buyers and growing a profitable, lasting business.",
+      "Diagnosed a discount-dependent D2C fragrance brand and planned a 3-year rebuild of pricing, portfolio and retention.",
     impact: [
       { value: "75%", label: "Target gross margin by Year 3, up from 70%" },
       { value: "₹1,100", label: "Target order value, up from ₹750" },
@@ -149,7 +149,7 @@ export const projects: Project[] = [
   {
     id: "electromart-analytics",
     title: "ElectroMart Budget Optimisation",
-    categories: ["Business Analytics", "ML/DL"],
+    categories: ["Business Analytics"],
     summary:
       "Reallocated an electronics retailer’s fixed ₹846 Cr marketing budget across 9 channels to lift projected revenue.",
     impact: [
@@ -157,15 +157,15 @@ export const projects: Project[] = [
       { value: "0.968", label: "R² of Ridge revenue model" },
       { value: "1.65M", label: "order records analysed" },
     ],
-    tools: ["Ridge regression", "Gradient ascent", "dCor"],
-    thumbnail: thumbnailPath("electromart-budget-optimisation-thumbnail-cropped.png"),
+    tools: ["Python", "Ridge regression", "Gradient ascent", "dCor"],
+    thumbnail: thumbnailPath("electromart-budget-optimisation-thumbnail.png"),
     thumbnailBg: "#F3F5F7",
     href: "/projects/electromart-analytics",
   },
   {
     id: "ethical-supply-chain",
-    title: "Sustainable Electronics Supply Chain",
-    categories: ["Market Research", "Business Strategy"],
+    title: "Ethical Supply Chain in Electronics",
+    categories: ["Research", "Business Strategy"],
     summary:
       "Mapped ethical and carbon risks across six electronics supply chain stages and proposed five fix areas.",
     impact: [
@@ -173,7 +173,7 @@ export const projects: Project[] = [
       { value: "6", label: "Supply chain stages mapped for risk" },
       { value: "6", label: "Companies benchmarked across sectors" },
     ],
-    tools: ["Industry benchmarking", "Policy design"],
+    tools: ["Benchmarking", "LCA", "Policy design", "Chart.js"],
     thumbnail: thumbnailPath("ethical-supply-chain-electronics-thumbnail.png"),
     thumbnailBg: "#F2F7EE",
     href: "/projects/ethical-supply-chain",
@@ -183,14 +183,14 @@ export const projects: Project[] = [
     title: "LinguaFly Product Roadmap",
     categories: ["Product Management"],
     summary:
-      "Planned a 90-day MVP roadmap for a language app that fast-tracks Indian students heading abroad on a deadline.",
+      "Planned the MVP for a language-learning app, from competitor gaps and user research to a prioritised, risk-checked 90-day roadmap.",
     impact: [
-      { value: "1.32M", label: "Indian students abroad, sizing the market" },
+      { value: "1.32M", label: "students abroad, target market" },
       { value: "4", label: "competitors mapped with full BMC" },
-      { value: "90 days", label: "planned from kickoff to MVP launch" },
+      { value: "6", label: "delivery risks rated and mitigated" },
     ],
     tools: ["RICE", "MoSCoW", "Business Model Canvas"],
-    thumbnail: thumbnailPath("linguafly-roadmap-thumbnail.png"),
+    thumbnail: thumbnailPath("linguafly-roadmap-thumbnail-cropped.png"),
     thumbnailBg: "#F5F2EC",
     href: "/projects/linguafly-roadmap",
   },
@@ -199,14 +199,14 @@ export const projects: Project[] = [
     title: "Mirage: Bringing Boredom Back",
     categories: ["Product Development"],
     summary:
-      "Designed a smart mirror that turns idle moments into calm visuals, plus its rollout plan and success metrics.",
+      "Designed a smart mirror that makes room for boredom, replacing the reflex to scroll with calm visuals that let the mind wander.",
     impact: [
-      { value: "2", label: "product variants: home and public spaces" },
-      { value: "24 mo", label: "phased go-to-market plan" },
-      { value: "₹15K", label: "est. unit cost, home variant" },
+      { value: "6", label: "states in the mirror's behaviour" },
+      { value: "2", label: "settings: private and shared spaces" },
+      { value: "25 s", label: "of stillness before visuals fade in" },
     ],
-    tools: ["Product design", "GTM", "Metrics", "Pi + ToF"],
-    thumbnail: thumbnailPath("mirage-thumbnail.png"),
+    tools: ["Concept design", "Storyboarding"],
+    thumbnail: thumbnailPath("mirage-thumbnail-cropped.png"),
     thumbnailBg: "#F7F4F0",
     href: "/projects/mirage-boredom",
   },
@@ -215,14 +215,14 @@ export const projects: Project[] = [
     title: "Nykaa Product Teardown",
     categories: ["Product Management", "Market Research"],
     summary:
-      "Analysed 1,768 Nykaa Play Store reviews to find why users do not return and ranked four product fixes by RICE.",
+      "Mapped where Nykaa loses users between first order and repeat purchase, and ranked four product fixes to win them back.",
     impact: [
       { value: "1,768", label: "Play Store reviews analysed" },
-      { value: "46.7%", label: "of reviews negative" },
+      { value: "+20%", label: "target MAU, to 42M" },
       { value: "75.8", label: "top RICE score of 4 fixes" },
     ],
-    tools: ["TextBlob", "Root cause", "MoSCoW", "RICE"],
-    thumbnail: thumbnailPath("nykaa-teardown-thumbnail.png"),
+    tools: ["Root cause", "MoSCoW", "RICE"],
+    thumbnail: thumbnailPath("nykaa-teardown-thumbnail-cropped.png"),
     thumbnailBg: "#F7F5F3",
     href: "/projects/nykaa-teardown",
   },
