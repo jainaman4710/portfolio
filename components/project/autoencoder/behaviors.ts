@@ -5,8 +5,11 @@
 // chart settings unchanged). Inline handlers of the old page are replaced by one delegated click handler.
 import katex from "katex"
 import { Chart } from "chart.js/auto"
+import { PF } from "@/lib/chart-theme"
+import { setupCharts } from "../chart-setup"
 
 export function initAutoencoder() {
+  setupCharts()
   let alive = true
   const timers = []
   // Every delayed call goes through here so that cleanup can cancel it
@@ -45,7 +48,7 @@ new TrackedChart(lossCtx, {
       {
         label: 'Train Dice Loss',
         data: trainLoss,
-        borderColor: '#1E4E9C',
+        borderColor: PF.grey,
         borderWidth: 2,
         pointRadius: 4,
         tension: 0.3,
@@ -55,7 +58,7 @@ new TrackedChart(lossCtx, {
       {
         label: 'Val Dice Loss',
         data: valLoss,
-        borderColor: '#A8861A',
+        borderColor: PF.blue,
         borderWidth: 2,
         pointRadius: 4,
         tension: 0.3,
@@ -71,12 +74,12 @@ new TrackedChart(lossCtx, {
     scales: {
       x: {
         ticks: { color: '#555B6E', font: { size: 11 } },
-        grid: { color: 'rgba(35,42,59,0.08)' },
+        grid: { color: PF.line },
         title: { display: true, text: 'Epoch', color: '#232A3B', font: { size: 12 } }
       },
       y: {
         ticks: { color: '#555B6E', font: { size: 11 } },
-        grid: { color: 'rgba(35,42,59,0.08)' },
+        grid: { color: PF.line },
         min: 0.24, max: 0.32,
         title: { display: true, text: 'Dice Loss', color: '#232A3B', font: { size: 12 } }
       }
@@ -97,7 +100,7 @@ new TrackedChart(diceCtx, {
       {
         label: 'Train Dice',
         data: trainDice,
-        borderColor: '#2E7D4F',
+        borderColor: PF.grey,
         borderWidth: 2,
         pointRadius: 4,
         tension: 0.3,
@@ -106,7 +109,7 @@ new TrackedChart(diceCtx, {
       {
         label: 'Val Dice',
         data: valDice,
-        borderColor: '#8E4FB0',
+        borderColor: PF.blue,
         borderWidth: 2,
         pointRadius: 4,
         tension: 0.3,
@@ -122,12 +125,12 @@ new TrackedChart(diceCtx, {
     scales: {
       x: {
         ticks: { color: '#555B6E', font: { size: 11 } },
-        grid: { color: 'rgba(35,42,59,0.08)' },
+        grid: { color: PF.line },
         title: { display: true, text: 'Epoch', color: '#232A3B', font: { size: 12 } }
       },
       y: {
         ticks: { color: '#555B6E', font: { size: 11 } },
-        grid: { color: 'rgba(35,42,59,0.08)' },
+        grid: { color: PF.line },
         min: 0.65, max: 0.78,
         title: { display: true, text: 'Dice Coefficient', color: '#232A3B', font: { size: 12 } }
       }
@@ -203,8 +206,8 @@ function updateHPChart() {
   window.hpChart.data.datasets[0].data = d.data;
   window.hpChart.options.scales.x.title.text = d.xlabel;
   // Highlight the "used" value
-  window.hpChart.data.datasets[0].backgroundColor = d.data.map(v => v === 0.742 ? 'rgba(168,134,26,0.7)' : 'rgba(30,78,156,0.25)');
-  window.hpChart.data.datasets[0].borderColor = d.data.map(v => v === 0.742 ? '#A8861A' : '#1E4E9C');
+  window.hpChart.data.datasets[0].backgroundColor = d.data.map(v => v === 0.742 ? PF.blue : PF.grey);
+  window.hpChart.data.datasets[0].borderColor = d.data.map(v => v === 0.742 ? PF.blue : PF.grey);
   window.hpChart.update();
 }
 
@@ -221,8 +224,8 @@ function updateHPChart() {
         datasets: [{
           label: 'Dice Coefficient',
           data: [0.41, 0.55, 0.68, 0.742, 0.71, 0.58, 0.38],
-          backgroundColor: ['rgba(30,78,156,0.25)','rgba(30,78,156,0.25)','rgba(30,78,156,0.25)','rgba(168,134,26,0.7)','rgba(30,78,156,0.25)','rgba(30,78,156,0.25)','rgba(30,78,156,0.25)'],
-          borderColor:     ['#1E4E9C','#1E4E9C','#1E4E9C','#A8861A','#1E4E9C','#1E4E9C','#1E4E9C'],
+          backgroundColor: [PF.grey,PF.grey,PF.grey,PF.blue,PF.grey,PF.grey,PF.grey],
+          borderColor:     [PF.grey,PF.grey,PF.grey,PF.blue,PF.grey,PF.grey,PF.grey],
           borderWidth: 1,
         }]
       },

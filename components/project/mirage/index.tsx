@@ -653,7 +653,7 @@ export function MiragePage() {
               <span style={{ fontSize: '0.75rem', color: 'var(--muted)' }}>4 phases over 24 months</span>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-              <div style={{ width: '14px', height: '14px', background: 'var(--gold)', flexShrink: '0' }}></div>
+              <div style={{ width: '14px', height: '14px', background: '#14958A', flexShrink: '0' }}></div>
               <span style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '1rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Commercial Variant</span>
               {" "}
               <span style={{ fontSize: '0.75rem', color: 'var(--muted)' }}>2 phases over 24 months</span>
@@ -835,11 +835,11 @@ export function MiragePage() {
                       North Star · Units Sold
                     </div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.77rem', color: 'var(--muted)' }}>
-                      <div style={{ width: '8px', height: '8px', background: '#5B7DB8', flexShrink: '0' }}></div>
+                      <div style={{ width: '8px', height: '8px', background: '#C4521F', flexShrink: '0' }}></div>
                       L1 · Business Outcomes (3 metrics)
                     </div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.77rem', color: 'var(--muted)' }}>
-                      <div style={{ width: '8px', height: '8px', background: 'var(--gold)', flexShrink: '0' }}></div>
+                      <div style={{ width: '8px', height: '8px', background: '#14958A', flexShrink: '0' }}></div>
                       L2 · Leading Indicators (3 metrics)
                     </div>
                   </div>

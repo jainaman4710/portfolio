@@ -450,7 +450,7 @@ mkIO(entries=>{
   if(entries[0].isIntersecting){
     const c=document.getElementById('metrics-ring');if(!c)return;
     const ctx=c.getContext('2d');
-    const segs=[{val:1,color:'#1E4E9C'},{val:3,color:'#5B7DB8'},{val:3,color:'#8A6D12'}];
+    const segs=[{val:1,color:'#1E4E9C'},{val:3,color:'#C4521F'},{val:3,color:'#14958A'}];
     const total=7,cx=55,cy=55,r=42,gap=0.06;
     function anim(ts){
       if(!anim.s)anim.s=ts;
