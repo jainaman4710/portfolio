@@ -57,9 +57,9 @@ export function LinguaflyPage() {
               {" "}
               <path d="M28 52 C28 52 31 24 46 14 C36 30 33 44 34 52 Z" fill="#1E4E9C" opacity=".35"></path>
               {" "}
-              <text x={58} y={44} fontFamily="'Playfair Display', Georgia, serif" fontSize="36" fontWeight="700" fill="#232A3B" letterSpacing="-1">Lingua</text>
+              <text x={58} y={44} fontFamily="'Source Serif 4', Georgia, serif" fontSize="36" fontWeight="700" fill="#232A3B" letterSpacing="-1">Lingua</text>
               {" "}
-              <text x={184} y={44} fontFamily="'Playfair Display', Georgia, serif" fontSize="36" fontWeight="700" fontStyle="italic" fill="#1E4E9C" letterSpacing="-1">Fly</text>
+              <text x={184} y={44} fontFamily="'Source Serif 4', Georgia, serif" fontSize="36" fontWeight="700" fontStyle="italic" fill="#1E4E9C" letterSpacing="-1">Fly</text>
             </svg>
           </div>
           <h1 className="hero-h1">
@@ -1080,7 +1080,7 @@ export function LinguaflyPage() {
         </p>
         <div className="rc">
           <div>
-            <div style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '.63rem', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--accent)', marginBottom: '.9rem' }}>Pain Points Identified</div>
+            <div style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '.63rem', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--accent)', marginBottom: '.9rem' }}>Pain Points Identified</div>
             <div className="pain-cards">
               <div className="pain-card reveal">
                 <div className="pn">01</div>
@@ -1135,7 +1135,7 @@ export function LinguaflyPage() {
             </div>
           </div>
           <div>
-            <div style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '.63rem', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--accent2)', marginBottom: '.9rem' }}>Preferences and Habits</div>
+            <div style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '.63rem', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--accent2)', marginBottom: '.9rem' }}>Preferences and Habits</div>
             <div className="pref-stack">
               <div className="pref-card reveal">
                 <div className="pref-ey">Pace Preference</div>
@@ -2299,7 +2299,7 @@ export function LinguaflyPage() {
         <div className="ipm-wrap reveal">
           <div className="ipm-title">Each risk plotted by likelihood (x-axis) and impact on delivery (y-axis).</div>
           <div className="ipm-chart">
-            <svg className="ipm-svg" viewBox="0 0 520 300" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">
+            <svg className="ipm-svg" viewBox="0 0 520 300" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">
               {" "}
               <rect x={60} y={20} width={140} height={100} fill="#2E7D4F" opacity=".05" rx={2}></rect>
               {" "}
@@ -2325,23 +2325,23 @@ export function LinguaflyPage() {
               <line x1={60} y1={270} x2={60} y2={15} stroke="#EBD5DA" strokeWidth={1.2}></line>
               {" "}
               {" "}
-              <text x={275} y={292} fontSize="10" fill="#555B6E" textAnchor="middle" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace" letterSpacing=".07em">PROBABILITY →</text>
+              <text x={275} y={292} fontSize="10" fill="#555B6E" textAnchor="middle" fontFamily="'Hanken Grotesk', system-ui, sans-serif" letterSpacing=".07em">PROBABILITY →</text>
               {" "}
-              <text x={16} y={155} fontSize="10" fill="#555B6E" textAnchor="middle" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace" letterSpacing=".07em" transform="rotate(-90,16,155)">IMPACT →</text>
-              {" "}
-              {" "}
-              <text x={130} y={284} fontSize="9" fill="#555B6E" textAnchor="middle" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">Low</text>
-              {" "}
-              <text x={270} y={284} fontSize="9" fill="#555B6E" textAnchor="middle" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">Medium</text>
-              {" "}
-              <text x={410} y={284} fontSize="9" fill="#555B6E" textAnchor="middle" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">High</text>
+              <text x={16} y={155} fontSize="10" fill="#555B6E" textAnchor="middle" fontFamily="'Hanken Grotesk', system-ui, sans-serif" letterSpacing=".07em" transform="rotate(-90,16,155)">IMPACT →</text>
               {" "}
               {" "}
-              <text x={52} y={248} fontSize="9" fill="#555B6E" textAnchor="end" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">Low</text>
+              <text x={130} y={284} fontSize="9" fill="#555B6E" textAnchor="middle" fontFamily="'Hanken Grotesk', system-ui, sans-serif">Low</text>
               {" "}
-              <text x={52} y={172} fontSize="9" fill="#555B6E" textAnchor="end" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">Med</text>
+              <text x={270} y={284} fontSize="9" fill="#555B6E" textAnchor="middle" fontFamily="'Hanken Grotesk', system-ui, sans-serif">Medium</text>
               {" "}
-              <text x={52} y={70} fontSize="9" fill="#555B6E" textAnchor="end" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">High</text>
+              <text x={410} y={284} fontSize="9" fill="#555B6E" textAnchor="middle" fontFamily="'Hanken Grotesk', system-ui, sans-serif">High</text>
+              {" "}
+              {" "}
+              <text x={52} y={248} fontSize="9" fill="#555B6E" textAnchor="end" fontFamily="'Hanken Grotesk', system-ui, sans-serif">Low</text>
+              {" "}
+              <text x={52} y={172} fontSize="9" fill="#555B6E" textAnchor="end" fontFamily="'Hanken Grotesk', system-ui, sans-serif">Med</text>
+              {" "}
+              <text x={52} y={70} fontSize="9" fill="#555B6E" textAnchor="end" fontFamily="'Hanken Grotesk', system-ui, sans-serif">High</text>
               {" "}
               {" "}
               <line x1={200} y1={18} x2={200} y2={270} stroke="#EBD5DA" strokeWidth=".6" strokeDasharray="3,4"></line>
@@ -2355,44 +2355,44 @@ export function LinguaflyPage() {
               {" "}
               <circle cx={410} cy={58} r={16} fill="#1E4E9C" opacity=".9"></circle>
               {" "}
-              <text x={410} y={62} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">R1</text>
+              <text x={410} y={62} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Hanken Grotesk', system-ui, sans-serif">R1</text>
               {" "}
-              <text x={410} y={84} fontSize="8.5" fill="#1E4E9C" textAnchor="middle" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">API Delay</text>
+              <text x={410} y={84} fontSize="8.5" fill="#1E4E9C" textAnchor="middle" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">API Delay</text>
               {" "}
               {" "}
               <circle cx={270} cy={65} r={13} fill="#1E4E9C" opacity=".85"></circle>
               {" "}
-              <text x={270} y={69} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">R2</text>
+              <text x={270} y={69} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Hanken Grotesk', system-ui, sans-serif">R2</text>
               {" "}
-              <text x={270} y={88} fontSize="8.5" fill="#1E4E9C" textAnchor="middle" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">Beta Volume</text>
+              <text x={270} y={88} fontSize="8.5" fill="#1E4E9C" textAnchor="middle" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">Beta Volume</text>
               {" "}
               {" "}
               <circle cx={395} cy={160} r={12} fill="#8A6D12" opacity=".9"></circle>
               {" "}
-              <text x={395} y={164} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">R3</text>
+              <text x={395} y={164} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Hanken Grotesk', system-ui, sans-serif">R3</text>
               {" "}
-              <text x={395} y={182} fontSize="8.5" fill="#8A6D12" textAnchor="middle" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">Content Delay</text>
+              <text x={395} y={182} fontSize="8.5" fill="#8A6D12" textAnchor="middle" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">Content Delay</text>
               {" "}
               {" "}
               <circle cx={265} cy={155} r={11} fill="#8A6D12" opacity=".85"></circle>
               {" "}
-              <text x={265} y={159} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">R4</text>
+              <text x={265} y={159} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Hanken Grotesk', system-ui, sans-serif">R4</text>
               {" "}
-              <text x={265} y={177} fontSize="8.5" fill="#8A6D12" textAnchor="middle" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">Scope Creep</text>
+              <text x={265} y={177} fontSize="8.5" fill="#8A6D12" textAnchor="middle" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">Scope Creep</text>
               {" "}
               {" "}
               <circle cx={130} cy={162} r={10} fill="#8A6D12" opacity=".8"></circle>
               {" "}
-              <text x={130} y={166} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">R5</text>
+              <text x={130} y={166} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Hanken Grotesk', system-ui, sans-serif">R5</text>
               {" "}
-              <text x={130} y={182} fontSize="8.5" fill="#8A6D12" textAnchor="middle" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">Notif Timing</text>
+              <text x={130} y={182} fontSize="8.5" fill="#8A6D12" textAnchor="middle" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">Notif Timing</text>
               {" "}
               {" "}
               <circle cx={130} cy={242} r={9} fill="#2E7D4F" opacity=".85"></circle>
               {" "}
-              <text x={130} y={246} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">R6</text>
+              <text x={130} y={246} fontSize="10" fill="#FFF9FA" textAnchor="middle" fontWeight="700" fontFamily="'Hanken Grotesk', system-ui, sans-serif">R6</text>
               {" "}
-              <text x={130} y={262} fontSize="8.5" fill="#2E7D4F" textAnchor="middle" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">Store Delay</text>
+              <text x={130} y={262} fontSize="8.5" fill="#2E7D4F" textAnchor="middle" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">Store Delay</text>
             </svg>
           </div>
           <div className="ipm-legend">
@@ -2683,9 +2683,9 @@ export function LinguaflyPage() {
           {" "}
           <path d="M18 28 C18 28 19 14 30 8 C23 17 21 24 22 28 Z" fill="#1E4E9C" opacity=".4"></path>
           {" "}
-          <text x={36} y={24} fontFamily="'Playfair Display', Georgia, serif" fontSize="18" fontWeight="700" fill="#232A3B" letterSpacing="-0.5">Lingua</text>
+          <text x={36} y={24} fontFamily="'Source Serif 4', Georgia, serif" fontSize="18" fontWeight="700" fill="#232A3B" letterSpacing="-0.5">Lingua</text>
           {" "}
-          <text x={97} y={24} fontFamily="'Playfair Display', Georgia, serif" fontSize="18" fontWeight="700" fontStyle="italic" fill="#1E4E9C" letterSpacing="-0.5">Fly</text>
+          <text x={97} y={24} fontFamily="'Source Serif 4', Georgia, serif" fontSize="18" fontWeight="700" fontStyle="italic" fill="#1E4E9C" letterSpacing="-0.5">Fly</text>
         </svg>
         <div className="fr2">Aman Tater · Product Roadmap</div>
       </footer>

@@ -150,7 +150,7 @@ export function AutoencoderPage() {
             strong as possible?
           </p>
           <div style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderRadius: '8px', padding: '2rem', marginBottom: '2rem' }}>
-            <div style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', color: 'var(--accent)', letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '1.25rem' }}>The Core Idea (No Engineering Background Required)</div>
+            <div style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', color: 'var(--accent)', letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '1.25rem' }}>The Core Idea (No Engineering Background Required)</div>
             <div className="card-grid-3" style={{ gap: '1rem' }}>
               <div style={{ background: '#FFF9FA', border: '1px solid var(--border)', borderRadius: '6px', padding: '1.25rem' }}>
                 <div style={{ fontSize: '22px', marginBottom: '8px' }}>🏗️</div>
@@ -950,9 +950,9 @@ export function AutoencoderPage() {
               {" "}
               <rect x={10} y={30} width={70} height={120} rx={5} fill="rgba(30,78,156,0.07)" stroke="rgba(30,78,156,0.5)" strokeWidth={1.5}></rect>
               {" "}
-              <text x={45} y={70} textAnchor="middle" fill="#1E4E9C" fontSize="9" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">64×64×5</text>
+              <text x={45} y={70} textAnchor="middle" fill="#1E4E9C" fontSize="9" fontFamily="'Hanken Grotesk', system-ui, sans-serif">64×64×5</text>
               {" "}
-              <text x={45} y={170} textAnchor="middle" fill="#1E4E9C" fontSize="10" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" fontWeight="600">Input</text>
+              <text x={45} y={170} textAnchor="middle" fill="#1E4E9C" fontSize="10" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontWeight="600">Input</text>
               {" "}
               {" "}
               <line x1={82} y1={90} x2={100} y2={90} stroke="#6F7587" strokeWidth={1.2} markerEnd="url(#arr)"></line>
@@ -960,11 +960,11 @@ export function AutoencoderPage() {
               {" "}
               <rect x={102} y={40} width={68} height={102} rx={5} fill="rgba(30,78,156,0.05)" stroke="rgba(30,78,156,0.3)" strokeWidth={1.2}></rect>
               {" "}
-              <text x={136} y={76} textAnchor="middle" fill="#1E4E9C" fontSize="9" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">64×64×32</text>
+              <text x={136} y={76} textAnchor="middle" fill="#1E4E9C" fontSize="9" fontFamily="'Hanken Grotesk', system-ui, sans-serif">64×64×32</text>
               {" "}
-              <text x={136} y={164} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">Conv 3×3</text>
+              <text x={136} y={164} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">Conv 3×3</text>
               {" "}
-              <text x={136} y={176} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">32 ch · ReLU</text>
+              <text x={136} y={176} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">32 ch · ReLU</text>
               {" "}
               {" "}
               <line x1={172} y1={91} x2={190} y2={91} stroke="#6F7587" strokeWidth={1.2} markerEnd="url(#arr)"></line>
@@ -972,11 +972,11 @@ export function AutoencoderPage() {
               {" "}
               <rect x={192} y={52} width={68} height={80} rx={5} fill="rgba(30,78,156,0.04)" stroke="rgba(30,78,156,0.25)" strokeWidth={1.2}></rect>
               {" "}
-              <text x={226} y={82} textAnchor="middle" fill="#1E4E9C" fontSize="9" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">32×32×64</text>
+              <text x={226} y={82} textAnchor="middle" fill="#1E4E9C" fontSize="9" fontFamily="'Hanken Grotesk', system-ui, sans-serif">32×32×64</text>
               {" "}
-              <text x={226} y={148} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">MaxPool↓</text>
+              <text x={226} y={148} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">MaxPool↓</text>
               {" "}
-              <text x={226} y={160} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">Conv · 64 ch</text>
+              <text x={226} y={160} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">Conv · 64 ch</text>
               {" "}
               {" "}
               <line x1={262} y1={92} x2={280} y2={92} stroke="#6F7587" strokeWidth={1.2} markerEnd="url(#arr)"></line>
@@ -984,11 +984,11 @@ export function AutoencoderPage() {
               {" "}
               <rect x={282} y={66} width={68} height={54} rx={5} fill="rgba(30,78,156,0.04)" stroke="rgba(30,78,156,0.22)" strokeWidth={1.2}></rect>
               {" "}
-              <text x={316} y={91} textAnchor="middle" fill="#1E4E9C" fontSize="8.5" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">16×16×128</text>
+              <text x={316} y={91} textAnchor="middle" fill="#1E4E9C" fontSize="8.5" fontFamily="'Hanken Grotesk', system-ui, sans-serif">16×16×128</text>
               {" "}
-              <text x={316} y={138} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">MaxPool↓</text>
+              <text x={316} y={138} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">MaxPool↓</text>
               {" "}
-              <text x={316} y={150} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">Conv · 128 ch</text>
+              <text x={316} y={150} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">Conv · 128 ch</text>
               {" "}
               {" "}
               <line x1={352} y1={93} x2={372} y2={93} stroke="#6F7587" strokeWidth={1.2} markerEnd="url(#arr)"></line>
@@ -996,11 +996,11 @@ export function AutoencoderPage() {
               {" "}
               <rect x={374} y={76} width={68} height={34} rx={5} fill="rgba(168,134,26,0.15)" stroke="rgba(168,134,26,0.6)" strokeWidth={2}></rect>
               {" "}
-              <text x={408} y={97} textAnchor="middle" fill="#8A6D12" fontSize="8.5" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">8×8×128</text>
+              <text x={408} y={97} textAnchor="middle" fill="#8A6D12" fontSize="8.5" fontFamily="'Hanken Grotesk', system-ui, sans-serif">8×8×128</text>
               {" "}
-              <text x={408} y={128} textAnchor="middle" fill="#8A6D12" fontSize="10" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" fontWeight="600">Bottleneck</text>
+              <text x={408} y={128} textAnchor="middle" fill="#8A6D12" fontSize="10" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontWeight="600">Bottleneck</text>
               {" "}
-              <text x={408} y={141} textAnchor="middle" fill="#8A6D12" fontSize="9" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" opacity={0.7}>8,192 dim</text>
+              <text x={408} y={141} textAnchor="middle" fill="#8A6D12" fontSize="9" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" opacity={0.7}>8,192 dim</text>
               {" "}
               {" "}
               <line x1={444} y1={93} x2={464} y2={93} stroke="#6F7587" strokeWidth={1.2} markerEnd="url(#arr)"></line>
@@ -1008,11 +1008,11 @@ export function AutoencoderPage() {
               {" "}
               <rect x={466} y={66} width={68} height={54} rx={5} fill="rgba(46,125,79,0.07)" stroke="rgba(46,125,79,0.28)" strokeWidth={1.2}></rect>
               {" "}
-              <text x={500} y={91} textAnchor="middle" fill="#2E7D4F" fontSize="8.5" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">16×16×128</text>
+              <text x={500} y={91} textAnchor="middle" fill="#2E7D4F" fontSize="8.5" fontFamily="'Hanken Grotesk', system-ui, sans-serif">16×16×128</text>
               {" "}
-              <text x={500} y={138} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">ConvT↑ 128ch</text>
+              <text x={500} y={138} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">ConvT↑ 128ch</text>
               {" "}
-              <text x={500} y={150} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">stride=2</text>
+              <text x={500} y={150} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">stride=2</text>
               {" "}
               {" "}
               <line x1={536} y1={93} x2={556} y2={93} stroke="#6F7587" strokeWidth={1.2} markerEnd="url(#arr)"></line>
@@ -1020,11 +1020,11 @@ export function AutoencoderPage() {
               {" "}
               <rect x={558} y={52} width={68} height={80} rx={5} fill="rgba(46,125,79,0.08)" stroke="rgba(46,125,79,0.3)" strokeWidth={1.2}></rect>
               {" "}
-              <text x={592} y={82} textAnchor="middle" fill="#0F6F66" fontSize="9" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">32×32×64</text>
+              <text x={592} y={82} textAnchor="middle" fill="#0F6F66" fontSize="9" fontFamily="'Hanken Grotesk', system-ui, sans-serif">32×32×64</text>
               {" "}
-              <text x={592} y={148} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">ConvT↑ 64ch</text>
+              <text x={592} y={148} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">ConvT↑ 64ch</text>
               {" "}
-              <text x={592} y={160} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">stride=2</text>
+              <text x={592} y={160} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">stride=2</text>
               {" "}
               {" "}
               <line x1={628} y1={92} x2={648} y2={92} stroke="#6F7587" strokeWidth={1.2} markerEnd="url(#arr)"></line>
@@ -1032,11 +1032,11 @@ export function AutoencoderPage() {
               {" "}
               <rect x={650} y={40} width={68} height={102} rx={5} fill="rgba(46,125,79,0.09)" stroke="rgba(46,125,79,0.32)" strokeWidth={1.2}></rect>
               {" "}
-              <text x={684} y={76} textAnchor="middle" fill="#0F6F66" fontSize="9" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">64×64×32</text>
+              <text x={684} y={76} textAnchor="middle" fill="#0F6F66" fontSize="9" fontFamily="'Hanken Grotesk', system-ui, sans-serif">64×64×32</text>
               {" "}
-              <text x={684} y={164} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">ConvT↑ 32ch</text>
+              <text x={684} y={164} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">ConvT↑ 32ch</text>
               {" "}
-              <text x={684} y={176} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">stride=2</text>
+              <text x={684} y={176} textAnchor="middle" fill="#555B6E" fontSize="9.5" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">stride=2</text>
               {" "}
               {" "}
               <line x1={720} y1={91} x2={740} y2={91} stroke="#6F7587" strokeWidth={1.2} markerEnd="url(#arr)"></line>
@@ -1044,18 +1044,18 @@ export function AutoencoderPage() {
               {" "}
               <rect x={742} y={30} width={70} height={120} rx={5} fill="rgba(179,56,44,0.1)" stroke="rgba(179,56,44,0.45)" strokeWidth={1.5}></rect>
               {" "}
-              <text x={777} y={70} textAnchor="middle" fill="#B3382C" fontSize="9" fontFamily="'Geist Mono', ui-monospace, 'Courier New', monospace">64×64×1</text>
+              <text x={777} y={70} textAnchor="middle" fill="#B3382C" fontSize="9" fontFamily="'Hanken Grotesk', system-ui, sans-serif">64×64×1</text>
               {" "}
-              <text x={777} y={168} textAnchor="middle" fill="#B3382C" fontSize="10" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" fontWeight="600">Output</text>
+              <text x={777} y={168} textAnchor="middle" fill="#B3382C" fontSize="10" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontWeight="600">Output</text>
               {" "}
-              <text x={777} y={180} textAnchor="middle" fill="#B3382C" fontSize="9" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" opacity={0.75}>Sigmoid</text>
+              <text x={777} y={180} textAnchor="middle" fill="#B3382C" fontSize="9" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" opacity={0.75}>Sigmoid</text>
               {" "}
               {" "}
-              <text x={225} y={208} textAnchor="middle" fill="#1E4E9C" fontSize="10" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" fontWeight="600" letterSpacing="0.08em">↑ ENCODER</text>
+              <text x={225} y={208} textAnchor="middle" fill="#1E4E9C" fontSize="10" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontWeight="600" letterSpacing="0.08em">↑ ENCODER</text>
               {" "}
-              <text x={408} y={208} textAnchor="middle" fill="#8A6D12" fontSize="10" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" fontWeight="600" letterSpacing="0.08em">BOTTLENECK</text>
+              <text x={408} y={208} textAnchor="middle" fill="#8A6D12" fontSize="10" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontWeight="600" letterSpacing="0.08em">BOTTLENECK</text>
               {" "}
-              <text x={620} y={208} textAnchor="middle" fill="#0F6F66" fontSize="10" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" fontWeight="600" letterSpacing="0.08em">DECODER ↑</text>
+              <text x={620} y={208} textAnchor="middle" fill="#0F6F66" fontSize="10" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontWeight="600" letterSpacing="0.08em">DECODER ↑</text>
               {" "}
               {" "}
               <line x1={80} y1={200} x2={370} y2={200} stroke="rgba(30,78,156,0.15)" strokeWidth={1}></line>
@@ -1443,19 +1443,19 @@ export function AutoencoderPage() {
               <div style={{ color: 'var(--text2)', padding: '8px 0', borderTop: '1px solid var(--border)' }}>Data split</div>
               <div style={{ padding: '8px 0', borderTop: '1px solid var(--border)' }}>
                 <div style={{ display: 'flex', gap: '4px' }}>
-                  <div style={{ background: 'rgba(30,78,156,0.2)', border: '1px solid rgba(30,78,156,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', color: 'var(--accent2)' }}>Train ~50%</div>
-                  <div style={{ background: 'rgba(168,134,26,0.15)', border: '1px solid rgba(168,134,26,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', color: 'var(--gold)' }}>Val ~50%</div>
+                  <div style={{ background: 'rgba(30,78,156,0.2)', border: '1px solid rgba(30,78,156,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', color: 'var(--accent2)' }}>Train ~50%</div>
+                  <div style={{ background: 'rgba(168,134,26,0.15)', border: '1px solid rgba(168,134,26,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', color: 'var(--gold)' }}>Val ~50%</div>
                 </div>
               </div>
               <div style={{ padding: '8px 0', borderTop: '1px solid var(--border)' }}>
                 <div style={{ display: 'flex', gap: '4px' }}>
-                  <div style={{ background: 'rgba(168,134,26,0.15)', border: '1px solid rgba(168,134,26,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', color: 'var(--gold)' }}>Val ~50%</div>
-                  <div style={{ background: 'rgba(30,78,156,0.2)', border: '1px solid rgba(30,78,156,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', color: 'var(--accent2)' }}>Train ~50%</div>
+                  <div style={{ background: 'rgba(168,134,26,0.15)', border: '1px solid rgba(168,134,26,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', color: 'var(--gold)' }}>Val ~50%</div>
+                  <div style={{ background: 'rgba(30,78,156,0.2)', border: '1px solid rgba(30,78,156,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', color: 'var(--accent2)' }}>Train ~50%</div>
                 </div>
               </div>
               <div style={{ color: 'var(--text2)', padding: '8px 0', borderTop: '1px solid var(--border)' }}>Model reset</div>
-              <div style={{ padding: '8px 0', borderTop: '1px solid var(--border)', color: 'var(--teal)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '12px' }}>Re-init weights</div>
-              <div style={{ padding: '8px 0', borderTop: '1px solid var(--border)', color: 'var(--teal)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '12px' }}>Re-init weights</div>
+              <div style={{ padding: '8px 0', borderTop: '1px solid var(--border)', color: 'var(--teal)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '12px' }}>Re-init weights</div>
+              <div style={{ padding: '8px 0', borderTop: '1px solid var(--border)', color: 'var(--teal)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '12px' }}>Re-init weights</div>
               <div style={{ color: 'var(--text2)', padding: '8px 0', borderTop: '1px solid var(--border)' }}>Evaluation</div>
               <div style={{ padding: '8px 0', borderTop: '1px solid var(--border)', color: 'var(--text2)', fontSize: '12px' }}>Dice on val fold 1</div>
               <div style={{ padding: '8px 0', borderTop: '1px solid var(--border)', color: 'var(--text2)', fontSize: '12px' }}>Dice on val fold 2</div>
@@ -1666,21 +1666,21 @@ export function AutoencoderPage() {
             <div style={{ fontSize: '11px', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--teal)', fontWeight: '600', marginBottom: '10px' }}>Test Set Evaluation · 3,000 Samples</div>
             <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap', alignItems: 'center' }}>
               <div>
-                <div style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '1.75rem', fontWeight: '600', color: 'var(--teal)', lineHeight: '1' }}>0.7413</div>
+                <div style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.75rem', fontWeight: '600', color: 'var(--teal)', lineHeight: '1' }}>0.7413</div>
                 <div style={{ fontSize: '11px', textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--text3)', marginTop: '4px' }}>Test Dice Coefficient</div>
                 <div style={{ fontSize: '11px', color: 'var(--text3)' }}>full: 0.7413429021835327</div>
               </div>
               <div>
-                <div style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '1.75rem', fontWeight: '600', color: 'var(--coral)', lineHeight: '1' }}>0.2595</div>
+                <div style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.75rem', fontWeight: '600', color: 'var(--coral)', lineHeight: '1' }}>0.2595</div>
                 <div style={{ fontSize: '11px', textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--text3)', marginTop: '4px' }}>Test Loss</div>
               </div>
               <div>
-                <div style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '1.75rem', fontWeight: '600', color: 'var(--text2)', lineHeight: '1' }}>47 steps</div>
+                <div style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.75rem', fontWeight: '600', color: 'var(--text2)', lineHeight: '1' }}>47 steps</div>
                 <div style={{ fontSize: '11px', textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--text3)', marginTop: '4px' }}>Inference (458 ms/step)</div>
                 <div style={{ fontSize: '11px', color: 'var(--text3)' }}>≈ 21.5 s total · 3,000 samples</div>
               </div>
               <div>
-                <div style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '1.75rem', fontWeight: '600', color: 'var(--text2)', lineHeight: '1' }}>0.0010</div>
+                <div style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.75rem', fontWeight: '600', color: 'var(--text2)', lineHeight: '1' }}>0.0010</div>
                 <div style={{ fontSize: '11px', textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--text3)', marginTop: '4px' }}>Final LR (no reduction)</div>
               </div>
             </div>
@@ -1976,63 +1976,63 @@ export function AutoencoderPage() {
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 340px', gap: '1.5rem', alignItems: 'start' }}>
           <div style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderRadius: '8px', padding: '1.5rem' }}>
             <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center' }}>
-              <button className="arch-layer-btn" data-id="input" style={{ background: 'rgba(30,78,156,0.12)', border: '1px solid rgba(30,78,156,0.35)', borderRadius: '6px', padding: '10px 14px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', transition: 'all 0.2s' }}>
+              <button className="arch-layer-btn" data-id="input" style={{ background: 'rgba(30,78,156,0.12)', border: '1px solid rgba(30,78,156,0.35)', borderRadius: '6px', padding: '10px 14px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
                 <div style={{ fontWeight: '600', marginBottom: '3px' }}>Input</div>
                 <div style={{ color: 'var(--text3)', fontSize: '10px' }}>64×64×5</div>
               </button>
               <div style={{ color: 'var(--text3)', fontSize: '14px' }}>→</div>
               <div style={{ border: '1px dashed rgba(30,78,156,0.25)', borderRadius: '8px', padding: '8px 10px', display: 'flex', gap: '6px', alignItems: 'center' }}>
                 <div style={{ fontSize: '10px', color: 'var(--accent)', textTransform: 'uppercase', letterSpacing: '0.1em', writingMode: 'vertical-rl', transform: 'rotate(180deg)', paddingRight: '4px' }}>Encoder</div>
-                <button className="arch-layer-btn" data-id="ec1" style={{ background: 'rgba(30,78,156,0.09)', border: '1px solid rgba(30,78,156,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', transition: 'all 0.2s' }}>
+                <button className="arch-layer-btn" data-id="ec1" style={{ background: 'rgba(30,78,156,0.09)', border: '1px solid rgba(30,78,156,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
                   <div style={{ fontWeight: '600', marginBottom: '2px' }}>Conv-1</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>64×64×32</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>↓</div>
-                <button className="arch-layer-btn" data-id="mp1" style={{ background: 'rgba(85,91,110,0.1)', border: '1px solid rgba(85,91,110,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--text2)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', transition: 'all 0.2s' }}>
+                <button className="arch-layer-btn" data-id="mp1" style={{ background: 'rgba(85,91,110,0.1)', border: '1px solid rgba(85,91,110,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--text2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
                   <div style={{ fontWeight: '600', marginBottom: '2px' }}>Pool-1</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>32×32×32</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>→</div>
-                <button className="arch-layer-btn" data-id="ec2" style={{ background: 'rgba(30,78,156,0.09)', border: '1px solid rgba(30,78,156,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', transition: 'all 0.2s' }}>
+                <button className="arch-layer-btn" data-id="ec2" style={{ background: 'rgba(30,78,156,0.09)', border: '1px solid rgba(30,78,156,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
                   <div style={{ fontWeight: '600', marginBottom: '2px' }}>Conv-2</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>32×32×64</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>↓</div>
-                <button className="arch-layer-btn" data-id="mp2" style={{ background: 'rgba(85,91,110,0.1)', border: '1px solid rgba(85,91,110,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--text2)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', transition: 'all 0.2s' }}>
+                <button className="arch-layer-btn" data-id="mp2" style={{ background: 'rgba(85,91,110,0.1)', border: '1px solid rgba(85,91,110,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--text2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
                   <div style={{ fontWeight: '600', marginBottom: '2px' }}>Pool-2</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>16×16×64</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>→</div>
-                <button className="arch-layer-btn" data-id="ec3" style={{ background: 'rgba(30,78,156,0.09)', border: '1px solid rgba(30,78,156,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', transition: 'all 0.2s' }}>
+                <button className="arch-layer-btn" data-id="ec3" style={{ background: 'rgba(30,78,156,0.09)', border: '1px solid rgba(30,78,156,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
                   <div style={{ fontWeight: '600', marginBottom: '2px' }}>Conv-3</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>16×16×128</div>
                 </button>
               </div>
               <div style={{ color: 'var(--text3)', fontSize: '14px' }}>→</div>
-              <button className="arch-layer-btn" data-id="bn" style={{ background: 'rgba(168,134,26,0.12)', border: '2px solid rgba(168,134,26,0.5)', borderRadius: '6px', padding: '10px 14px', cursor: 'pointer', color: 'var(--gold)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', transition: 'all 0.2s' }}>
+              <button className="arch-layer-btn" data-id="bn" style={{ background: 'rgba(168,134,26,0.12)', border: '2px solid rgba(168,134,26,0.5)', borderRadius: '6px', padding: '10px 14px', cursor: 'pointer', color: 'var(--gold)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
                 <div style={{ fontWeight: '600', marginBottom: '3px' }}>Bottleneck</div>
                 <div style={{ fontSize: '10px', color: 'rgba(168,134,26,0.6)' }}>8×8×128</div>
               </button>
               <div style={{ color: 'var(--text3)', fontSize: '14px' }}>→</div>
               <div style={{ border: '1px dashed rgba(46,125,79,0.25)', borderRadius: '8px', padding: '8px 10px', display: 'flex', gap: '6px', alignItems: 'center' }}>
                 <div style={{ fontSize: '10px', color: 'var(--teal)', textTransform: 'uppercase', letterSpacing: '0.1em', writingMode: 'vertical-rl', transform: 'rotate(180deg)', paddingRight: '4px' }}>Decoder</div>
-                <button className="arch-layer-btn" data-id="dc1" style={{ background: 'rgba(46,125,79,0.08)', border: '1px solid rgba(46,125,79,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--teal)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', transition: 'all 0.2s' }}>
+                <button className="arch-layer-btn" data-id="dc1" style={{ background: 'rgba(46,125,79,0.08)', border: '1px solid rgba(46,125,79,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--teal)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
                   <div style={{ fontWeight: '600', marginBottom: '2px' }}>ConvT-1</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>16×16×128</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>→</div>
-                <button className="arch-layer-btn" data-id="dc2" style={{ background: 'rgba(46,125,79,0.08)', border: '1px solid rgba(46,125,79,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--teal)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', transition: 'all 0.2s' }}>
+                <button className="arch-layer-btn" data-id="dc2" style={{ background: 'rgba(46,125,79,0.08)', border: '1px solid rgba(46,125,79,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--teal)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
                   <div style={{ fontWeight: '600', marginBottom: '2px' }}>ConvT-2</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>32×32×64</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>→</div>
-                <button className="arch-layer-btn" data-id="dc3" style={{ background: 'rgba(46,125,79,0.08)', border: '1px solid rgba(46,125,79,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--teal)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', transition: 'all 0.2s' }}>
+                <button className="arch-layer-btn" data-id="dc3" style={{ background: 'rgba(46,125,79,0.08)', border: '1px solid rgba(46,125,79,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--teal)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
                   <div style={{ fontWeight: '600', marginBottom: '2px' }}>ConvT-3</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>64×64×32</div>
                 </button>
               </div>
               <div style={{ color: 'var(--text3)', fontSize: '14px' }}>→</div>
-              <button className="arch-layer-btn" data-id="output" style={{ background: 'rgba(179,56,44,0.1)', border: '1px solid rgba(179,56,44,0.35)', borderRadius: '6px', padding: '10px 14px', cursor: 'pointer', color: 'var(--coral)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', transition: 'all 0.2s' }}>
+              <button className="arch-layer-btn" data-id="output" style={{ background: 'rgba(179,56,44,0.1)', border: '1px solid rgba(179,56,44,0.35)', borderRadius: '6px', padding: '10px 14px', cursor: 'pointer', color: 'var(--coral)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
                 <div style={{ fontWeight: '600', marginBottom: '3px' }}>Output</div>
                 <div style={{ fontSize: '10px', color: 'rgba(179,56,44,0.6)' }}>64×64×1</div>
               </button>
@@ -2040,13 +2040,13 @@ export function AutoencoderPage() {
             <div style={{ marginTop: '1rem', textAlign: 'center', fontSize: '12px', color: 'var(--text3)' }}>
               Total trainable parameters:
               {" "}
-              <span style={{ color: 'var(--accent2)', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace' }}>200,833</span>
+              <span style={{ color: 'var(--accent2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif' }}>200,833</span>
             </div>
           </div>
           <div id="layer-detail-panel" style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderLeft: '3px solid var(--accent)', borderRadius: '6px', padding: '1.25rem', minHeight: '200px' }}>
             <div className="ld-title" style={{ fontSize: '15px', fontWeight: '600', color: 'var(--accent2)', marginBottom: '10px' }}>Click a layer to inspect</div>
-            <div className="ld-shape" style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '12px', color: 'var(--text3)', marginBottom: '4px' }}>Shape: select a layer</div>
-            <div className="ld-params" style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '12px', color: 'var(--text3)', marginBottom: '12px' }}>Parameters: select a layer</div>
+            <div className="ld-shape" style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '12px', color: 'var(--text3)', marginBottom: '4px' }}>Shape: select a layer</div>
+            <div className="ld-params" style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '12px', color: 'var(--text3)', marginBottom: '12px' }}>Parameters: select a layer</div>
             <div className="ld-desc" style={{ fontSize: '13px', color: 'var(--text2)', lineHeight: '1.7' }}>
               Select any layer block on the left to see a detailed explanation of its role, dimensionality,
               and contribution to the topology prediction.
@@ -2138,7 +2138,7 @@ export function AutoencoderPage() {
         </p>
         <div style={{ display: 'flex', gap: '8px', marginBottom: '1.25rem', flexWrap: 'wrap', alignItems: 'center' }}>
           <span style={{ fontSize: '13px', color: 'var(--text2)' }}>Parameter:</span>
-          <select id="hp-param" style={{ background: 'var(--bg3)', border: '1px solid var(--border2)', color: 'var(--text)', padding: '7px 14px', borderRadius: '5px', fontSize: '13px', fontFamily: '\'Geist\', ui-sans-serif, system-ui, sans-serif', cursor: 'pointer' }}>
+          <select id="hp-param" style={{ background: 'var(--bg3)', border: '1px solid var(--border2)', color: 'var(--text)', padding: '7px 14px', borderRadius: '5px', fontSize: '13px', fontFamily: '\'Hanken Grotesk\', ui-sans-serif, system-ui, sans-serif', cursor: 'pointer' }}>
             <option value="lr">Learning Rate</option>
             {" "}
             <option value="batch">Batch Size</option>
@@ -2150,7 +2150,7 @@ export function AutoencoderPage() {
             <option value="epochs">Training Epochs</option>
           </select>
           <span style={{ fontSize: '12px', color: 'var(--text3)', marginLeft: '8px' }}>
-            <span style={{ background: 'rgba(168,134,26,0.15)', border: '1px solid rgba(168,134,26,0.35)', padding: '2px 10px', borderRadius: '3px', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '11px', color: 'var(--gold)' }}>★ chosen value</span>
+            <span style={{ background: 'rgba(168,134,26,0.15)', border: '1px solid rgba(168,134,26,0.35)', padding: '2px 10px', borderRadius: '3px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', color: 'var(--gold)' }}>★ chosen value</span>
           </span>
         </div>
         <div className="chart-wrap" style={{ height: '260px' }}>
@@ -2198,10 +2198,10 @@ export function AutoencoderPage() {
         <div style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderRadius: '8px', padding: '2rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
             <div style={{ display: 'flex', gap: '8px' }}>
-              <button style={{ background: 'var(--bg4)', border: '1px solid var(--border)', color: 'var(--text2)', padding: '7px 16px', borderRadius: '5px', cursor: 'pointer', fontSize: '13px', fontFamily: '\'Geist\', ui-sans-serif, system-ui, sans-serif' }}>← Prev</button>
-              <button style={{ background: 'rgba(30,78,156,0.15)', border: '1px solid rgba(30,78,156,0.4)', color: 'var(--accent2)', padding: '7px 16px', borderRadius: '5px', cursor: 'pointer', fontSize: '13px', fontFamily: '\'Geist\', ui-sans-serif, system-ui, sans-serif' }}>Next →</button>
+              <button style={{ background: 'var(--bg4)', border: '1px solid var(--border)', color: 'var(--text2)', padding: '7px 16px', borderRadius: '5px', cursor: 'pointer', fontSize: '13px', fontFamily: '\'Hanken Grotesk\', ui-sans-serif, system-ui, sans-serif' }}>← Prev</button>
+              <button style={{ background: 'rgba(30,78,156,0.15)', border: '1px solid rgba(30,78,156,0.4)', color: 'var(--accent2)', padding: '7px 16px', borderRadius: '5px', cursor: 'pointer', fontSize: '13px', fontFamily: '\'Hanken Grotesk\', ui-sans-serif, system-ui, sans-serif' }}>Next →</button>
             </div>
-            <span id="fp-step-label" style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '12px', color: 'var(--text3)' }}>Step 1 / 9</span>
+            <span id="fp-step-label" style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '12px', color: 'var(--text3)' }}>Step 1 / 9</span>
           </div>
           <div style={{ display: 'flex', gap: '6px', marginBottom: '1.5rem' }} id="fp-dots"></div>
           <div id="fp-content" style={{ transition: 'opacity 0.3s' }}></div>

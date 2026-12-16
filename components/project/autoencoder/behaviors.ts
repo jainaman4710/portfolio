@@ -338,7 +338,7 @@ function animateBars() {
           <div>
             <div style="font-size:16px; font-weight:600; color:${s.color}; margin-bottom:10px;">${s.title}</div>
             <div style="display:flex; gap:10px; margin-bottom:14px; flex-wrap:wrap;">
-              <span style="font-family: 'Geist Mono', ui-monospace, 'Courier New', monospace; font-size:11px; background:rgba(30,78,156,0.1); border:1px solid rgba(30,78,156,0.25); padding:3px 10px; border-radius:3px; color:var(--accent2);">Shape: ${s.shape}</span>
+              <span style="font-family: 'Hanken Grotesk', system-ui, sans-serif; font-size:11px; background:rgba(30,78,156,0.1); border:1px solid rgba(30,78,156,0.25); padding:3px 10px; border-radius:3px; color:var(--accent2);">Shape: ${s.shape}</span>
             </div>
             <div style="font-size:13px; color:var(--text2); line-height:1.75; margin-bottom:12px;"><strong style="color:var(--text);">Operation:</strong> ${s.operation}</div>
             <div style="font-size:13px; color:var(--text2); line-height:1.75;">${s.detail}</div>

@@ -150,7 +150,7 @@ export function NykaaPage() {
           <div className="chart-sub">Word size proportional to mention frequency across all 1,768 reviews</div>
           <div className="wordcloud" id="wordcloud"></div>
         </div>
-        <div style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '20px', fontWeight: '700', color: 'var(--dark)', marginBottom: '20px' }}>Real Voices: Pain Points Validated</div>
+        <div style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '20px', fontWeight: '700', color: 'var(--dark)', marginBottom: '20px' }}>Real Voices: Pain Points Validated</div>
         <div className="quotes-grid">
           <div className="quote-card">
             <p>

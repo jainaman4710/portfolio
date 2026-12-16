@@ -118,7 +118,7 @@ export function AmoristPage() {
         </div>
         <div className="card" style={{ borderLeft: '4px solid var(--p1)', marginBottom: '1.5rem' }}>
           <div style={{ fontSize: '10px', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '.12em', color: 'var(--p1)', marginBottom: '.75rem' }}>The Central Strategic Question</div>
-          <p style={{ fontSize: '16px', fontFamily: '\'Playfair Display\', Georgia, serif', color: 'var(--text)', lineHeight: '1.65', fontStyle: 'italic' }}>
+          <p style={{ fontSize: '16px', fontFamily: '\'Source Serif 4\', Georgia, serif', color: 'var(--text)', lineHeight: '1.65', fontStyle: 'italic' }}>
             “Can Amorist scale into a profitable, differentiated, and high-retention fragrance brand without
             becoming structurally dependent on discounting and short-term acquisition tactics?”
           </p>
@@ -354,7 +354,7 @@ export function AmoristPage() {
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '.75rem', fontSize: '11px' }}>
             <span style={{ color: 'var(--muted)' }}>Budget Sprays ←</span>
             <div style={{ flex: '1', borderTop: '1.5px solid var(--p1)' }}></div>
-            <span style={{ background: 'var(--deep)', color: '#B9C8E3', padding: '3px 14px', borderRadius: '20px', fontWeight: '600', fontSize: '11px', fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace' }}>AMORIST ₹1,000–₹2,500</span>
+            <span style={{ background: 'var(--deep)', color: '#B9C8E3', padding: '3px 14px', borderRadius: '20px', fontWeight: '600', fontSize: '11px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif' }}>AMORIST ₹1,000–₹2,500</span>
             <div style={{ flex: '1', borderTop: '1px dashed var(--border2)' }}></div>
             <span style={{ color: 'var(--muted)' }}>→ Designer Luxury</span>
           </div>
@@ -662,11 +662,11 @@ export function AmoristPage() {
                       {" "}
                       <rect x={12} y={48} width={36} height={26} rx={2} fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" strokeWidth=".5"></rect>
                       {" "}
-                      <text x={30} y={58} textAnchor="middle" fontSize="5" fill="white" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600" letterSpacing="1">A</text>
+                      <text x={30} y={58} textAnchor="middle" fontSize="5" fill="white" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600" letterSpacing="1">A</text>
                       {" "}
-                      <text x={30} y={67} textAnchor="middle" fontSize="4" fill="white" fontFamily="'Playfair Display', Georgia, serif" letterSpacing="1">AMORIST</text>
+                      <text x={30} y={67} textAnchor="middle" fontSize="4" fill="white" fontFamily="'Source Serif 4', Georgia, serif" letterSpacing="1">AMORIST</text>
                       {" "}
-                      <text x={30} y={73} textAnchor="middle" fontSize="4" fill="rgba(255,255,255,0.8)" fontFamily="'Playfair Display', Georgia, serif">SLATE</text>
+                      <text x={30} y={73} textAnchor="middle" fontSize="4" fill="rgba(255,255,255,0.8)" fontFamily="'Source Serif 4', Georgia, serif">SLATE</text>
                     </svg>
                     <div>
                       <div className="scent-name">Slate</div>
@@ -713,11 +713,11 @@ export function AmoristPage() {
                       {" "}
                       <rect x={12} y={48} width={36} height={28} rx={2} fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" strokeWidth=".5"></rect>
                       {" "}
-                      <text x={30} y={59} textAnchor="middle" fontSize="5" fill="#3A7A60" fontFamily="'Playfair Display', Georgia, serif" letterSpacing="1">AMORIST</text>
+                      <text x={30} y={59} textAnchor="middle" fontSize="5" fill="#3A7A60" fontFamily="'Source Serif 4', Georgia, serif" letterSpacing="1">AMORIST</text>
                       {" "}
-                      <text x={30} y={68} textAnchor="middle" fontSize="4.5" fill="#3A7A60" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">BREEZE</text>
+                      <text x={30} y={68} textAnchor="middle" fontSize="4.5" fill="#3A7A60" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">BREEZE</text>
                       {" "}
-                      <text x={30} y={75} textAnchor="middle" fontSize="3.5" fill="#5A9A80" fontFamily="'Playfair Display', Georgia, serif">EAU DE PARFUM</text>
+                      <text x={30} y={75} textAnchor="middle" fontSize="3.5" fill="#5A9A80" fontFamily="'Source Serif 4', Georgia, serif">EAU DE PARFUM</text>
                     </svg>
                     <div>
                       <div className="scent-name">Breeze</div>
@@ -768,9 +768,9 @@ export function AmoristPage() {
                       {" "}
                       <rect x={13} y={50} width={34} height={24} rx={1} fill="rgba(255,255,255,0.06)" stroke="rgba(100,160,100,0.3)" strokeWidth=".5"></rect>
                       {" "}
-                      <text x={30} y={60} textAnchor="middle" fontSize="5" fill="#A0C8A0" fontFamily="'Playfair Display', Georgia, serif" letterSpacing=".5">AMORIST</text>
+                      <text x={30} y={60} textAnchor="middle" fontSize="5" fill="#A0C8A0" fontFamily="'Source Serif 4', Georgia, serif" letterSpacing=".5">AMORIST</text>
                       {" "}
-                      <text x={30} y={69} textAnchor="middle" fontSize="5" fill="#A0C8A0" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">MOSS</text>
+                      <text x={30} y={69} textAnchor="middle" fontSize="5" fill="#A0C8A0" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">MOSS</text>
                       {" "}
                       {" "}
                       <path d="M8,28 Q9,18 14,14 L46,14 Q51,18 52,28 Z" fill="#1E3822"></path>
@@ -832,9 +832,9 @@ export function AmoristPage() {
                       {" "}
                       <rect x={13} y={52} width={34} height={26} rx={2} fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.35)" strokeWidth=".5"></rect>
                       {" "}
-                      <text x={30} y={62} textAnchor="middle" fontSize="5" fill="white" fontFamily="'Playfair Display', Georgia, serif" letterSpacing=".5">AMORIST</text>
+                      <text x={30} y={62} textAnchor="middle" fontSize="5" fill="white" fontFamily="'Source Serif 4', Georgia, serif" letterSpacing=".5">AMORIST</text>
                       {" "}
-                      <text x={30} y={71} textAnchor="middle" fontSize="5" fill="white" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">BLOOM</text>
+                      <text x={30} y={71} textAnchor="middle" fontSize="5" fill="white" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">BLOOM</text>
                     </svg>
                     <div>
                       <div className="scent-name">Bloom</div>
@@ -889,9 +889,9 @@ export function AmoristPage() {
                       {" "}
                       <rect x={13} y={50} width={34} height={26} rx={1} fill="rgba(0,0,0,0.15)" stroke="rgba(200,160,80,0.4)" strokeWidth=".7"></rect>
                       {" "}
-                      <text x={30} y={61} textAnchor="middle" fontSize="5" fill="#E8C880" fontFamily="'Playfair Display', Georgia, serif" letterSpacing=".5">AMORIST</text>
+                      <text x={30} y={61} textAnchor="middle" fontSize="5" fill="#E8C880" fontFamily="'Source Serif 4', Georgia, serif" letterSpacing=".5">AMORIST</text>
                       {" "}
-                      <text x={30} y={70} textAnchor="middle" fontSize="5.5" fill="#E8C880" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">SUEDE</text>
+                      <text x={30} y={70} textAnchor="middle" fontSize="5.5" fill="#E8C880" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">SUEDE</text>
                       {" "}
                       <path d="M8,28 Q9,16 14,12 L46,12 Q51,16 52,28 Z" fill="#8A5828"></path>
                       {" "}
@@ -964,9 +964,9 @@ export function AmoristPage() {
                       {" "}
                       <rect x={12} y={54} width={36} height={26} rx={2} fill="rgba(255,255,255,0.06)" stroke="rgba(200,160,80,0.35)" strokeWidth=".5"></rect>
                       {" "}
-                      <text x={30} y={64} textAnchor="middle" fontSize="5" fill="#E8C880" fontFamily="'Playfair Display', Georgia, serif" letterSpacing=".5">AMORIST</text>
+                      <text x={30} y={64} textAnchor="middle" fontSize="5" fill="#E8C880" fontFamily="'Source Serif 4', Georgia, serif" letterSpacing=".5">AMORIST</text>
                       {" "}
-                      <text x={30} y={73} textAnchor="middle" fontSize="5.5" fill="#E8C880" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">VELVET</text>
+                      <text x={30} y={73} textAnchor="middle" fontSize="5.5" fill="#E8C880" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">VELVET</text>
                     </svg>
                     <div>
                       <div className="scent-name">Velvet</div>
@@ -1167,7 +1167,7 @@ export function AmoristPage() {
             {" "}
             <circle cx={852} cy={52} r={9} fill="none" stroke="#C4A870" strokeWidth={1.5}></circle>
             {" "}
-            <text x={852} y={56} textAnchor="middle" fontSize="6" fill="#8B6A3A" fontFamily="'Playfair Display', Georgia, serif">Amrst</text>
+            <text x={852} y={56} textAnchor="middle" fontSize="6" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Amrst</text>
             {" "}
             {" "}
             <path d="M846,45 L843,40 M858,45 L861,40" stroke="#8B6A3A" strokeWidth={1} opacity=".6"></path>
@@ -1175,62 +1175,62 @@ export function AmoristPage() {
             <path d="M843,40 Q847,42 852,40 Q857,42 861,40" fill="none" stroke="#8B6A3A" strokeWidth=".8"></path>
             {" "}
             {" "}
-            <text x={48} y={134} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Dawn</text>
+            <text x={48} y={134} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Dawn</text>
             {" "}
-            <text x={48} y={143} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Selection</text>
+            <text x={48} y={143} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Selection</text>
             {" "}
-            <text x={148} y={113} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Botanical</text>
+            <text x={148} y={113} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Botanical</text>
             {" "}
-            <text x={148} y={122} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Sorting</text>
+            <text x={148} y={122} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Sorting</text>
             {" "}
-            <text x={235} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Steam</text>
+            <text x={235} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Steam</text>
             {" "}
-            <text x={235} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Distillation</text>
+            <text x={235} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Distillation</text>
             {" "}
-            <text x={310} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Molecular</text>
+            <text x={310} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Molecular</text>
             {" "}
-            <text x={310} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Infusion</text>
+            <text x={310} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Infusion</text>
             {" "}
-            <text x={385} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Master&apos;s</text>
+            <text x={385} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Master&apos;s</text>
             {" "}
-            <text x={385} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Blend</text>
+            <text x={385} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Blend</text>
             {" "}
-            <text x={460} y={134} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Maceration</text>
+            <text x={460} y={134} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Maceration</text>
             {" "}
-            <text x={460} y={143} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">42 days</text>
+            <text x={460} y={143} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">42 days</text>
             {" "}
-            <text x={595} y={134} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Chill</text>
+            <text x={595} y={134} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Chill</text>
             {" "}
-            <text x={595} y={143} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Filtration</text>
+            <text x={595} y={143} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Filtration</text>
             {" "}
-            <text x={730} y={113} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Hand</text>
+            <text x={730} y={113} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Hand</text>
             {" "}
-            <text x={730} y={122} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Pour</text>
+            <text x={730} y={122} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Pour</text>
             {" "}
-            <text x={852} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Final</text>
+            <text x={852} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Final</text>
             {" "}
-            <text x={852} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="600">Seal</text>
-            {" "}
-            {" "}
-            {" "}
-            <text x={48} y={155} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Playfair Display', Georgia, serif">Peak purity at 4 AM</text>
-            {" "}
-            <text x={460} y={155} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Playfair Display', Georgia, serif">Flawless complexity</text>
-            {" "}
-            <text x={595} y={155} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Playfair Display', Georgia, serif">Crystal-clear clarity</text>
+            <text x={852} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Seal</text>
             {" "}
             {" "}
-            <text x={235} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Playfair Display', Georgia, serif">Pure essence captured</text>
             {" "}
-            <text x={310} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Playfair Display', Georgia, serif">Odor-Trap complex added</text>
+            <text x={48} y={155} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Peak purity at 4 AM</text>
             {" "}
-            <text x={385} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Playfair Display', Georgia, serif">Notes perfectly balanced</text>
+            <text x={460} y={155} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Flawless complexity</text>
             {" "}
-            <text x={852} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Playfair Display', Georgia, serif">Your invisible armour</text>
+            <text x={595} y={155} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Crystal-clear clarity</text>
             {" "}
-            <text x={148} y={100} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Playfair Display', Georgia, serif">Finest blooms chosen</text>
             {" "}
-            <text x={730} y={100} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Playfair Display', Georgia, serif">Bottled in luxury flacons</text>
+            <text x={235} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Pure essence captured</text>
+            {" "}
+            <text x={310} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Odor-Trap complex added</text>
+            {" "}
+            <text x={385} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Notes perfectly balanced</text>
+            {" "}
+            <text x={852} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Your invisible armour</text>
+            {" "}
+            <text x={148} y={100} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Finest blooms chosen</text>
+            {" "}
+            <text x={730} y={100} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Bottled in luxury flacons</text>
           </svg>
         </div>
       </div>
@@ -1279,19 +1279,19 @@ export function AmoristPage() {
                 {" "}
                 <rect x={42} y={90} width={22} height={10} rx={2} fill="#8B6A3A"></rect>
                 {" "}
-                <text x={53} y={120} textAnchor="middle" fontSize="5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif">Amrst</text>
+                <text x={53} y={120} textAnchor="middle" fontSize="5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif">Amrst</text>
                 {" "}
                 <rect x={74} y={90} width={22} height={46} rx={3} fill="url(#vialG)" stroke="#C4A870" strokeWidth=".5"></rect>
                 {" "}
                 <rect x={74} y={90} width={22} height={10} rx={2} fill="#8B6A3A"></rect>
                 {" "}
-                <text x={85} y={120} textAnchor="middle" fontSize="5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif">Amrst</text>
+                <text x={85} y={120} textAnchor="middle" fontSize="5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif">Amrst</text>
                 {" "}
                 <rect x={106} y={90} width={22} height={46} rx={3} fill="url(#vialG)" stroke="#C4A870" strokeWidth=".5"></rect>
                 {" "}
                 <rect x={106} y={90} width={22} height={10} rx={2} fill="#8B6A3A"></rect>
                 {" "}
-                <text x={117} y={120} textAnchor="middle" fontSize="5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif">Amrst</text>
+                <text x={117} y={120} textAnchor="middle" fontSize="5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif">Amrst</text>
                 {" "}
                 {" "}
                 <circle cx={148} cy={95} r={4} fill="#8B6A3A" opacity=".7"></circle>
@@ -1303,7 +1303,7 @@ export function AmoristPage() {
                 {" "}
                 <path d="M20,75 L20,25 Q20,20 25,20 L175,20 Q180,20 180,25 L180,75" fill="url(#tanLid)" stroke="#8B6A3A" strokeWidth={1}></path>
                 {" "}
-                <text x={100} y={42} textAnchor="middle" fontSize="11" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif" fontStyle="italic">Amrst</text>
+                <text x={100} y={42} textAnchor="middle" fontSize="11" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontStyle="italic">Amrst</text>
                 {" "}
                 {" "}
                 <rect x={60} y={50} width={80} height={18} rx={2} fill="#F5EDD8" stroke="#C4A870" strokeWidth=".5"></rect>
@@ -1343,19 +1343,19 @@ export function AmoristPage() {
                 {" "}
                 <rect x={38} y={105} width={24} height={11} rx={2} fill="url(#gold1)"></rect>
                 {" "}
-                <text x={50} y={136} textAnchor="middle" fontSize="5" fill="#8B6A2A" fontFamily="'Playfair Display', Georgia, serif">Amrst</text>
+                <text x={50} y={136} textAnchor="middle" fontSize="5" fill="#8B6A2A" fontFamily="'Source Serif 4', Georgia, serif">Amrst</text>
                 {" "}
                 <rect x={72} y={105} width={24} height={48} rx={3} fill="#C4A870" opacity=".9" stroke="#D4A830" strokeWidth=".5"></rect>
                 {" "}
                 <rect x={72} y={105} width={24} height={11} rx={2} fill="url(#gold1)"></rect>
                 {" "}
-                <text x={84} y={136} textAnchor="middle" fontSize="5" fill="#8B6A2A" fontFamily="'Playfair Display', Georgia, serif">Amrst</text>
+                <text x={84} y={136} textAnchor="middle" fontSize="5" fill="#8B6A2A" fontFamily="'Source Serif 4', Georgia, serif">Amrst</text>
                 {" "}
                 <rect x={106} y={105} width={24} height={48} rx={3} fill="#C4A870" opacity=".95" stroke="#D4A830" strokeWidth=".5"></rect>
                 {" "}
                 <rect x={106} y={105} width={24} height={11} rx={2} fill="url(#gold1)"></rect>
                 {" "}
-                <text x={118} y={136} textAnchor="middle" fontSize="5" fill="#8B6A2A" fontFamily="'Playfair Display', Georgia, serif">Amrst</text>
+                <text x={118} y={136} textAnchor="middle" fontSize="5" fill="#8B6A2A" fontFamily="'Source Serif 4', Georgia, serif">Amrst</text>
                 {" "}
                 {" "}
                 <circle cx={150} cy={110} r={5} fill="#2A4F3A" opacity=".7"></circle>
@@ -1381,12 +1381,12 @@ export function AmoristPage() {
                 <path d="M84,48 L88,52 L84,56 L80,52 Z" fill="#D4A830" opacity=".4"></path>
                 {" "}
                 {" "}
-                <text x={100} y={48} textAnchor="middle" fontSize="13" fill="#D4A830" fontFamily="'Playfair Display', Georgia, serif" fontStyle="italic">Amrst</text>
+                <text x={100} y={48} textAnchor="middle" fontSize="13" fill="#D4A830" fontFamily="'Source Serif 4', Georgia, serif" fontStyle="italic">Amrst</text>
                 {" "}
                 {" "}
                 <rect x={62} y={60} width={76} height={18} rx={2} fill="#A8C4E0" opacity=".9"></rect>
                 {" "}
-                <text x={100} y={72} textAnchor="middle" fontSize="9" fill="#1A3460" fontFamily="'Playfair Display', Georgia, serif" fontWeight="bold">Discovery</text>
+                <text x={100} y={72} textAnchor="middle" fontSize="9" fill="#1A3460" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="bold">Discovery</text>
               </svg>
               <div style={{ fontSize: '10px', fontWeight: '600', color: 'var(--p1)', marginTop: '4px' }}>Mughal Artisan — Signature Edition</div>
             </div>
@@ -1416,19 +1416,19 @@ export function AmoristPage() {
                 {" "}
                 <rect x={42} y={90} width={22} height={10} rx={2} fill="#2D5A3D"></rect>
                 {" "}
-                <text x={53} y={120} textAnchor="middle" fontSize="5" fill="#C4A870" fontFamily="'Playfair Display', Georgia, serif">Amrst</text>
+                <text x={53} y={120} textAnchor="middle" fontSize="5" fill="#C4A870" fontFamily="'Source Serif 4', Georgia, serif">Amrst</text>
                 {" "}
                 <rect x={74} y={90} width={22} height={46} rx={3} fill="#C4A870" opacity=".85" stroke="#4A8A5A" strokeWidth=".5"></rect>
                 {" "}
                 <rect x={74} y={90} width={22} height={10} rx={2} fill="#2D5A3D"></rect>
                 {" "}
-                <text x={85} y={120} textAnchor="middle" fontSize="5" fill="#C4A870" fontFamily="'Playfair Display', Georgia, serif">Amrst</text>
+                <text x={85} y={120} textAnchor="middle" fontSize="5" fill="#C4A870" fontFamily="'Source Serif 4', Georgia, serif">Amrst</text>
                 {" "}
                 <rect x={106} y={90} width={22} height={46} rx={3} fill="#C4A870" opacity=".9" stroke="#4A8A5A" strokeWidth=".5"></rect>
                 {" "}
                 <rect x={106} y={90} width={22} height={10} rx={2} fill="#2D5A3D"></rect>
                 {" "}
-                <text x={117} y={120} textAnchor="middle" fontSize="5" fill="#C4A870" fontFamily="'Playfair Display', Georgia, serif">Amrst</text>
+                <text x={117} y={120} textAnchor="middle" fontSize="5" fill="#C4A870" fontFamily="'Source Serif 4', Georgia, serif">Amrst</text>
                 {" "}
                 <circle cx={148} cy={94} r={4} fill="#4A8A5A" opacity=".7"></circle>
                 {" "}
@@ -1439,7 +1439,7 @@ export function AmoristPage() {
                 {" "}
                 <rect x={20} y={20} width={160} height={3} fill="#C4A830" opacity=".5"></rect>
                 {" "}
-                <text x={100} y={42} textAnchor="middle" fontSize="11" fill="#C4A870" fontFamily="'Playfair Display', Georgia, serif" fontStyle="italic">Amrst</text>
+                <text x={100} y={42} textAnchor="middle" fontSize="11" fill="#C4A870" fontFamily="'Source Serif 4', Georgia, serif" fontStyle="italic">Amrst</text>
                 {" "}
                 <rect x={60} y={50} width={80} height={18} rx={2} fill="#C4A870" opacity=".25" stroke="#4A8A5A" strokeWidth=".5"></rect>
               </svg>
@@ -1473,18 +1473,18 @@ export function AmoristPage() {
                 <rect x={10} y={20} width={100} height={8} rx={3} fill="#A07838" opacity=".4"></rect>
                 {" "}
                 {" "}
-                <text x={60} y={82} textAnchor="middle" fontSize="8" fill="#4A2A0A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="bold">BOTANICAL SEED</text>
+                <text x={60} y={82} textAnchor="middle" fontSize="8" fill="#4A2A0A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="bold">BOTANICAL SEED</text>
                 {" "}
-                <text x={60} y={93} textAnchor="middle" fontSize="8" fill="#4A2A0A" fontFamily="'Playfair Display', Georgia, serif" fontWeight="bold">COMPLEMENT</text>
+                <text x={60} y={93} textAnchor="middle" fontSize="8" fill="#4A2A0A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="bold">COMPLEMENT</text>
                 {" "}
-                <text x={60} y={105} textAnchor="middle" fontSize="6" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif">AMRST GENTLE SEED POUCH</text>
+                <text x={60} y={105} textAnchor="middle" fontSize="6" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif">AMRST GENTLE SEED POUCH</text>
                 {" "}
                 {" "}
                 <line x1={22} y1={110} x2={98} y2={110} stroke="#8B6A3A" strokeWidth=".5" opacity=".5"></line>
                 {" "}
-                <text x={60} y={120} textAnchor="middle" fontSize="5.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif">Contains: Rare Jasmine, Rose,</text>
+                <text x={60} y={120} textAnchor="middle" fontSize="5.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif">Contains: Rare Jasmine, Rose,</text>
                 {" "}
-                <text x={60} y={129} textAnchor="middle" fontSize="5.5" fill="#6B4A2A" fontFamily="'Playfair Display', Georgia, serif">and Citrus Seed Mix</text>
+                <text x={60} y={129} textAnchor="middle" fontSize="5.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif">and Citrus Seed Mix</text>
                 {" "}
                 {" "}
                 {" "}
@@ -1542,13 +1542,13 @@ export function AmoristPage() {
                 {" "}
                 <rect x={71} y={10} width={12} height={10} rx={2} fill="#4C1D95"></rect>
                 {" "}
-                <text x={13} y={80} textAnchor="middle" fontSize="4.5" fill="#E8EEF9" fontFamily="'Playfair Display', Georgia, serif" transform="rotate(-90,13,80)">AMRST</text>
+                <text x={13} y={80} textAnchor="middle" fontSize="4.5" fill="#E8EEF9" fontFamily="'Source Serif 4', Georgia, serif" transform="rotate(-90,13,80)">AMRST</text>
                 {" "}
-                <text x={45} y={80} textAnchor="middle" fontSize="4.5" fill="#E8EEF9" fontFamily="'Playfair Display', Georgia, serif" transform="rotate(-90,45,80)">AMRST</text>
+                <text x={45} y={80} textAnchor="middle" fontSize="4.5" fill="#E8EEF9" fontFamily="'Source Serif 4', Georgia, serif" transform="rotate(-90,45,80)">AMRST</text>
                 {" "}
-                <text x={77} y={80} textAnchor="middle" fontSize="4.5" fill="#E8EEF9" fontFamily="'Playfair Display', Georgia, serif" transform="rotate(-90,77,80)">AMRST</text>
+                <text x={77} y={80} textAnchor="middle" fontSize="4.5" fill="#E8EEF9" fontFamily="'Source Serif 4', Georgia, serif" transform="rotate(-90,77,80)">AMRST</text>
                 {" "}
-                <text x={45} y={120} textAnchor="middle" fontSize="8" fill="#163C7A" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">3×15ml</text>
+                <text x={45} y={120} textAnchor="middle" fontSize="8" fill="#163C7A" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">3×15ml</text>
               </svg>
             </div>
             <div className="ptier-price">₹899</div>
@@ -1575,9 +1575,9 @@ export function AmoristPage() {
                 {" "}
                 <rect x={18} y={60} width={34} height={30} rx={2} fill="rgba(255,255,255,0.12)"></rect>
                 {" "}
-                <text x={35} y={72} textAnchor="middle" fontSize="5" fill="#E8EEF9" fontFamily="'Playfair Display', Georgia, serif" fontStyle="italic">AMORIST</text>
+                <text x={35} y={72} textAnchor="middle" fontSize="5" fill="#E8EEF9" fontFamily="'Source Serif 4', Georgia, serif" fontStyle="italic">AMORIST</text>
                 {" "}
-                <text x={35} y={82} textAnchor="middle" fontSize="4" fill="#B9C8E3" fontFamily="'Playfair Display', Georgia, serif">50ml EDP</text>
+                <text x={35} y={82} textAnchor="middle" fontSize="4" fill="#B9C8E3" fontFamily="'Source Serif 4', Georgia, serif">50ml EDP</text>
                 {" "}
                 {" "}
                 <path d="M18,32 Q20,20 25,16 L45,16 Q50,20 52,32 Z" fill="#1E4E9C"></path>
@@ -1591,7 +1591,7 @@ export function AmoristPage() {
                 {" "}
                 <path d="M18,50 Q16,70 17,90" stroke="rgba(255,255,255,0.2)" strokeWidth={2} fill="none"></path>
                 {" "}
-                <text x={35} y={124} textAnchor="middle" fontSize="8" fill="#163C7A" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">50ml</text>
+                <text x={35} y={124} textAnchor="middle" fontSize="8" fill="#163C7A" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">50ml</text>
               </svg>
             </div>
             <div className="ptier-price">₹849</div>
@@ -1644,13 +1644,13 @@ export function AmoristPage() {
                 {" "}
                 <rect x={16} y={58} width={48} height={34} rx={2} fill="rgba(255,255,255,0.08)" stroke="rgba(139,163,204,0.3)" strokeWidth=".5"></rect>
                 {" "}
-                <text x={40} y={71} textAnchor="middle" fontSize="6" fill="#D6E0F2" fontFamily="'Playfair Display', Georgia, serif" fontStyle="italic">AMORIST</text>
+                <text x={40} y={71} textAnchor="middle" fontSize="6" fill="#D6E0F2" fontFamily="'Source Serif 4', Georgia, serif" fontStyle="italic">AMORIST</text>
                 {" "}
                 <line x1={20} y1={75} x2={60} y2={75} stroke="rgba(139,163,204,0.4)" strokeWidth=".5"></line>
                 {" "}
-                <text x={40} y={84} textAnchor="middle" fontSize="5" fill="#B9C8E3" fontFamily="'Playfair Display', Georgia, serif">EAU DE PARFUM</text>
+                <text x={40} y={84} textAnchor="middle" fontSize="5" fill="#B9C8E3" fontFamily="'Source Serif 4', Georgia, serif">EAU DE PARFUM</text>
                 {" "}
-                <text x={40} y={91} textAnchor="middle" fontSize="4.5" fill="#4C73B3" fontFamily="'Playfair Display', Georgia, serif">100ml</text>
+                <text x={40} y={91} textAnchor="middle" fontSize="4.5" fill="#4C73B3" fontFamily="'Source Serif 4', Georgia, serif">100ml</text>
                 {" "}
                 {" "}
                 <rect x={10} y={104} width={60} height={6} rx={0} fill="#2E3547" opacity=".5"></rect>
@@ -1673,7 +1673,7 @@ export function AmoristPage() {
                 {" "}
                 <line x1={52} y1={4} x2={52} y2={10} stroke="rgba(0,0,0,0.15)" strokeWidth=".8"></line>
                 {" "}
-                <text x={40} y={122} textAnchor="middle" fontSize="8" fill="#B9C8E3" fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif">100ml</text>
+                <text x={40} y={122} textAnchor="middle" fontSize="8" fill="#B9C8E3" fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif">100ml</text>
               </svg>
             </div>
             <div className="ptier-price">₹1,499</div>

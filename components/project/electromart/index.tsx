@@ -909,19 +909,19 @@ export function ElectromartPage() {
               <p className="card-label">Model Performance, Final Ridge (α=0.14)</p>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginTop: '.5rem' }}>
                 <div>
-                  <p style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '1.55rem', color: 'var(--gold)' }}>0.968</p>
+                  <p style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.55rem', color: 'var(--gold)' }}>0.968</p>
                   <p style={{ fontSize: '.72rem', color: 'var(--muted)' }}>R² Score</p>
                 </div>
                 <div>
-                  <p style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '1.55rem', color: 'var(--cyan)' }}>₹13M</p>
+                  <p style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.55rem', color: 'var(--cyan)' }}>₹13M</p>
                   <p style={{ fontSize: '.72rem', color: 'var(--muted)' }}>Mean Abs. Error</p>
                 </div>
                 <div>
-                  <p style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '1.3rem', color: 'var(--purple)' }}>α=0.14</p>
+                  <p style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.3rem', color: 'var(--purple)' }}>α=0.14</p>
                   <p style={{ fontSize: '.72rem', color: 'var(--muted)' }}>Ridge Alpha (GridSearchCV)</p>
                 </div>
                 <div>
-                  <p style={{ fontFamily: '\'Geist Mono\', ui-monospace, \'Courier New\', monospace', fontSize: '1.3rem', color: 'var(--green)' }}>3-fold CV</p>
+                  <p style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.3rem', color: 'var(--green)' }}>3-fold CV</p>
                   <p style={{ fontSize: '.72rem', color: 'var(--muted)' }}>Cross-validation strategy</p>
                 </div>
               </div>

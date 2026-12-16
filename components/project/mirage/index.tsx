@@ -133,7 +133,7 @@ export function MiragePage() {
               </div>
               <div style={{ marginTop: '2.5rem', marginBottom: '1rem' }}>
                 <div style={{ background: 'var(--dark)', padding: '0.75rem 1.25rem', display: 'inline-block' }}>
-                  <span style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '0.78rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.5)' }}>In 10 Years, When Boredom Reduces to Zero</span>
+                  <span style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '0.78rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.5)' }}>In 10 Years, When Boredom Reduces to Zero</span>
                 </div>
               </div>
               <div className="scenario-row">
@@ -236,7 +236,7 @@ export function MiragePage() {
               <canvas id="mirage-illus" />
             </div>
             <div>
-              <p style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontStyle: 'italic', fontSize: '1.45rem', color: 'var(--dark)', lineHeight: '1.7', marginBottom: '1.25rem' }}>
+              <p style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontStyle: 'italic', fontSize: '1.45rem', color: 'var(--dark)', lineHeight: '1.7', marginBottom: '1.25rem' }}>
                 Remember those moments when you&apos;re travelling? Instead of looking at your phone, you
                 find yourself just staring out the window at the passing scenery, letting your mind drift.
               </p>
@@ -251,7 +251,7 @@ export function MiragePage() {
                 {" "}
                 to recreate that moment of calm, quiet reflection and make it part of your regular life.
               </p>
-              <p style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.12em', color: 'var(--muted)', marginBottom: '1rem' }}>IS THE ART OF DOING NOTHING THE KEY TO CREATIVITY?</p>
+              <p style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.12em', color: 'var(--muted)', marginBottom: '1rem' }}>IS THE ART OF DOING NOTHING THE KEY TO CREATIVITY?</p>
               <div className="rstack">
                 <div className="rq">
                   <p>
@@ -291,27 +291,27 @@ export function MiragePage() {
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0', margin: '1.5rem 0 2rem', flexWrap: 'wrap', background: '#FFF9FA', border: '1px solid var(--border-light)', padding: '1.5rem' }}>
               <div style={{ textAlign: 'center', padding: '0 1.5rem' }}>
                 <div style={{ width: '60px', height: '60px', borderRadius: '50%', background: 'rgba(30,78,156,0.08)', border: '2px solid var(--red)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 0.5rem', fontSize: '1.4rem' }}>👁</div>
-                <div style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Gaze Lingers</div>
+                <div style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Gaze Lingers</div>
               </div>
               <div style={{ color: 'var(--red)', fontSize: '1.5rem', padding: '0 0.5rem' }}>›</div>
               <div style={{ textAlign: 'center', padding: '0 1.5rem' }}>
                 <div style={{ width: '60px', height: '60px', borderRadius: '50%', background: 'rgba(30,78,156,0.08)', border: '2px solid var(--red)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 0.5rem', fontSize: '1.4rem' }}>🪞</div>
-                <div style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Mirror Shifts</div>
+                <div style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Mirror Shifts</div>
               </div>
               <div style={{ color: 'var(--red)', fontSize: '1.5rem', padding: '0 0.5rem' }}>›</div>
               <div style={{ textAlign: 'center', padding: '0 1.5rem' }}>
                 <div style={{ width: '60px', height: '60px', borderRadius: '50%', background: 'rgba(30,78,156,0.08)', border: '2px solid var(--red)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 0.5rem', fontSize: '1.4rem' }}>🌊</div>
-                <div style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Calm Visuals</div>
+                <div style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Calm Visuals</div>
               </div>
               <div style={{ color: 'var(--red)', fontSize: '1.5rem', padding: '0 0.5rem' }}>›</div>
               <div style={{ textAlign: 'center', padding: '0 1.5rem' }}>
                 <div style={{ width: '60px', height: '60px', borderRadius: '50%', background: 'rgba(30,78,156,0.08)', border: '2px solid var(--red)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 0.5rem', fontSize: '1.4rem' }}>💭</div>
-                <div style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Mind Wanders</div>
+                <div style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Mind Wanders</div>
               </div>
               <div style={{ color: 'var(--red)', fontSize: '1.5rem', padding: '0 0.5rem' }}>›</div>
               <div style={{ textAlign: 'center', padding: '0 1.5rem' }}>
                 <div style={{ width: '60px', height: '60px', borderRadius: '50%', background: 'rgba(30,78,156,0.15)', border: '2px solid var(--red)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 0.5rem', fontSize: '1.4rem' }}>✦</div>
-                <div style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.08em', color: 'var(--red)' }}>Creativity</div>
+                <div style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '0.85rem', letterSpacing: '0.08em', color: 'var(--red)' }}>Creativity</div>
               </div>
             </div>
             <div className="principle-visual-grid">
@@ -648,13 +648,13 @@ export function MiragePage() {
           <div style={{ display: 'flex', gap: '2rem', marginBottom: '2.5rem', flexWrap: 'wrap' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
               <div style={{ width: '14px', height: '14px', background: 'var(--red)', flexShrink: '0' }}></div>
-              <span style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '1rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Residential Variant</span>
+              <span style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '1rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Residential Variant</span>
               {" "}
               <span style={{ fontSize: '0.75rem', color: 'var(--muted)' }}>4 phases over 24 months</span>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
               <div style={{ width: '14px', height: '14px', background: 'var(--gold)', flexShrink: '0' }}></div>
-              <span style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '1rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Commercial Variant</span>
+              <span style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '1rem', letterSpacing: '0.08em', color: 'var(--dark)' }}>Commercial Variant</span>
               {" "}
               <span style={{ fontSize: '0.75rem', color: 'var(--muted)' }}>2 phases over 24 months</span>
             </div>
@@ -713,13 +713,13 @@ export function MiragePage() {
               </div>
             </div>
             <div id="ptl-detail" style={{ display: 'none', marginTop: '1.5rem', background: 'var(--bg2)', borderLeft: '3px solid var(--red)', padding: '1.1rem 1.4rem' }}>
-              <div style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '1rem', letterSpacing: '0.08em', color: 'var(--red)', marginBottom: '0.3rem' }} id="ptl-phase-label"></div>
+              <div style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '1rem', letterSpacing: '0.08em', color: 'var(--red)', marginBottom: '0.3rem' }} id="ptl-phase-label"></div>
               <div style={{ fontSize: '0.83rem', color: 'var(--muted)', lineHeight: '1.65' }} id="ptl-phase-detail"></div>
             </div>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2rem', marginTop: '3rem' }} className="fade-up">
             <div>
-              <div style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '1.4rem', letterSpacing: '0.08em', color: 'var(--red)', paddingBottom: '0.6rem', borderBottom: '2px solid var(--red)', marginBottom: '1.25rem' }}>Residential · 4 Phases</div>
+              <div style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '1.4rem', letterSpacing: '0.08em', color: 'var(--red)', paddingBottom: '0.6rem', borderBottom: '2px solid var(--red)', marginBottom: '1.25rem' }}>Residential · 4 Phases</div>
               <div className="pcard">
                 <div className="phead">
                   <h4>Phase 1: Launch</h4>
@@ -774,7 +774,7 @@ export function MiragePage() {
               </div>
             </div>
             <div>
-              <div style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '1.4rem', letterSpacing: '0.08em', color: 'var(--gold)', paddingBottom: '0.6rem', borderBottom: '2px solid var(--gold)', marginBottom: '1.25rem' }}>Commercial · 2 Phases</div>
+              <div style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '1.4rem', letterSpacing: '0.08em', color: 'var(--gold)', paddingBottom: '0.6rem', borderBottom: '2px solid var(--gold)', marginBottom: '1.25rem' }}>Commercial · 2 Phases</div>
               <div className="pcard" style={{ borderLeft: '3px solid var(--gold)' }}>
                 <div className="phead">
                   <h4>Phase 1: Strategic Entry</h4>
@@ -828,7 +828,7 @@ export function MiragePage() {
                 <canvas id="metrics-ring" width={110} height={110} style={{ flexShrink: '0' }} />
                 <div>
                   <div style={{ fontSize: '0.68rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--muted)', marginBottom: '0.3rem' }}>Success Framework</div>
-                  <div style={{ fontFamily: '\'Playfair Display\', Georgia, serif', fontSize: '1.2rem', letterSpacing: '0.06em', color: 'var(--dark)', marginBottom: '0.5rem' }}>3 Outcome Layers</div>
+                  <div style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '1.2rem', letterSpacing: '0.06em', color: 'var(--dark)', marginBottom: '0.5rem' }}>3 Outcome Layers</div>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.77rem', color: 'var(--muted)' }}>
                       <div style={{ width: '8px', height: '8px', background: 'var(--red)', flexShrink: '0' }}></div>

@@ -102,7 +102,7 @@
   --line: #EBD5DA;
   --font: "Inter", system-ui, sans-serif;
 
-  /* shadcn / Tailwind roles mapped onto the palette */
+    /* Tailwind colour roles mapped onto the palette */
   --background: var(--page);
   --foreground: var(--text);
   --card: var(--surface);

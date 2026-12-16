@@ -155,7 +155,7 @@ mkIO(entries=>{
       ctx.fillText(p.label,bx+bw/2,by+bh/2);
       // bouncing snack on top
       const bounce=Math.sin(t3*2+(trophyParts.indexOf(p)))* 4;
-      ctx.font=`'Playfair Display', Georgia, serif`;
+      ctx.font=`'Source Serif 4', Georgia, serif`;
       ctx.fillText('🍿',bx+bw/2,by-16+bounce);
     });
     // floating snack particles
@@ -274,7 +274,7 @@ mkIO(entries=>{
     // torso
     ctx.beginPath();ctx.moveTo(px2+8,py2+13);ctx.lineTo(px2+32,py2+13);ctx.lineTo(px2+28,py2+65);ctx.lineTo(px2+12,py2+65);ctx.closePath();ctx.fill();
     // label
-    ctx.fillStyle='rgba(201,168,76,0.7)';ctx.font=`italic 11px 'Playfair Display', Georgia, serif`;
+    ctx.fillStyle='rgba(201,168,76,0.7)';ctx.font=`italic 11px 'Source Serif 4', Georgia, serif`;
     ctx.textAlign='center';ctx.textBaseline='top';
     ctx.fillText('the zone-out feeling',W/2,my+mh+10);
     raf(draw);
