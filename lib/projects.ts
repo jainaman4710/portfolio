@@ -132,10 +132,10 @@ export const projects: Project[] = [
   },
   {
     id: "amorist-perfumes",
-    title: "Scaling Desire: Amorist Perfumes",
+    title: "Amorist Perfumes Brand Strategy",
     categories: ["Business Strategy"],
     summary:
-      "Diagnosed a discount-dependent D2C fragrance brand and planned a 3-year rebuild of pricing, portfolio and retention.",
+      "Designed a 3-year brand-building strategy for a D2C fragrance brand, aimed at turning customers into loyal repeat buyers and growing a profitable, lasting business.",
     impact: [
       { value: "75%", label: "Target gross margin by Year 3, up from 70%" },
       { value: "₹1,100", label: "Target order value, up from ₹750" },
@@ -149,7 +149,7 @@ export const projects: Project[] = [
   {
     id: "electromart-analytics",
     title: "ElectroMart Budget Optimisation",
-    categories: ["Business Analytics"],
+    categories: ["Business Analytics", "ML/DL"],
     summary:
       "Reallocated an electronics retailer’s fixed ₹846 Cr marketing budget across 9 channels to lift projected revenue.",
     impact: [
@@ -157,15 +157,15 @@ export const projects: Project[] = [
       { value: "0.968", label: "R² of Ridge revenue model" },
       { value: "1.65M", label: "order records analysed" },
     ],
-    tools: ["Python", "Ridge regression", "Gradient ascent", "dCor"],
-    thumbnail: thumbnailPath("electromart-budget-optimisation-thumbnail.png"),
+    tools: ["Ridge regression", "Gradient ascent", "dCor"],
+    thumbnail: thumbnailPath("electromart-budget-optimisation-thumbnail-cropped.png"),
     thumbnailBg: "#F3F5F7",
     href: "/projects/electromart-analytics",
   },
   {
     id: "ethical-supply-chain",
-    title: "Ethical Supply Chain in Electronics",
-    categories: ["Research", "Business Strategy"],
+    title: "Sustainable Electronics Supply Chain",
+    categories: ["Market Research", "Business Strategy"],
     summary:
       "Mapped ethical and carbon risks across six electronics supply chain stages and proposed five fix areas.",
     impact: [
@@ -173,7 +173,7 @@ export const projects: Project[] = [
       { value: "6", label: "Supply chain stages mapped for risk" },
       { value: "6", label: "Companies benchmarked across sectors" },
     ],
-    tools: ["Benchmarking", "LCA", "Policy design", "Chart.js"],
+    tools: ["Industry benchmarking", "Policy design"],
     thumbnail: thumbnailPath("ethical-supply-chain-electronics-thumbnail.png"),
     thumbnailBg: "#F2F7EE",
     href: "/projects/ethical-supply-chain",
