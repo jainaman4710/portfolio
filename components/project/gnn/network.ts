@@ -20,9 +20,16 @@ const cv=document.getElementById('networkCanvas');
     {id:'IND600056AAB',bt:0.061,delay:1.54,risk:'low'},
   ];
 
-  function init(){
+  // Size the backing store for the screen's pixel density; drawing code keeps using CSS pixels
+  function fit(){
+    const dpr=window.devicePixelRatio||1;
     W=cv.offsetWidth; H=cv.offsetHeight;
-    cv.width=W; cv.width=W; cv.height=H;
+    cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+
+  function init(){
+    fit();
     nodes=[];edges=[];
     const cx=W/2,cy=H/2;
     // place top hubs near centre
@@ -104,7 +111,14 @@ const cv=document.getElementById('networkCanvas');
   cv.addEventListener('mousemove',onMove);
   const onLeave=()=>{hov=null;render();};
   cv.addEventListener('mouseleave',onLeave);
-  const onResize=()=>init();
+  // Keep the same layout on resize: stretch node positions instead of generating new ones
+  const onResize=()=>{
+    if(!nodes.length)return;
+    const oldW=W,oldH=H;
+    fit();
+    if(oldW&&oldH)nodes.forEach(n=>{n.x*=W/oldW;n.y*=H/oldH;});
+    render();
+  };
   window.addEventListener('resize',onResize);
   const t=setTimeout(init,250);
   return ()=>{clearTimeout(t);window.removeEventListener('resize',onResize);cv.removeEventListener('mousemove',onMove);cv.removeEventListener('mouseleave',onLeave)}
