@@ -2198,8 +2198,8 @@ export function AutoencoderPage() {
         <div style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderRadius: '8px', padding: '2rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
             <div style={{ display: 'flex', gap: '8px' }}>
-              <button style={{ background: 'var(--bg4)', border: '1px solid var(--border)', color: 'var(--text2)', padding: '7px 16px', borderRadius: '5px', cursor: 'pointer', fontSize: '13px', fontFamily: '\'Hanken Grotesk\', ui-sans-serif, system-ui, sans-serif' }}>← Prev</button>
-              <button style={{ background: 'rgba(30,78,156,0.15)', border: '1px solid rgba(30,78,156,0.4)', color: 'var(--accent2)', padding: '7px 16px', borderRadius: '5px', cursor: 'pointer', fontSize: '13px', fontFamily: '\'Hanken Grotesk\', ui-sans-serif, system-ui, sans-serif' }}>Next →</button>
+              <button data-fp="prev" style={{ background: 'var(--bg4)', border: '1px solid var(--border)', color: 'var(--text2)', padding: '7px 16px', borderRadius: '5px', cursor: 'pointer', fontSize: '13px', fontFamily: '\'Hanken Grotesk\', ui-sans-serif, system-ui, sans-serif' }}>← Prev</button>
+              <button data-fp="next" style={{ background: 'rgba(30,78,156,0.15)', border: '1px solid rgba(30,78,156,0.4)', color: 'var(--accent2)', padding: '7px 16px', borderRadius: '5px', cursor: 'pointer', fontSize: '13px', fontFamily: '\'Hanken Grotesk\', ui-sans-serif, system-ui, sans-serif' }}>Next →</button>
             </div>
             <span id="fp-step-label" style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '12px', color: 'var(--text3)' }}>Step 1 / 9</span>
           </div>
