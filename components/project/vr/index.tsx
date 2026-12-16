@@ -1914,7 +1914,7 @@ export function VrPage() {
                   <svg viewBox="0 0 200 44" width={110} height={26}>
                     <path d="M14 22C14 16.5 17.2 12 21.5 12C24.1 12 26.2 13.6 28 16.8C29.8 13.6 31.9 12 34.5 12C38.8 12 42 16.5 42 22C42 25.2 41.1 27.8 39.5 29.6C37.9 31.4 35.8 32 34 32C32 32 30.3 31.1 28.8 29.2L28 28L27.2 29.2C25.7 31.1 24 32 22 32C20.2 32 18.1 31.4 16.5 29.6C14.9 27.8 14 25.2 14 22ZM22 29.5C23.4 29.5 24.6 28.7 25.9 26.9L28 23.8L30.1 26.9C31.4 28.7 32.6 29.5 34 29.5C35.4 29.5 36.7 29 37.7 27.8C38.7 26.6 39.2 24.6 39.2 22C39.2 17.9 37.2 14.8 34.5 14.8C32.8 14.8 31.3 16 29.6 19L28 21.8L26.4 19C24.7 16 23.2 14.8 21.5 14.8C18.8 14.8 16.8 17.9 16.8 22C16.8 24.6 17.3 26.6 18.3 27.8C19.3 29 20.6 29.5 22 29.5Z" fill="white"></path>
                     {" "}
-                    <text x={52} y={30} fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" fontSize="22" fontWeight="700" fill="white" letterSpacing="0.5">Meta</text>
+                    <text x={52} y={30} fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontSize="22" fontWeight="700" fill="white" letterSpacing="0.5">Meta</text>
                   </svg>
                 </div>
                 <div className="psub">Oculus / Reality Labs  ·  2013–Present</div>
@@ -1985,7 +1985,7 @@ export function VrPage() {
               <div className="phdr sony">
                 <div className="logo-wrap">
                   <svg viewBox="0 0 200 44" width={100} height={26}>
-                    <text x={0} y={31} fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" fontSize="26" fontWeight="700" fill="white" letterSpacing="2">SONY</text>
+                    <text x={0} y={31} fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontSize="26" fontWeight="700" fill="white" letterSpacing="2">SONY</text>
                   </svg>
                 </div>
                 <div className="psub">PlayStation VR / PSVR2  ·  2013–Present</div>
@@ -2055,9 +2055,9 @@ export function VrPage() {
               <div className="phdr htc">
                 <div className="logo-wrap">
                   <svg viewBox="0 0 200 44" width={100} height={26}>
-                    <text x={0} y={31} fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" fontSize="26" fontWeight="700" fill="white" letterSpacing="3">HTC</text>
+                    <text x={0} y={31} fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontSize="26" fontWeight="700" fill="white" letterSpacing="3">HTC</text>
                     {" "}
-                    <text x={0} y={44} fontFamily="'Geist', ui-sans-serif, system-ui, sans-serif" fontSize="11" fontWeight="400" fill="rgba(255,255,255,0.65)" letterSpacing="4">VIVE</text>
+                    <text x={0} y={44} fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontSize="11" fontWeight="400" fill="rgba(255,255,255,0.65)" letterSpacing="4">VIVE</text>
                   </svg>
                 </div>
                 <div className="psub">Vive Series  ·  2013–Present</div>
