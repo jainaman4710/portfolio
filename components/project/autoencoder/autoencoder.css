@@ -366,4 +366,5 @@
 @media (max-width: 700px) { .pf-page.pg-autoencoder [style*="1fr 340px"] { grid-template-columns: minmax(0, 1fr) !important; }
 .pf-page.pg-autoencoder [style*="1fr 340px"] > * { min-width: 0; overflow-x: auto; } }
 @media (max-width: 700px) { .pf-page.pg-autoencoder svg { max-width: 100%; height: auto; } }
-.pf-page.pg-autoencoder mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+.pf-page.pg-autoencoder .katex { font-size: 1.05em; }
+.pf-page.pg-autoencoder .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; padding: 2px 0; }

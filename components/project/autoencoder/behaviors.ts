@@ -3,6 +3,7 @@
 // Behaviour for the autoencoder report: tab switching, the layer explorer, the hyper-parameter chart, the
 // training curves and the forward/backward-pass flipbook. Ported from the original page scripts (data and
 // chart settings unchanged). Inline handlers of the old page are replaced by one delegated click handler.
+import katex from "katex"
 import { Chart } from "chart.js/auto"
 
 export function initAutoencoder() {
@@ -27,7 +28,6 @@ function switchTab(id, idx) {
     const pane = document.getElementById('tab-' + tid);
     if (pane) pane.style.display = (tid === id) ? 'block' : 'none';
   });
-  if (window.MathJax && window.MathJax.typesetPromise) { const M = window.MathJax; (M.startup && M.startup.promise ? M.startup.promise : Promise.resolve()).then(() => M.typesetPromise()) }
 }
 
 
@@ -253,6 +253,8 @@ function animateBars() {
 
 // ---- flipbook ----
 
+  const tex = (source, block = false) => katex.renderToString(source, { displayMode: block, throwOnError: false })
+
   const FP_STEPS = [
     {
       title: 'Step 1: Input encoding (64×64×5)',
@@ -315,14 +317,14 @@ function animateBars() {
       color: '#B3382C',
       shape: '64 × 64 × 1',
       operation: 'Conv2D(1, 3×3, same, sigmoid) · 289 params',
-      detail: 'A final 1-filter convolution collapses the 32-channel feature map to a single channel. The sigmoid activation maps each pre-activation logit to a probability ŷ ∈ [0,1], where ŷ ≈ 1 indicates predicted solid material and ŷ ≈ 0 indicates void. At inference, a threshold of 0.5 produces the binary topology.',
+      detail: `A final 1-filter convolution collapses the 32-channel feature map to a single channel. The sigmoid activation maps each pre-activation logit to a probability ${tex(String.raw`\hat{y} \in [0,1]`)}, where ${tex(String.raw`\hat{y} \approx 1`)} indicates predicted solid material and ${tex(String.raw`\hat{y} \approx 0`)} indicates void. At inference, a threshold of 0.5 produces the binary topology.`,
       math: '\\hat{y} = \\sigma(h_8 * W_{\\text{out}} + b_{\\text{out}}) \\in [0,1]^{64 \\times 64}',
     },
     {
       title: 'Step 9: Loss Computation and Backpropagation',
       color: '#8E4FB0',
       shape: 'scalar',
-      operation: 'Dice Loss ℒ = 1 − DSC(y, ŷ), then ∇θ ℒ via backpropagation',
+      operation: `Dice Loss ${tex(String.raw`\mathcal{L} = 1 - \text{DSC}(y, \hat{y})`)}, then ${tex(String.raw`\nabla_\theta \mathcal{L}`)} via backpropagation`,
       detail: 'The Dice loss is computed between the predicted map ŷ and ground-truth y. Gradients flow backwards through the entire network: output → ConvT layers → bottleneck → encoder convolutions. The Adam optimizer uses gradient first and second moments to adaptively update all 200,833 parameters. This completes one training step.',
       math: '\\mathcal{L} = 1 - \\frac{2\\sum_{i,j} y_{ij}\\hat{y}_{ij} + \\varepsilon}{\\sum y + \\sum \\hat{y} + \\varepsilon}',
     },
@@ -347,11 +349,10 @@ function animateBars() {
           </div>
           <div style="background:var(--bg4); border:1px solid var(--border); border-left:3px solid ${s.color}; border-radius:0 6px 6px 0; padding:1.25rem; display:flex; flex-direction:column; justify-content:center;">
             <div style="font-size:10px; letter-spacing:0.1em; text-transform:uppercase; color:${s.color}; margin-bottom:8px;">Mathematical form</div>
-            <div>\\[${s.math}\\]</div>
+            <div style="overflow-x:auto; overflow-y:hidden;">${tex(s.math, true)}</div>
           </div>
         </div>
       `;
-      if (window.MathJax && window.MathJax.typesetPromise) { const M = window.MathJax; (M.startup && M.startup.promise ? M.startup.promise : Promise.resolve()).then(() => M.typesetPromise([content])) }
       content.style.opacity = 1;
     }, 200);
 

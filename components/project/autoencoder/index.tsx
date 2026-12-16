@@ -1,4 +1,5 @@
 import { ProjectPage } from "../project-page"
+import { Tex } from "./tex"
 import { AutoencoderBehaviors } from "./client"
 import "./autoencoder.css"
 
@@ -199,26 +200,21 @@ export function AutoencoderPage() {
               <h3>The Formal Problem</h3>
               <p>
                 Topology optimization minimizes structural compliance (maximizes stiffness) subject to a
-                volume fraction constraint. The design variable is a density field ρ(x) ∈ [0, 1] over the
-                domain Ω:
+                volume fraction constraint. The design variable is a density field <Tex tex={String.raw`\rho(x) \in [0, 1]`} /> over the
+                {" "}domain <Tex tex={String.raw`\Omega`} />:
               </p>
               <div className="math-block">
                 <div className="math-label">STANDARD TO FORMULATION</div>
-                $$\min_&#123;\rho&#125; \; C(\rho) = \mathbf&#123;U&#125;^T \mathbf&#123;K&#125;(\rho)\,
-                \mathbf&#123;U&#125;$$ $$\text&#123;subject to: &#125;
-                \frac&#123;1&#125;&#123;|\Omega|&#125;\int_\Omega \rho(x)\, d\Omega \leq V_f, \quad 0 \leq
-                \rho \leq 1$$
+                <Tex block tex={String.raw`\min_{\rho} \; C(\rho) = \mathbf{U}^T \mathbf{K}(\rho)\, \mathbf{U}`} /> <Tex block tex={String.raw`\text{subject to: } \frac{1}{|\Omega|}\int_\Omega \rho(x)\, d\Omega \leq V_f, \quad 0 \leq \rho \leq 1`} />
               </div>
               <p style={{ fontSize: '13px' }}>
                 where
                 {" "}
-                <strong>U</strong>
+                <Tex tex={String.raw`\mathbf{U}`} />
                 {" "}
                 is the displacement vector,
                 {" "}
-                <strong>K</strong>
-                (ρ) the stiffness matrix (dependent on material density), and V
-                <sub>f</sub>
+                <Tex tex={String.raw`\mathbf{K}(\rho)`} /> the stiffness matrix (dependent on material density), and <Tex tex={String.raw`V_f`} />
                 {" "}
                 is the target volume fraction.
               </p>
@@ -266,35 +262,30 @@ export function AutoencoderPage() {
               <p>
                 Let
                 {" "}
-                <em>
-                  x ∈ ℝ
-                  <sup>H×W×C</sup>
-                </em>
+                <Tex tex={String.raw`x \in \mathbb{R}^{H \times W \times C}`} />
                 {" "}
                 be the input tensor. The autoencoder defines two parameterized maps:
               </p>
               <div className="math-block">
                 <div className="math-label">DEFINITION · Encoder Map</div>
-                $$E_\phi : \mathcal&#123;X&#125; \rightarrow \mathcal&#123;Z&#125;, \quad z = E_\phi(x),
-                \quad z \in \mathbb&#123;R&#125;^d$$
+                <Tex block tex={String.raw`E_\phi : \mathcal{X} \rightarrow \mathcal{Z}, \quad z = E_\phi(x), \quad z \in \mathbb{R}^d`} />
               </div>
               <div className="math-block">
                 <div className="math-label">DEFINITION · Decoder Map</div>
-                $$D_\theta : \mathcal&#123;Z&#125; \rightarrow \mathcal&#123;X&#125;, \quad
-                \hat&#123;x&#125; = D_\theta(z)$$
+                <Tex block tex={String.raw`D_\theta : \mathcal{Z} \rightarrow \mathcal{X}, \quad \hat{x} = D_\theta(z)`} />
               </div>
               <p>
                 where
                 {" "}
-                <em>φ</em>
+                <Tex tex={String.raw`\phi`} />
                 {" "}
                 and
                 {" "}
-                <em>θ</em>
+                <Tex tex={String.raw`\theta`} />
                 {" "}
                 denote encoder and decoder parameters respectively, and
                 {" "}
-                <em>d ≪ H·W·C</em>
+                <Tex tex={String.raw`d \ll H \cdot W \cdot C`} />
                 {" "}
                 is the latent dimensionality enforcing compression.
               </p>
@@ -302,14 +293,13 @@ export function AutoencoderPage() {
               <p>
                 Training minimizes the expected reconstruction loss over a dataset of
                 {" "}
-                <em>N</em>
+                <Tex tex={String.raw`N`} />
                 {" "}
                 samples:
               </p>
               <div className="math-block">
                 <div className="math-label">GENERAL RECONSTRUCTION LOSS</div>
-                $$\min_&#123;\theta, \phi&#125; \; \frac&#123;1&#125;&#123;N&#125;
-                \sum_&#123;i=1&#125;^&#123;N&#125; \ell\!\left(x_i,\, D_\theta(E_\phi(x_i))\right)$$
+                <Tex block tex={String.raw`\min_{\theta, \phi} \; \frac{1}{N} \sum_{i=1}^{N} \ell\!\left(x_i,\, D_\theta(E_\phi(x_i))\right)`} />
               </div>
             </div>
             <div>
@@ -324,15 +314,11 @@ export function AutoencoderPage() {
               </p>
               <div className="math-block">
                 <div className="math-label">DICE COEFFICIENT (DSC)</div>
-                $$\text&#123;DSC&#125;(y, \hat&#123;y&#125;) = \frac&#123;2\sum_&#123;i,j&#125;
-                y_&#123;ij&#125;\,\hat&#123;y&#125;_&#123;ij&#125; +
-                \varepsilon&#125;&#123;\sum_&#123;i,j&#125; y_&#123;ij&#125; + \sum_&#123;i,j&#125;
-                \hat&#123;y&#125;_&#123;ij&#125; + \varepsilon&#125;$$
+                <Tex block tex={String.raw`\text{DSC}(y, \hat{y}) = \frac{2\sum_{i,j} y_{ij}\,\hat{y}_{ij} + \varepsilon}{\sum_{i,j} y_{ij} + \sum_{i,j} \hat{y}_{ij} + \varepsilon}`} />
               </div>
               <div className="math-block">
                 <div className="math-label">DICE LOSS (TRAINING OBJECTIVE)</div>
-                $$\mathcal&#123;L&#125;_\text&#123;Dice&#125;(y, \hat&#123;y&#125;) = 1 -
-                \text&#123;DSC&#125;(y, \hat&#123;y&#125;)$$
+                <Tex block tex={String.raw`\mathcal{L}_\text{Dice}(y, \hat{y}) = 1 - \text{DSC}(y, \hat{y})`} />
               </div>
               <div className="callout">
                 <p>
@@ -352,41 +338,30 @@ export function AutoencoderPage() {
               <p>
                 Parameters are updated via backpropagation with the Adam optimizer. For step
                 {" "}
-                <em>t</em>
+                <Tex tex={String.raw`t`} />
                 {" "}
                 with learning rate
                 {" "}
-                <em>η</em>
+                <Tex tex={String.raw`\eta`} />{" "}
                 , first and second moment estimates
                 {" "}
-                <em>
-                  m
-                  <sub>t</sub>
-                </em>
+                <Tex tex={String.raw`m_t`} />
                 {" "}
                 and
                 {" "}
-                <em>
-                  v
-                  <sub>t</sub>
-                </em>
+                <Tex tex={String.raw`v_t`} />{" "}
                 :
               </p>
               <div className="math-block">
                 <div className="math-label">ADAM UPDATE RULE</div>
-                $$m_t = \beta_1 m_&#123;t-1&#125; + (1-\beta_1)\,g_t$$ $$v_t = \beta_2 v_&#123;t-1&#125; +
-                (1-\beta_2)\,g_t^2$$ $$\hat&#123;m&#125;_t = \frac&#123;m_t&#125;&#123;1-\beta_1^t&#125;,
-                \quad \hat&#123;v&#125;_t = \frac&#123;v_t&#125;&#123;1-\beta_2^t&#125;$$ $$\theta
-                \leftarrow \theta - \eta \cdot
-                \frac&#123;\hat&#123;m&#125;_t&#125;&#123;\sqrt&#123;\hat&#123;v&#125;_t&#125; +
-                \epsilon&#125;$$
+                <Tex block tex={String.raw`m_t = \beta_1 m_{t-1} + (1-\beta_1)\,g_t`} /> <Tex block tex={String.raw`v_t = \beta_2 v_{t-1} + (1-\beta_2)\,g_t^2`} /> <Tex block tex={String.raw`\hat{m}_t = \frac{m_t}{1-\beta_1^t}, \quad \hat{v}_t = \frac{v_t}{1-\beta_2^t}`} /> <Tex block tex={String.raw`\theta \leftarrow \theta - \eta \cdot \frac{\hat{m}_t}{\sqrt{\hat{v}_t} + \epsilon}`} />
               </div>
             </div>
             <div>
               <p>
                 Standard defaults:
                 {" "}
-                <em>β₁ = 0.9, β₂ = 0.999, ε = 10⁻⁸</em>
+                <Tex tex={String.raw`\beta_1 = 0.9,\ \beta_2 = 0.999,\ \epsilon = 10^{-8}`} />{" "}
                 . The adaptive per-parameter learning rates accelerate convergence on sparse gradients and
                 are robust to hyperparameter choice, important given limited training epochs.
               </p>
@@ -399,15 +374,12 @@ export function AutoencoderPage() {
               </p>
               <div className="math-block">
                 <div className="math-label">LR SCHEDULE</div>
-                $$\eta_&#123;t+1&#125; = \max\!\left(\eta_\text&#123;min&#125;,\; \eta_t \cdot
-                \text&#123;factor&#125;\right) \quad \text&#123;if &#125;
-                \mathcal&#123;L&#125;_\text&#123;val&#125; \text&#123; stagnates for &#125; p \text&#123;
-                epochs&#125;$$
+                <Tex block tex={String.raw`\eta_{t+1} = \max\!\left(\eta_\text{min},\; \eta_t \cdot \text{factor}\right) \quad \text{if } \mathcal{L}_\text{val} \text{ stagnates for } p \text{ epochs}`} />
               </div>
               <p>
                 Used here with
                 {" "}
-                <em>factor=0.5, patience=5, η_min=10⁻⁴</em>
+                <Tex tex={String.raw`\text{factor} = 0.5,\ \text{patience} = 5,\ \eta_\text{min} = 10^{-4}`} />{" "}
                 .
               </p>
             </div>
@@ -416,28 +388,20 @@ export function AutoencoderPage() {
           <p>
             Each encoder stage applies a 2D convolution followed by ReLU and max-pooling. For a feature map
             {" "}
-            <em>
-              X ∈ ℝ
-              <sup>H×W×C_in</sup>
-            </em>
+            <Tex tex={String.raw`X \in \mathbb{R}^{H \times W \times C_{in}}`} />{" "}
             , the convolution with kernel
             {" "}
-            <em>
-              K ∈ ℝ
-              <sup>k×k×C_in×C_out</sup>
-            </em>
+            <Tex tex={String.raw`K \in \mathbb{R}^{k \times k \times C_{in} \times C_{out}}`} />
             {" "}
             at spatial location
             {" "}
-            <em>(h,w)</em>
+            <Tex tex={String.raw`(h,w)`} />
             {" "}
             is:
           </p>
           <div className="math-block">
             <div className="math-label">2D CONVOLUTION (SINGLE OUTPUT CHANNEL)</div>
-            $$(X * K)_&#123;h,w&#125; = \sum_&#123;c=1&#125;^&#123;C_&#123;in&#125;&#125;
-            \sum_&#123;i=0&#125;^&#123;k-1&#125; \sum_&#123;j=0&#125;^&#123;k-1&#125;
-            X_&#123;h+i,\,w+j,\,c&#125; \cdot K_&#123;i,j,c&#125;$$
+            <Tex block tex={String.raw`(X * K)_{h,w} = \sum_{c=1}^{C_{in}} \sum_{i=0}^{k-1} \sum_{j=0}^{k-1} X_{h+i,\,w+j,\,c} \cdot K_{i,j,c}`} />
           </div>
           <p>
             Max-pooling with stride 2 halves each spatial dimension, progressively compressing the
@@ -446,9 +410,7 @@ export function AutoencoderPage() {
           </p>
           <div className="math-block">
             <div className="math-label">TRANSPOSED CONVOLUTION (DECODER UPSAMPLING)</div>
-            $$\text&#123;ConvTranspose2D&#125;: \mathbb&#123;R&#125;^&#123;H/s \times W/s \times
-            C_&#123;in&#125;&#125; \rightarrow \mathbb&#123;R&#125;^&#123;H \times W \times
-            C_&#123;out&#125;&#125;, \quad \text&#123;stride &#125; s=2$$
+            <Tex block tex={String.raw`\text{ConvTranspose2D}: \mathbb{R}^{H/s \times W/s \times C_{in}} \rightarrow \mathbb{R}^{H \times W \times C_{out}}, \quad \text{stride } s=2`} />
           </div>
         </section>
         <section className="section" id="ae-variants">
@@ -481,8 +443,7 @@ export function AutoencoderPage() {
                     </p>
                     <div className="math-block">
                       <div className="math-label">OBJECTIVE</div>
-                      $$\mathcal&#123;L&#125; = \frac&#123;1&#125;&#123;N&#125;\sum_i \|x_i -
-                      D_\theta(E_\phi(x_i))\|^2$$
+                      <Tex block tex={String.raw`\mathcal{L} = \frac{1}{N}\sum_i \|x_i - D_\theta(E_\phi(x_i))\|^2`} />
                     </div>
                     <p>
                       <strong className="teal">Used in this project</strong>
@@ -509,16 +470,12 @@ export function AutoencoderPage() {
                     <h3>Variational Autoencoder (VAE)</h3>
                     <p>
                       The VAE replaces the deterministic latent vector with a learned probability
-                      distribution. The encoder outputs parameters (μ, σ²) of a Gaussian, and z is sampled
+                      distribution. The encoder outputs parameters <Tex tex={String.raw`(\mu, \sigma^2)`} /> of a Gaussian, and <Tex tex={String.raw`z`} /> is sampled{" "}
                       via the reparameterization trick.
                     </p>
                     <div className="math-block">
                       <div className="math-label">ELBO OBJECTIVE</div>
-                      $$\mathcal&#123;L&#125;_\text&#123;VAE&#125; =
-                      \underbrace&#123;\mathbb&#123;E&#125;_&#123;q_\phi&#125;[\log
-                      p_\theta(x|z)]&#125;_&#123;\text&#123;reconstruction&#125;&#125; -
-                      \underbrace&#123;D_\text&#123;KL&#125;(q_\phi(z|x) \|
-                      p(z))&#125;_&#123;\text&#123;regularization&#125;&#125;$$
+                      <Tex block tex={String.raw`\mathcal{L}_\text{VAE} = \underbrace{\mathbb{E}_{q_\phi}[\log p_\theta(x|z)]}_{\text{reconstruction}} - \underbrace{D_\text{KL}(q_\phi(z|x) \| p(z))}_{\text{regularization}}`} />
                     </div>
                     <p>
                       The KL divergence term regularizes the latent space to be approximately standard
@@ -529,7 +486,7 @@ export function AutoencoderPage() {
                     <h3>Reparameterization Trick</h3>
                     <div className="math-block">
                       <div className="math-label">SAMPLING</div>
-                      $$z = \mu + \sigma \odot \epsilon, \quad \epsilon \sim \mathcal&#123;N&#125;(0, I)$$
+                      <Tex block tex={String.raw`z = \mu + \sigma \odot \epsilon, \quad \epsilon \sim \mathcal{N}(0, I)`} />
                     </div>
                     <p>
                       This allows gradients to flow through the sampling operation. VAEs produce smooth,
@@ -547,17 +504,15 @@ export function AutoencoderPage() {
                     <p>
                       The encoder receives a corrupted version of the input
                       {" "}
-                      <em>x̃ = x + ε</em>
+                      <Tex tex={String.raw`\tilde{x} = x + \epsilon`} />{" "}
                       , but the reconstruction target remains the clean input
                       {" "}
-                      <em>x</em>
+                      <Tex tex={String.raw`x`} />{" "}
                       . This forces the model to learn robust, noise-invariant representations.
                     </p>
                     <div className="math-block">
                       <div className="math-label">DENOISING OBJECTIVE</div>
-                      $$\mathcal&#123;L&#125;_\text&#123;DAE&#125; = \frac&#123;1&#125;&#123;N&#125;\sum_i
-                      \|x_i - D_\theta(E_\phi(\tilde&#123;x&#125;_i))\|^2, \quad \tilde&#123;x&#125;_i = x_i
-                      + \epsilon_i$$
+                      <Tex block tex={String.raw`\mathcal{L}_\text{DAE} = \frac{1}{N}\sum_i \|x_i - D_\theta(E_\phi(\tilde{x}_i))\|^2, \quad \tilde{x}_i = x_i + \epsilon_i`} />
                     </div>
                   </div>
                   <div className="card">
@@ -585,12 +540,10 @@ export function AutoencoderPage() {
                     </p>
                     <div className="math-block">
                       <div className="math-label">SPARSE OBJECTIVE</div>
-                      $$\mathcal&#123;L&#125;_\text&#123;sparse&#125; =
-                      \mathcal&#123;L&#125;_\text&#123;recon&#125; + \lambda \sum_j \text&#123;KL&#125;(\rho
-                      \| \hat&#123;\rho&#125;_j)$$
+                      <Tex block tex={String.raw`\mathcal{L}_\text{sparse} = \mathcal{L}_\text{recon} + \lambda \sum_j \text{KL}(\rho \| \hat{\rho}_j)`} />
                     </div>
                     <p style={{ fontSize: '13px' }}>
-                      where ρ is the target mean activation and ρ̂_j is the empirical mean of neuron j.
+                      where <Tex tex={String.raw`\rho`} /> is the target mean activation and <Tex tex={String.raw`\hat{\rho}_j`} /> is the empirical mean of neuron <Tex tex={String.raw`j`} />.{" "}
                       Produces more interpretable features; each latent dimension tends to capture a
                       distinct structural mode.
                     </p>
@@ -603,9 +556,7 @@ export function AutoencoderPage() {
                     </p>
                     <div className="math-block">
                       <div className="math-label">CONTRACTIVE OBJECTIVE</div>
-                      $$\mathcal&#123;L&#125;_\text&#123;CAE&#125; =
-                      \mathcal&#123;L&#125;_\text&#123;recon&#125; + \lambda \left\|\frac&#123;\partial
-                      E_\phi(x)&#125;&#123;\partial x&#125;\right\|_F^2$$
+                      <Tex block tex={String.raw`\mathcal{L}_\text{CAE} = \mathcal{L}_\text{recon} + \lambda \left\|\frac{\partial E_\phi(x)}{\partial x}\right\|_F^2`} />
                     </div>
                     <p style={{ fontSize: '13px' }}>
                       Produces representations invariant to local input variations, useful in FEA settings
@@ -844,9 +795,9 @@ export function AutoencoderPage() {
               </p>
               <div className="math-block" style={{ fontSize: '13px' }}>
                 <div className="math-label">LOAD MAGNITUDE</div>
-                $$\|F\|_&#123;ij&#125; = \sqrt&#123;F_x^2 + F_y^2&#125;$$
+                <Tex block tex={String.raw`\|F\|_{ij} = \sqrt{F_x^2 + F_y^2}`} />
               </div>
-              <p style={{ fontSize: '13px' }}>Values ∈ [−1, 1] (normalized). Represents the mechanical excitation field.</p>
+              <p style={{ fontSize: '13px' }}>Values <Tex tex={String.raw`\in [-1, 1]`} /> (normalized). Represents the mechanical excitation field.</p>
             </div>
             <div className="card">
               <div className="badge badge-teal" style={{ marginBottom: '10px' }}>Input Ch. 2–4</div>
@@ -870,7 +821,7 @@ export function AutoencoderPage() {
               <p>
                 Single-channel 64×64 grayscale image where 0 = void (no material) and 1 = solid (material
                 present). Generated by FEM-based iterative TO solver (ground truth). Final sigmoid
-                activation in the decoder outputs ŷ ∈ [0,1].
+                activation in the decoder outputs <Tex tex={String.raw`\hat{y} \in [0,1]`} />.
               </p>
               <p style={{ fontSize: '13px' }}>Domain: 64×64 = 4,096 pixels with binary interpretation after thresholding at 0.5.</p>
             </div>
@@ -1411,9 +1362,7 @@ export function AutoencoderPage() {
               </p>
               <div className="math-block" style={{ fontSize: '13px' }}>
                 <div className="math-label">AUGMENTATION</div>
-                $$\text&#123;flip\_h&#125;: x_&#123;ij&#125; \mapsto x_&#123;i,W-j&#125; \quad
-                \text&#123;with prob. &#125; 0.5$$ $$\text&#123;flip\_v&#125;: x_&#123;ij&#125; \mapsto
-                x_&#123;H-i,j&#125; \quad \text&#123;with prob. &#125; 0.5$$
+                <Tex block tex={String.raw`\text{flip\_h}: x_{ij} \mapsto x_{i,W-j} \quad \text{with prob. } 0.5`} /> <Tex block tex={String.raw`\text{flip\_v}: x_{ij} \mapsto x_{H-i,j} \quad \text{with prob. } 0.5`} />
               </div>
               <div className="callout info">
                 <p>
@@ -1819,8 +1768,7 @@ export function AutoencoderPage() {
               </p>
               <div className="math-block" style={{ fontSize: '13px' }}>
                 <div className="math-label">ANOMALY SCORE</div>
-                $$\text&#123;score&#125;(x) = \|x - D_\theta(E_\phi(x))\|^2$$ $$\text&#123;anomaly&#125;:
-                \quad \text&#123;score&#125;(x) &gt; \tau$$
+                <Tex block tex={String.raw`\text{score}(x) = \|x - D_\theta(E_\phi(x))\|^2`} /> <Tex block tex={String.raw`\text{anomaly}: \quad \text{score}(x) > \tau`} />
               </div>
             </div>
             <div className="card">
@@ -1854,8 +1802,7 @@ export function AutoencoderPage() {
                   <p>
                     <strong className="gold">Interpretability (Black Box).</strong>
                     {" "}
-                    Latent variables z ∈ ℝ
-                    <sup>8,192</sup>
+                    Latent variables <Tex tex={String.raw`z \in \mathbb{R}^{8{,}192}`} />
                     {" "}
                     are distributed, non-linear activations without physical interpretability. Individual
                     latent dimensions do not correspond to identifiable structural modes. This limits trust
@@ -1916,7 +1863,7 @@ export function AutoencoderPage() {
                   <p>
                     <strong className="teal">Physics-Informed Loss Functions.</strong>
                     {" "}
-                    Augmenting Dice loss with compliance (∫f·u dΩ), volume fraction penalty, and
+                    Augmenting Dice loss with compliance (<Tex tex={String.raw`\int f \cdot u \, d\Omega`} />), volume fraction penalty, and
                     connectivity constraints would bias predictions toward physically valid and
                     manufacturable structures.
                   </p>
@@ -2166,7 +2113,7 @@ export function AutoencoderPage() {
             </p>
             <div className="math-block" style={{ fontSize: '13px' }}>
               <div className="math-label">OPTIMAL RANGE</div>
-              $$\eta^\star \approx 5 \times 10^&#123;-4&#125;$$
+              <Tex block tex={String.raw`\eta^\star \approx 5 \times 10^{-4}`} />
             </div>
           </div>
           <div className="card">
@@ -2261,21 +2208,21 @@ export function AutoencoderPage() {
                   <td>
                     <span className="badge badge-coral">MSE</span>
                   </td>
-                  <td className="mono" style={{ fontSize: '11px' }}>‖y−ŷ‖²/N</td>
+                  <td className="mono" style={{ fontSize: '11px' }}><Tex tex={String.raw`\|y - \hat{y}\|^2 / N`} /></td>
                   <td className="coral">Poor: dominated by majority class</td>
                 </tr>
                 <tr>
                   <td>
                     <span className="badge badge-blue">BCE</span>
                   </td>
-                  <td className="mono" style={{ fontSize: '11px' }}>−[y log ŷ + (1−y) log(1−ŷ)]</td>
+                  <td className="mono" style={{ fontSize: '11px' }}><Tex tex={String.raw`-[\,y \log \hat{y} + (1-y) \log (1-\hat{y})\,]`} /></td>
                   <td style={{ color: 'var(--gold)' }}>Moderate: penalizes confident errors</td>
                 </tr>
                 <tr>
                   <td>
                     <span className="badge badge-teal">Dice</span>
                   </td>
-                  <td className="mono" style={{ fontSize: '11px' }}>1 − 2|y∩ŷ|/(|y|+|ŷ|)</td>
+                  <td className="mono" style={{ fontSize: '11px' }}><Tex tex={String.raw`1 - 2|y \cap \hat{y}| \,/\, (|y| + |\hat{y}|)`} /></td>
                   <td className="teal">Excellent: region-based overlap</td>
                 </tr>
               </tbody>
@@ -2288,15 +2235,12 @@ export function AutoencoderPage() {
           <div className="card">
             <p>
               Dice loss, despite appearing non-differentiable (it contains intersection counts), is made
-              differentiable by treating ŷ ∈ [0,1] as soft probabilities rather than hard binary
-              predictions. The gradient with respect to pixel prediction ŷ_ij is:
+              differentiable by treating <Tex tex={String.raw`\hat{y} \in [0,1]`} /> as soft probabilities rather than hard binary
+              predictions. The gradient with respect to pixel prediction <Tex tex={String.raw`\hat{y}_{ij}`} /> is:
             </p>
             <div className="math-block">
               <div className="math-label">DICE GRADIENT (SOFT)</div>
-              $$\frac&#123;\partial \mathcal&#123;L&#125;_\text&#123;Dice&#125;&#125;&#123;\partial
-              \hat&#123;y&#125;_&#123;ij&#125;&#125; = -2 \cdot \frac&#123;y_&#123;ij&#125;(\sum
-              \hat&#123;y&#125; + \sum y + \varepsilon) - \sum(y \cdot \hat&#123;y&#125;)&#125;&#123;(\sum y
-              + \sum \hat&#123;y&#125; + \varepsilon)^2&#125;$$
+              <Tex block tex={String.raw`\frac{\partial \mathcal{L}_\text{Dice}}{\partial \hat{y}_{ij}} = -2 \cdot \frac{y_{ij}(\sum \hat{y} + \sum y + \varepsilon) - \sum(y \cdot \hat{y})}{(\sum y + \sum \hat{y} + \varepsilon)^2}`} />
             </div>
             <p style={{ fontSize: '13px' }}>
               This gradient is non-zero only when the prediction differs from the target, and larger for
@@ -2305,20 +2249,18 @@ export function AutoencoderPage() {
             </p>
           </div>
           <div className="card">
-            <h3>Smoothing Factor ε</h3>
+            <h3>Smoothing Factor <Tex tex={String.raw`\varepsilon`} /></h3>
             <p>
-              The smoothing constant ε = 1 in the implementation prevents division by zero when both y and ŷ
-              are all-zero (empty topology). It also provides a regularization effect: without ε, gradients
+              The smoothing constant <Tex tex={String.raw`\varepsilon = 1`} /> in the implementation prevents division by zero when both <Tex tex={String.raw`y`} /> and <Tex tex={String.raw`\hat{y}`} />{" "}
+              are all-zero (empty topology). It also provides a regularization effect: without <Tex tex={String.raw`\varepsilon`} />, gradients
               can become very large when the denominator is small.
             </p>
             <div className="math-block" style={{ fontSize: '13px' }}>
               <div className="math-label">SMOOTH DICE (IMPLEMENTED)</div>
-              $$\text&#123;DSC&#125;_\varepsilon = \frac&#123;2\sum|y \cdot \hat&#123;y&#125;| +
-              \varepsilon&#125;&#123;\sum y + \sum \hat&#123;y&#125; + \varepsilon&#125;, \quad \varepsilon
-              = 1$$
+              <Tex block tex={String.raw`\text{DSC}_\varepsilon = \frac{2\sum|y \cdot \hat{y}| + \varepsilon}{\sum y + \sum \hat{y} + \varepsilon}, \quad \varepsilon = 1`} />
             </div>
             <p style={{ fontSize: '13px' }}>
-              Note the absolute value |y·ŷ| in the implementation; this ensures stability when activations
+              Note the absolute value <Tex tex={String.raw`|y \cdot \hat{y}|`} /> in the implementation; this ensures stability when activations
               are continuous and not perfectly binary during training (before threshold application at
               inference).
             </p>
