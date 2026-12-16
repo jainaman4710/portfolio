@@ -6,7 +6,7 @@ import { ProjectsShowcase } from "@/components/projects-showcase"
 import { projects } from "@/lib/projects"
 
 // Degree work shown in Education. Every row links to its report PDF (opens in a new tab).
-const degreeWork: { title: string; subtitle: string; href?: string }[] = [
+const degreeWork: { title: string; subtitle: string; href: string }[] = [
   {
     title: "Bachelor's Thesis Project (BTP)",
     subtitle: "Exploring VR Adoption Divergence Between B2B and B2C Markets",
@@ -239,11 +239,7 @@ export default function Home() {
                     <span className="t-meta block">{row.subtitle}</span>
                   </span>
                   <span
-                    className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[6px] border border-border text-primary transition-all ${
-                      row.href
-                        ? "group-hover:translate-x-[3px] group-hover:bg-primary/10 group-focus-visible:translate-x-[3px] group-focus-visible:bg-primary/10"
-                        : ""
-                    }`}
+                    className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[6px] border border-border text-primary transition-all group-hover:translate-x-[3px] group-hover:bg-primary/10 group-focus-visible:translate-x-[3px] group-focus-visible:bg-primary/10"
                     aria-hidden="true"
                   >
                     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
@@ -255,7 +251,7 @@ export default function Home() {
                 </>
               )
               const rowClass = `group flex items-center justify-between gap-4 py-4 ${i > 0 ? "border-t border-border" : ""}`
-              return row.href ? (
+              return (
                 <a
                   key={row.title}
                   href={row.href}
@@ -265,10 +261,6 @@ export default function Home() {
                 >
                   {inner}
                 </a>
-              ) : (
-                <div key={row.title} className={rowClass}>
-                  {inner}
-                </div>
               )
             })}
           </div>

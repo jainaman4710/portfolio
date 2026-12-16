@@ -33,15 +33,6 @@
 .pf-page.pg-vr nav {position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(250,249,247,.96);
   border-bottom:1px solid var(--border);
   padding:0 2.5rem;display:flex;align-items:center;justify-content:space-between;height:58px}
-.pf-page.pg-vr .nav-brand {font-family: var(--pf-serif);font-size:.98rem;font-weight:700;color:var(--navy);
-  display:flex;flex-direction:column;line-height:1.15}
-.pf-page.pg-vr .nav-brand .nb-sub {font-family: var(--pf-sans);font-size:.65rem;font-weight:400;
-  color:var(--text-light);letter-spacing:.04em;margin-top:.1rem}
-.pf-page.pg-vr .nav-links {display:flex;gap:.15rem;flex-wrap:wrap}
-.pf-page.pg-vr .nav-links a {font-size:.73rem;font-weight:500;color:var(--text-light);text-decoration:none;
-  padding:.3rem .7rem;border-radius:6px;transition:all .18s;letter-spacing:.01em}
-.pf-page.pg-vr .nav-links a:hover,
-.pf-page.pg-vr .nav-links a.active {background:var(--sky);color:var(--blue);font-weight:600}
 .pf-page.pg-vr #hero {min-height:100vh;display:flex;align-items:center;padding:72px 2.5rem 4rem;
   position:relative;overflow:hidden;
   background:linear-gradient(160deg, #FFF9FA 0%, #E8EEF9 40%, #F3E3E6 100%)}
@@ -57,7 +48,6 @@
 .pf-page.pg-vr .btp-stamp .bs-badge {background:var(--blue-soft);color:white;font-size:.65rem;font-weight:700;
   letter-spacing:.1em;padding:.2rem .55rem;border-radius:4px}
 .pf-page.pg-vr .btp-stamp .bs-text {font-size:.78rem;font-weight:500;color:rgba(255,255,255,.85);letter-spacing:.02em}
-.pf-page.pg-vr .btp-stamp .bs-year {font-size:.73rem;color:rgba(255,255,255,.55);margin-left:.25rem}
 .pf-page.pg-vr h1.hero-t {font-family: var(--pf-serif);font-size:clamp(2rem,3.8vw,3.1rem);font-weight:700;
   line-height:1.15;color:var(--navy);margin-bottom:1.4rem;letter-spacing:-.01em}
 .pf-page.pg-vr h1.hero-t em {color:var(--rose-soft);}
@@ -158,7 +148,6 @@
 .pf-page.pg-vr .ccode {font-family: var(--pf-sans);font-size:.65rem;font-weight:500;
   background:var(--sky-mid);color:var(--blue);padding:.12rem .38rem;border-radius:4px;white-space:nowrap}
 .pf-page.pg-vr .cname {font-size:.74rem;color:var(--text-mid);line-height:1.4}
-.pf-page.pg-vr .info3 {display:grid;grid-template-columns:1fr 1fr 1fr;gap:.9rem;margin-top:.7rem}
 .pf-page.pg-vr .itile {background:var(--cream);border:1px solid var(--border);border-radius:8px;padding:1rem}
 .pf-page.pg-vr .itile .iv {font-family: var(--pf-serif);font-size:1.65rem;font-weight:700;color:var(--navy)}
 .pf-page.pg-vr .itile .il {font-size:.72rem;color:var(--text-mid);margin-top:.15rem}
@@ -370,10 +359,6 @@
 .pf-page.pg-vr .sup-grid {display:grid;grid-template-columns:1fr 1fr;gap:1.85rem;align-items:start}
 .pf-page.pg-vr .supcard {background:white;border:1px solid var(--border);border-radius:12px;
   padding:1.75rem;display:block;}
-.pf-page.pg-vr .sav {width:62px;height:62px;border-radius:50%;display:flex;align-items:center;
-  justify-content:center;font-family: var(--pf-serif);font-size:1.35rem;font-weight:700;flex-shrink:0}
-.pf-page.pg-vr .sav.at {background:linear-gradient(135deg,var(--blush),var(--blush-mid));color:var(--rose)}
-.pf-page.pg-vr .sav.kb {background:linear-gradient(135deg,var(--sky),var(--sky-mid));color:var(--blue)}
 .pf-page.pg-vr .sname {font-family: var(--pf-serif);font-size:1.2rem;font-weight:700;color:var(--navy);margin-bottom:.18rem}
 .pf-page.pg-vr .stitle {font-size:.76rem;color:var(--text-mid);margin-bottom:.6rem;line-height:1.55}
 .pf-page.pg-vr .slinks {display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem}
@@ -416,7 +401,6 @@
 .pf-page.pg-vr .fbox,
 .pf-page.pg-vr .sup-grid,
 .pf-page.pg-vr .test-cards {grid-template-columns:1fr}
-.pf-page.pg-vr .info3 {grid-template-columns:1fr 1fr}
 .pf-page.pg-vr .ref-grid {grid-template-columns:1fr}
 }
 .pf-page.pg-vr code {font-family: var(--pf-sans);font-size:.8em;background:var(--border-light);
@@ -429,7 +413,6 @@
 .pf-page.pg-vr .abs-grid { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-vr .fbox { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-vr .cgrid { grid-template-columns: minmax(0, 1fr); }
-.pf-page.pg-vr .info3 { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-vr .test-cards { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-vr .fg { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-vr .med-grid { grid-template-columns: minmax(0, 1fr); }

@@ -74,22 +74,6 @@
     max-width: 560px;
     margin-bottom: 2.5rem;
     line-height: 1.8;}
-.pf-page.pg-autoencoder .hero-stats {display: flex;
-    gap: 2.5rem;
-    flex-wrap: wrap;}
-.pf-page.pg-autoencoder .hero-stat .val {font-family: var(--pf-sans);
-    font-size: 2rem;
-    font-weight: 500;
-    color: var(--accent2);
-    line-height: 1;
-    margin-bottom: 4px;}
-.pf-page.pg-autoencoder .hero-stat .val.gold {color: var(--gold);}
-.pf-page.pg-autoencoder .hero-stat .val.teal {color: var(--teal);}
-.pf-page.pg-autoencoder .hero-stat .lbl {font-size: 11px;
-    
-    letter-spacing: 0.1em;
-    color: var(--text3);
-    font-weight: 600;}
 .pf-page.pg-autoencoder .section {padding: 4rem;
     border-bottom: 1px solid var(--border);}
 .pf-page.pg-autoencoder .section:last-child {border-bottom: none;}
@@ -260,33 +244,6 @@
 .pf-page.pg-autoencoder .callout.warn {border-left-color: var(--gold); background: rgba(168,134,26,0.05);}
 .pf-page.pg-autoencoder .callout.info {border-left-color: var(--accent); background: rgba(30,78,156,0.05);}
 .pf-page.pg-autoencoder .callout p {margin: 0; font-size: 14px;}
-.pf-page.pg-autoencoder .layer-viz {display: flex;
-    align-items: center;
-    gap: 4px;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    padding: 1.5rem 0;}
-.pf-page.pg-autoencoder .lv-block {display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 6px;
-    flex-shrink: 0;}
-.pf-page.pg-autoencoder .lv-rect {background: var(--bg4);
-    border: 1px solid var(--border2);
-    border-radius: 4px;
-    display: flex;
-    align-items: center;
-    justify-content: center;}
-.pf-page.pg-autoencoder .lv-label {font-family: var(--pf-sans);
-    font-size: 10px;
-    color: var(--text3);
-    text-align: center;
-    max-width: 80px;
-    line-height: 1.3;}
-.pf-page.pg-autoencoder .lv-arrow {font-size: 14px;
-    color: var(--text3);
-    flex-shrink: 0;
-    padding-top: 10px;}
 .pf-page.pg-autoencoder .tabs {display: flex; gap: 2px; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border);}
 .pf-page.pg-autoencoder .tab-btn {padding: 8px 18px;
     font-size: 13px;
@@ -312,24 +269,6 @@
 .pf-page.pg-autoencoder .prog-fill {height: 100%;
     border-radius: 3px;
     transition: width 1s ease;}
-.pf-page.pg-autoencoder canvas.topo-canvas {border: 1px solid var(--border);
-    border-radius: 4px;
-    image-rendering: pixelated;}
-.pf-page.pg-autoencoder .ref-item {padding: 1rem 1.25rem;
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    margin-bottom: 10px;}
-.pf-page.pg-autoencoder .ref-item .ref-num {font-family: var(--pf-sans);
-    font-size: 11px;
-    color: var(--accent);
-    margin-bottom: 4px;}
-.pf-page.pg-autoencoder .ref-item .ref-title {font-size: 14px;
-    color: var(--text);
-    font-weight: 500;
-    margin-bottom: 4px;}
-.pf-page.pg-autoencoder .ref-item .ref-meta {font-size: 12px;
-    color: var(--text3);}
 .pf-page.pg-autoencoder ::-webkit-scrollbar {width: 6px; height: 6px;}
 .pf-page.pg-autoencoder ::-webkit-scrollbar-track {background: transparent;}
 .pf-page.pg-autoencoder ::-webkit-scrollbar-thumb {background: var(--bg4); border-radius: 3px;}

@@ -20,12 +20,6 @@
 .pf-page.pg-linguafly ::-webkit-scrollbar-track {background:var(--cream)}
 .pf-page.pg-linguafly ::-webkit-scrollbar-thumb {background:var(--border);border-radius:2px}
 .pf-page.pg-linguafly nav {position:fixed;top:0;left:0;right:0;z-index:500;background:rgba(245,242,236,.92);border-bottom:1px solid var(--border);padding:0 4rem;display:flex;align-items:center;justify-content:space-between;height:58px}
-.pf-page.pg-linguafly .nav-logo-svg {height:28px;width:auto}
-.pf-page.pg-linguafly .nav-links {display:flex;gap:.2rem;list-style:none}
-.pf-page.pg-linguafly .nav-links a {font-size:.7rem;font-weight:500;letter-spacing:.07em;color:var(--muted);text-decoration:none;padding:.4rem .7rem;border-radius:100px;transition:all .2s}
-.pf-page.pg-linguafly .nav-links a:hover {color:var(--ink);background:var(--cream)}
-.pf-page.pg-linguafly .nav-links a.active {color:var(--accent);background:rgba(30,78,156,.08)}
-.pf-page.pg-linguafly .nav-progress {position:absolute;bottom:0;left:0;height:2px;background:var(--accent);width:0%;transition:width .1s linear}
 .pf-page.pg-linguafly .hero {min-height:100vh;padding:9rem 4rem 5rem;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 400px;gap:4rem;align-items:center}
 .pf-page.pg-linguafly .hero-canvas {position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .pf-page.pg-linguafly .hero-canvas svg {width:100%;height:100%}
@@ -50,8 +44,6 @@
 .pf-page.pg-linguafly .sv {font-family: var(--pf-serif);font-size:1.5rem;font-weight:700;color:var(--ink);line-height:1}
 .pf-page.pg-linguafly .sv.ac {color:var(--accent)}
 .pf-page.pg-linguafly .sv.gr {color:var(--accent2)}
-.pf-page.pg-linguafly .scroll-cue {position:absolute;bottom:2.5rem;left:4rem;display:flex;align-items:center;gap:.75rem;font-family: var(--pf-sans);font-size:.66rem;letter-spacing:.1em;color:var(--muted)}
-.pf-page.pg-linguafly .scroll-line {width:1px;height:52px;background:var(--border);animation:linguafly-sl 2s ease-in-out infinite}
 @keyframes linguafly-sl {0%,100%{height:52px;opacity:.4}50%{height:72px;opacity:1}}
 .pf-page.pg-linguafly section {padding:7rem 4rem;border-top:1px solid var(--border);position:relative}
 .pf-page.pg-linguafly .ey {font-family: var(--pf-sans);font-size:.67rem;letter-spacing:.15em;color:var(--accent);margin-bottom:.6rem;display:flex;align-items:center;gap:.75rem}
@@ -193,9 +185,6 @@
 .pf-page.pg-linguafly .flow-nav-btn.next:hover {background:var(--accent)}
 .pf-page.pg-linguafly .flow-nav-btn.restart {background:var(--accent2);color:#FFF9FA;border-color:var(--accent2)}
 .pf-page.pg-linguafly .flow-breadcrumb {display:flex;gap:.4rem;flex-wrap:wrap}
-.pf-page.pg-linguafly .fbc {width:8px;height:8px;border-radius:50%;background:var(--border);transition:all .3s;cursor:pointer}
-.pf-page.pg-linguafly .fbc.done {background:var(--accent2)}
-.pf-page.pg-linguafly .fbc.active {background:var(--accent);width:20px;border-radius:4px}
 .pf-page.pg-linguafly .flow-result {background:var(--accent2);color:#FFF9FA;border-radius:var(--r);padding:1.5rem;margin-top:.5rem}
 .pf-page.pg-linguafly .flow-result h4 {font-family: var(--pf-serif);font-size:1.1rem;font-weight:700;margin-bottom:.5rem}
 .pf-page.pg-linguafly .flow-result p {font-size:.85rem;line-height:1.55;opacity:.9}
@@ -205,16 +194,6 @@
 .pf-page.pg-linguafly .ufc .ui {font-size:1.5rem;margin-bottom:.65rem}
 .pf-page.pg-linguafly .ufc h4 {font-size:.9rem;font-weight:600;margin-bottom:.35rem}
 .pf-page.pg-linguafly .ufc p {font-size:.78rem;color:var(--muted);line-height:1.5}
-.pf-page.pg-linguafly .kw {background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:1.8rem;margin-bottom:3rem}
-.pf-page.pg-linguafly .kt {font-family: var(--pf-sans);font-size:.66rem;letter-spacing:.1em;color:var(--muted);margin-bottom:1.4rem}
-.pf-page.pg-linguafly .kg {display:grid;grid-template-columns:1fr 1fr 1fr;gap:.85rem}
-.pf-page.pg-linguafly .kch {font-family: var(--pf-serif);font-size:.92rem;font-weight:700;margin-bottom:.12rem}
-.pf-page.pg-linguafly .kcs {font-size:.7rem;color:var(--muted);margin-bottom:.75rem;font-family: var(--pf-sans)}
-.pf-page.pg-linguafly .ki-list {display:flex;flex-direction:column;gap:.35rem}
-.pf-page.pg-linguafly .ki {font-size:.78rem;padding:.45rem .7rem;border-radius:2px;border-left:3px solid transparent;background:var(--paper);line-height:1.4}
-.pf-page.pg-linguafly .ki.must {border-color:var(--accent)}
-.pf-page.pg-linguafly .ki.perf {border-color:var(--blue)}
-.pf-page.pg-linguafly .ki.dl {border-color:var(--accent2)}
 .pf-page.pg-linguafly .mg {display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-bottom:3rem}
 .pf-page.pg-linguafly .mc {border-radius:var(--r);overflow:hidden;border:1px solid var(--border)}
 .pf-page.pg-linguafly .mch {padding:1.2rem 1.6rem;display:flex;justify-content:space-between;align-items:center}
@@ -241,7 +220,6 @@
 .pf-page.pg-linguafly .rice-badge {display:inline-block;padding:.2rem .55rem;border-radius:100px;font-family: var(--pf-sans);font-size:.62rem;border:1px solid var(--border)}
 .pf-page.pg-linguafly .rice-badge.p1 {background:rgba(30,78,156,.08);color:var(--accent);border-color:rgba(30,78,156,.2)}
 .pf-page.pg-linguafly .rice-badge.p2 {background:rgba(46,125,79,.08);color:var(--accent2);border-color:rgba(46,125,79,.2)}
-.pf-page.pg-linguafly .rice-badge.p3 {background:rgba(138,109,18,.08);color:var(--accent3);border-color:rgba(138,109,18,.2)}
 .pf-page.pg-linguafly .fp-wrap {overflow-x:auto}
 .pf-page.pg-linguafly .fp-t {width:100%;border-collapse:collapse;font-size:.83rem}
 .pf-page.pg-linguafly .fp-t thead th {padding:.85rem 1.2rem;text-align:left;font-family: var(--pf-sans);font-size:.6rem;letter-spacing:.1em;}
@@ -335,15 +313,6 @@
 .pf-page.pg-linguafly .lc p {font-size:.82rem;color:var(--muted);line-height:1.6}
 .pf-page.pg-linguafly .tl-list {list-style:none;display:flex;flex-direction:column;gap:.35rem;margin-top:.7rem}
 .pf-page.pg-linguafly .tl-list li {font-size:.78rem;padding:.38rem .65rem;background:var(--paper);border-radius:2px;border-left:2px solid var(--border)}
-.pf-page.pg-linguafly .cl {margin-top:2.25rem;background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden}
-.pf-page.pg-linguafly .cl-hd {background:var(--ink);color:rgba(255,255,255,.75);padding:.75rem 1.2rem;font-family: var(--pf-sans);font-size:.62rem;letter-spacing:.1em;display:grid;grid-template-columns:80px 1fr 80px 1fr}
-.pf-page.pg-linguafly .cl-row {display:grid;grid-template-columns:80px 1fr 80px 1fr;border-top:1px solid var(--border);padding:.7rem 1.2rem;font-size:.78rem;align-items:center}
-.pf-page.pg-linguafly .cl-row:hover {background:var(--cream)}
-.pf-page.pg-linguafly .cl-v {font-family: var(--pf-sans);font-size:.7rem;font-weight:600}
-.pf-page.pg-linguafly .cl-b {display:inline-block;padding:.18rem .5rem;border-radius:100px;font-family: var(--pf-sans);font-size:.62rem}
-.pf-page.pg-linguafly .cl-b.add {background:rgba(46,125,79,.1);color:var(--accent2)}
-.pf-page.pg-linguafly .cl-b.chg {background:rgba(138,109,18,.1);color:var(--accent3)}
-.pf-page.pg-linguafly .cl-b.rem {background:rgba(30,78,156,.1);color:var(--accent)}
 .pf-page.pg-linguafly .fg {display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-bottom:2rem}
 .pf-page.pg-linguafly .fb-card {background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:1.4rem}
 .pf-page.pg-linguafly .fb-card h4 {font-size:.9rem;font-weight:600;margin-bottom:.8rem;padding-bottom:.7rem;border-bottom:1px solid var(--border)}
@@ -374,7 +343,6 @@
 .pf-page.pg-linguafly .fr2 {font-family: var(--pf-sans);font-size:.68rem;color:var(--muted)}
 @media(max-width:1000px) {
 .pf-page.pg-linguafly nav {padding:0 1.5rem}
-.pf-page.pg-linguafly .nav-links {display:none}
 .pf-page.pg-linguafly section,
 .pf-page.pg-linguafly .hero {padding:5rem 1.5rem}
 .pf-page.pg-linguafly .hero {grid-template-columns:1fr}
@@ -387,17 +355,8 @@
 .pf-page.pg-linguafly .ps,
 .pf-page.pg-linguafly .rg,
 .pf-page.pg-linguafly .fg,
-.pf-page.pg-linguafly .ufg,
-.pf-page.pg-linguafly .kg {grid-template-columns:1fr}
-.pf-page.pg-linguafly .bmc-row.r1,
-.pf-page.pg-linguafly .bmc-row.r2 {grid-template-columns:1fr 1fr}
-.pf-page.pg-linguafly .bmc-row.r3 {grid-template-columns:1fr}
-.pf-page.pg-linguafly .bmc-cell.span2 {grid-row:span 1;min-height:130px}
+.pf-page.pg-linguafly .ufg {grid-template-columns:1fr}
 .pf-page.pg-linguafly footer {flex-direction:column;text-align:center}
-.pf-page.pg-linguafly .cl-hd,
-.pf-page.pg-linguafly .cl-row {grid-template-columns:60px 1fr 60px}
-.pf-page.pg-linguafly .cl-hd div:last-child,
-.pf-page.pg-linguafly .cl-row div:last-child {display:none}
 }
 /* Phones: the original page had no small-screen layout for these */
 @media (max-width: 700px) {
@@ -411,7 +370,6 @@
 .pf-page.pg-linguafly .rc { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-linguafly .pain-card { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-linguafly .ufg { grid-template-columns: minmax(0, 1fr); }
-.pf-page.pg-linguafly .kg { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-linguafly .mg { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-linguafly .ps { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-linguafly .gh { grid-template-columns: minmax(0, 1fr); }
@@ -422,8 +380,6 @@
 .pf-page.pg-linguafly .gcells { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-linguafly .rg { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-linguafly .lg2 { grid-template-columns: minmax(0, 1fr); }
-.pf-page.pg-linguafly .cl-hd { grid-template-columns: minmax(0, 1fr); }
-.pf-page.pg-linguafly .cl-row { grid-template-columns: minmax(0, 1fr); }
 .pf-page.pg-linguafly .fg { grid-template-columns: minmax(0, 1fr); }
 }
 
@@ -436,7 +392,6 @@
 
 .pf-page.pg-linguafly .cpanel { opacity: 1 !important; transform: none !important; }
 .pf-page.pg-linguafly .ctab { opacity: 1 !important; transform: none !important; }
-.pf-page.pg-linguafly .fbc { opacity: 1 !important; transform: none !important; }
 .pf-page.pg-linguafly .flow-step { opacity: 1 !important; transform: none !important; }
 .pf-page.pg-linguafly .reveal { opacity: 1 !important; transform: none !important; }
 .pf-page.pg-linguafly .num, .pf-page.pg-linguafly .lc-n { color: #D9BDC4; }

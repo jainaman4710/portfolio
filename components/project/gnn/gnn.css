@@ -18,11 +18,6 @@
 .pf-page.pg-gnn {scroll-behavior:smooth}
 .pf-page.pg-gnn {font-family: var(--pf-sans);background:var(--bg);color:var(--dark);line-height:1.7}
 .pf-page.pg-gnn nav {position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(30,78,156,0.97);padding:0 2rem}
-.pf-page.pg-gnn .nav-inner {max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
-.pf-page.pg-gnn .nav-logo {color:#FFF9FA;font-weight:700;font-size:1rem}
-.pf-page.pg-gnn .nav-links {display:flex;gap:.25rem}
-.pf-page.pg-gnn .nav-links a {color:rgba(255,255,255,.8);text-decoration:none;font-size:.8rem;padding:.4rem .7rem;border-radius:6px;transition:.2s}
-.pf-page.pg-gnn .nav-links a:hover {background:rgba(255,255,255,.15);color:#FFF9FA}
 .pf-page.pg-gnn .hero {background:linear-gradient(135deg,#163C7A 0%,#1E4E9C 50%,#1E4E9C 100%);color:#FFF9FA;padding:8rem 2rem 5rem;text-align:center;position:relative;overflow:hidden}
 .pf-page.pg-gnn .hero::before {content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/svg%3E")}
 .pf-page.pg-gnn .hero-tag {display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#B9C8E3;font-size:.8rem;font-weight:600;letter-spacing:.1em;padding:.35rem 1rem;border-radius:99px;margin-bottom:1.5rem}
@@ -105,7 +100,6 @@
 .pf-page.pg-gnn footer {background:var(--blue);color:rgba(255,255,255,.7);text-align:center;padding:2rem;font-size:.84rem}
 .pf-page.pg-gnn footer a {color:rgba(255,255,255,.9);text-decoration:none;font-weight:600}
 @media(max-width:768px) {
-.pf-page.pg-gnn .nav-links {display:none}
 .pf-page.pg-gnn .hero-stats {gap:1.5rem}
 .pf-page.pg-gnn .pipeline {gap:.8rem}
 .pf-page.pg-gnn .pipe-step:not(:last-child)::after {display:none}

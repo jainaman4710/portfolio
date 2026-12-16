@@ -30,15 +30,6 @@
 .pf-page.pg-amorist ::-webkit-scrollbar-track {background:#F3E3E6}
 .pf-page.pg-amorist ::-webkit-scrollbar-thumb {background:var(--p3);border-radius:3px}
 .pf-page.pg-amorist nav {position:sticky;top:0;z-index:200;background:rgba(35,42,59,0.97);height:var(--nav-h);display:flex;align-items:center;padding:0 2.5rem;border-bottom:1px solid rgba(30,78,156,0.35);}
-.pf-page.pg-amorist .nav-brand {display:flex;align-items:center;gap:10px;margin-right:2.5rem;flex-shrink:0}
-.pf-page.pg-amorist .nav-logo {width:32px;height:32px;border:1.5px solid var(--p2);border-radius:50%;display:flex;align-items:center;justify-content:center}
-.pf-page.pg-amorist .nav-name {font-family: var(--pf-serif);font-size:17px;color:#FFF9FA;letter-spacing:.03em}
-.pf-page.pg-amorist .nav-sub {font-size:10px;color:var(--p3);letter-spacing:.12em;font-weight:500}
-.pf-page.pg-amorist .nav-links {display:flex;gap:2px;flex:1;overflow-x:auto}
-.pf-page.pg-amorist .nav-links::-webkit-scrollbar {display:none}
-.pf-page.pg-amorist .nav-link {font-size:12px;font-weight:500;color:rgba(139,163,204,0.75);padding:7px 13px;border-radius:6px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s;text-decoration:none}
-.pf-page.pg-amorist .nav-link:hover,
-.pf-page.pg-amorist .nav-link.active {background:rgba(30,78,156,0.4);color:#FFF9FA}
 .pf-page.pg-amorist .hero {background:linear-gradient(135deg,var(--dark) 0%,#232A3B 40%,#2E3547 70%,#2E4A7C 100%);padding:5rem 2.5rem 4rem;position:relative;overflow:hidden}
 .pf-page.pg-amorist .hero::before {content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 80% 50%,rgba(30,78,156,0.18) 0%,transparent 70%);pointer-events:none}
 .pf-page.pg-amorist .hero-ring {position:absolute;border-radius:50%;border:1px solid;pointer-events:none}
@@ -90,7 +81,6 @@
 .pf-page.pg-amorist .os-phase-lbl {font-size:9px;font-weight:700;letter-spacing:.08em;color:var(--p3);margin-bottom:3px}
 .pf-page.pg-amorist .os-loyalty-type {font-size:12px;font-weight:700;color:#D6E0F2;margin-bottom:4px}
 .pf-page.pg-amorist .os-desc {font-size:10px;color:rgba(139,163,204,0.7);line-height:1.5}
-.pf-page.pg-amorist .os-connector {display:flex;align-items:center;justify-content:center;color:rgba(30,78,156,0.5);font-size:16px;align-self:center}
 .pf-page.pg-amorist .driver {display:flex;align-items:flex-start;gap:12px;padding:12px;background:var(--p5);border-radius:10px;border-left:3px solid}
 .pf-page.pg-amorist .driver-num {width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#FFF9FA;flex-shrink:0}
 .pf-page.pg-amorist .driver-name {font-size:13px;font-weight:600;color:var(--text)}
@@ -226,7 +216,6 @@
 .pf-page.pg-amorist .hbox-green {background:#F0FDF4;border:1px solid #BBF7D0;color:#15803D}
 .pf-page.pg-amorist .hbox-gold {background:#FFFBEB;border:1px solid #FDE68A;color:#92400E}
 .pf-page.pg-amorist .mt1 {margin-top:1rem}
-.pf-page.pg-amorist .mt15 {margin-top:1.5rem}
 /* Phones: the original page had no small-screen layout for these */
 @media (max-width: 700px) {
 .pf-page.pg-amorist .hero-kpi-grid { grid-template-columns: minmax(0, 1fr); }
@@ -244,8 +233,6 @@
 
 .pf-page.pg-amorist h1, .pf-page.pg-amorist h2, .pf-page.pg-amorist h3 { font-weight: 600; }
 .pf-page.pg-amorist h1:first-of-type::before { content: ''; display: block; width: 48px; height: 3px; background: var(--pf-accent); margin-bottom: 16px; }
-
-.pf-page.pg-amorist .nav-link { opacity: 1 !important; transform: none !important; }
 .pf-page.pg-amorist .phase-num { color: #4C73B3 !important; }
 .pf-page.pg-amorist .hero-ring { display: none; }
 .pf-page.pg-amorist [style*="gap:4px"] { flex-wrap: wrap; }

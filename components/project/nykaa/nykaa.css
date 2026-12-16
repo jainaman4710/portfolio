@@ -26,11 +26,6 @@
   background:var(--white); border-bottom:1px solid var(--pink-pale);
   display:flex; align-items:center; justify-content:space-between;
   padding:0 48px; height:60px;}
-.pf-page.pg-nykaa .nav-logo {font-family: var(--pf-serif); font-size:18px; font-weight:900; color:var(--pink);}
-.pf-page.pg-nykaa .nav-badge {font-size:11px; font-weight:600; background:var(--pink-pale); color:var(--pink); padding:4px 10px; border-radius:20px;}
-.pf-page.pg-nykaa .nav-links {display:flex; gap:28px;}
-.pf-page.pg-nykaa .nav-links a {font-size:13px; font-weight:500; color:var(--gray); text-decoration:none; transition:color 0.2s;}
-.pf-page.pg-nykaa .nav-links a:hover {color:var(--pink);}
 .pf-page.pg-nykaa .hero {background:linear-gradient(135deg, var(--dark) 0%, var(--dark2) 40%, #232A3B 100%);
   padding:80px 48px 90px; position:relative; overflow:hidden;}
 .pf-page.pg-nykaa .hero::before {content:''; position:absolute; top:-80px; right:-80px;
@@ -84,8 +79,6 @@
 .pf-page.pg-nykaa .sentiment-chip.neu .pct {color:#6B7280;}
 .pf-page.pg-nykaa .sentiment-chip .lbl {font-size:11px; font-weight:600; color:var(--gray); margin-top:2px;}
 .pf-page.pg-nykaa .wordcloud {display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:12px 0;}
-.pf-page.pg-nykaa .word-tag {padding:6px 14px; border-radius:20px; font-weight:600; cursor:default; transition:transform 0.15s;}
-.pf-page.pg-nykaa .word-tag:hover {transform:scale(1.08);}
 .pf-page.pg-nykaa .quotes-grid {display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:8px;}
 .pf-page.pg-nykaa .quote-card {background:var(--white); border-radius:14px; padding:22px; border-left:4px solid var(--pink);  position:relative;}
 .pf-page.pg-nykaa .quote-card::before {content:'\201C'; position:absolute; top:10px; right:16px; font-size:48px; color:var(--pink-pale); font-family: var(--pf-serif); line-height:1;}
@@ -178,7 +171,6 @@
 .pf-page.pg-nykaa .ps-chat-bubble {margin:4px 10px; padding:8px 10px; border-radius:12px; font-size:10px; line-height:1.4;}
 .pf-page.pg-nykaa .ps-chat-bubble.user {background:var(--pink); color:var(--white); border-bottom-right-radius:3px; max-width:85%; margin-left:auto;}
 .pf-page.pg-nykaa .ps-chat-bubble.bot {background:#EBD5DA; color:var(--dark); border-bottom-left-radius:3px; max-width:85%;}
-.pf-page.pg-nykaa .ps-result-chip {margin:2px 10px; background:var(--pink-ultra); border:1px solid var(--pink-pale); border-radius:8px; padding:6px 8px; font-size:10px; display:flex; justify-content:space-between; align-items:center;}
 .pf-page.pg-nykaa .ps-tryon-container {padding:10px;}
 .pf-page.pg-nykaa .ps-tryon-img {width:100%; height:140px; background:linear-gradient(135deg, #E8EEF9, #E8EEF9); border-radius:14px; display:flex; align-items:center; justify-content:center; font-size:40px; margin-bottom:8px; position:relative;}
 .pf-page.pg-nykaa .ps-tryon-dots {display:flex; gap:4px; justify-content:center; margin-bottom:8px;}
@@ -255,7 +247,6 @@
 .pf-page.pg-nykaa .hero-stats {animation-delay:0.4s;}
 @media (max-width:900px) {
 .pf-page.pg-nykaa nav {padding:0 20px;}
-.pf-page.pg-nykaa .nav-links {display:none;}
 .pf-page.pg-nykaa .hero {padding:48px 20px;}
 .pf-page.pg-nykaa .hero-stats {grid-template-columns:1fr 1fr;}
 .pf-page.pg-nykaa .section {padding:48px 20px;}
