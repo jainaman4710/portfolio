@@ -285,7 +285,7 @@ export function AmoristPage() {
               </span>
               {" "}
               <span style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
-                <span style={{ width: '10px', height: '10px', background: '#4C73B3', borderRadius: '2px', display: 'inline-block' }}></span>
+                <span style={{ width: '10px', height: '10px', background: '#8A90A0', borderRadius: '2px', display: 'inline-block' }}></span>
                 Mass
               </span>
             </div>
@@ -1697,7 +1697,7 @@ export function AmoristPage() {
             </span>
             {" "}
             <span style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
-              <span style={{ width: '18px', height: '2px', background: '#2E7D4F', display: 'inline-block' }}></span>
+              <span style={{ width: '18px', height: '2px', background: '#C4521F', display: 'inline-block' }}></span>
               Effective Selling Price
             </span>
           </div>
@@ -1832,7 +1832,7 @@ export function AmoristPage() {
               </span>
               {" "}
               <span style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
-                <span style={{ width: '10px', height: '10px', background: '#2E7D4F', borderRadius: '2px', display: 'inline-block' }}></span>
+                <span style={{ width: '10px', height: '10px', background: '#C4521F', borderRadius: '2px', display: 'inline-block' }}></span>
                 Click-Through Rate
               </span>
             </div>
@@ -2031,14 +2031,14 @@ export function AmoristPage() {
                   </div>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                  <div style={{ width: '12px', height: '12px', background: '#4C73B3', borderRadius: '2px', flexShrink: '0' }}></div>
+                  <div style={{ width: '12px', height: '12px', background: '#C4521F', borderRadius: '2px', flexShrink: '0' }}></div>
                   <div>
                     <div style={{ fontSize: '13px', fontWeight: '600' }}>Marketplace / Q-Commerce — 30%</div>
                     <div style={{ fontSize: '11px', color: 'var(--muted)' }}>Acquisition funnel • Tier 2–3 reach • impulse gifting</div>
                   </div>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                  <div style={{ width: '12px', height: '12px', background: '#D6E0F2', borderRadius: '2px', flexShrink: '0' }}></div>
+                  <div style={{ width: '12px', height: '12px', background: '#14958A', borderRadius: '2px', flexShrink: '0' }}></div>
                   <div>
                     <div style={{ fontSize: '13px', fontWeight: '600' }}>Offline Retail — 20%</div>
                     <div style={{ fontSize: '11px', color: 'var(--muted)' }}>Premium kiosks • sensory trial • trust signal</div>
@@ -2155,12 +2155,12 @@ export function AmoristPage() {
             </div>
             <div style={{ display: 'flex', gap: '16px', marginTop: '8px', fontSize: '10px', color: 'var(--muted)' }}>
               <span style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
-                <span style={{ width: '10px', height: '10px', background: '#1E4E9C', borderRadius: '2px', display: 'inline-block' }}></span>
+                <span style={{ width: '10px', height: '10px', background: '#8A90A0', borderRadius: '2px', display: 'inline-block' }}></span>
                 Current
               </span>
               {" "}
               <span style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
-                <span style={{ width: '10px', height: '10px', background: '#2E7D4F', borderRadius: '2px', display: 'inline-block' }}></span>
+                <span style={{ width: '10px', height: '10px', background: '#1E4E9C', borderRadius: '2px', display: 'inline-block' }}></span>
                 Year 3 Target
               </span>
             </div>
