@@ -2,8 +2,8 @@
  * Project-page theme. Everything is scoped under .pf-page so it never touches the home page.
  * Rules: site palette only; Source Serif 4 (600) for headings, Hanken Grotesk (400, 600) for everything else
  * including numbers (tabular figures); no italics, all-caps, shadows or gradients; corners 6px and 10px;
- * spacing steps 8, 16, 24, 48. Brand accent (--pf-accent, set per page) is used only for the short rule above
- * the title and for the one key stat. Chart colours live in lib/chart-theme.ts.
+ * spacing steps 8, 16, 24, 48. Shared accent (--pf-accent) is used for the short rule above
+ * the title and key highlights. Chart colours live in lib/chart-theme.ts.
  */
 
 @font-face {
@@ -64,6 +64,7 @@
   --pf-blue-hover: #163C7A;
   --pf-line: #EBD5DA;
   --pf-accent: var(--pf-blue);
+  --pf-blue-soft: #E8EEF9;
 
   --pf-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --pf-sans: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -168,3 +169,220 @@
   padding: 8px 12px; border-radius: var(--pf-r-sm); white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .2s; z-index: 999;
 }
 .pf-page [data-tip]:hover::after { opacity: 1; }
+
+/* Unified portfolio colours for the ported project pages.
+ * The shell adds pf-unified to every project. The extra specificity deliberately
+ * beats the old page-scoped rules regardless of Next.js stylesheet import order.
+ * Layout, semantic status colours, product mockups and diagrams are
+ * kept intact. These rules only normalize the surrounding interface.
+ */
+main.pf-page.pf-unified {
+  background: var(--pf-page);
+  color: var(--pf-text);
+  --pf-accent: var(--pf-blue);
+}
+
+/* One light hero treatment, including pages with an ID instead of a class. */
+main.pf-page.pf-unified :is(.hero, .pf-hero, #hero) {
+  background: var(--pf-page);
+  color: var(--pf-text);
+  border-color: var(--pf-line);
+}
+main.pf-page.pf-unified .hero::before { background: none; }
+main.pf-page.pf-unified :is(.hero, .pf-hero, #hero) h1 { color: var(--pf-text); }
+main.pf-page.pf-unified :is(.hero, #hero) h1 :is(em, span:not(.outline)) { color: var(--pf-blue); }
+main.pf-page.pf-unified :is(.hero, #hero) :is(.hero-tag, .hero-eyebrow) {
+  color: var(--pf-blue);
+  border-color: var(--pf-line);
+}
+main.pf-page.pf-unified :is(.hero, #hero) .hero-tag,
+main.pf-page.pf-unified:not(.pg-linguafly) :is(.hero, #hero) .hero-eyebrow {
+  background: var(--pf-blue-soft);
+}
+main.pf-page.pf-unified :is(.hero, #hero) :is(.hero-sub, .hero-desc, .hero-tagline, .hero-meta-chip) {
+  color: var(--pf-soft);
+}
+main.pf-page.pf-unified .hero .eyebrow { color: var(--pf-blue); }
+
+/* Match card surfaces and hero metrics across the imported layouts. */
+main.pf-page.pf-unified .hero-kpi,
+main.pf-page.pf-unified .hero .hero-stat,
+main.pf-page.pf-unified .hero .stat-card,
+main.pf-page.pf-unified .hero-cards .hcard {
+  background: var(--pf-surface);
+  border-color: var(--pf-line);
+}
+/* The GNN metrics previously had no card treatment; keep their open layout. */
+main.pf-page.pf-unified.pg-gnn .hero .hero-stat { background: transparent; }
+main.pf-page.pf-unified :is(.hero, #hero) :is(.hero-kpi-val, .hero-stat .val, .hero-stat .num, .stat-num, .stat-val, .hv, .sv),
+main.pf-page.pf-unified.pg-ipl .facts b {
+  color: var(--pf-blue);
+}
+main.pf-page.pf-unified :is(.hero, #hero) :is(.hero-kpi-lbl, .hero-stat .lbl, .hero-stat .desc, .stat-label, .hl, .hs) {
+  color: var(--pf-soft);
+}
+main.pf-page.pf-unified.pg-gnn .hero p { color: var(--pf-soft); }
+main.pf-page.pf-unified.pg-amorist .hero-kpi { border: 1px solid var(--pf-line); }
+main.pf-page.pf-unified.pg-nykaa .hero-meta-item .label { color: var(--pf-soft); }
+main.pf-page.pf-unified.pg-nykaa .hero-meta-item .value { color: var(--pf-text); }
+main.pf-page.pf-unified.pg-nykaa .hero-divider { background: var(--pf-line); }
+main.pf-page.pf-unified.pg-autoencoder .hero .badge {
+  background: var(--pf-blue-soft);
+  color: var(--pf-blue);
+  border-color: var(--pf-line);
+}
+main.pf-page.pf-unified.pg-linguafly .hsc-hd {
+  background: var(--pf-blue-soft);
+  color: var(--pf-blue);
+}
+main.pf-page.pf-unified.pg-vr .hero-cards .hcard::before { background: var(--pf-blue); }
+main.pf-page.pf-unified.pg-vr .btp-stamp { background: var(--pf-blue); }
+main.pf-page.pf-unified.pg-vr .btp-stamp .bs-badge { background: var(--pf-blue-hover); }
+main.pf-page.pf-unified.pg-mirage .stat-strip { background: var(--pf-surface); border-block: 1px solid var(--pf-line); }
+main.pf-page.pf-unified.pg-mirage .stat-strip .stat-item { border-color: var(--pf-line); }
+main.pf-page.pf-unified.pg-mirage .stat-strip .stat-num { color: var(--pf-blue); }
+main.pf-page.pf-unified.pg-mirage .stat-strip .stat-label { color: var(--pf-soft); }
+
+/* Shared primary and secondary hero actions. */
+main.pf-page.pf-unified :is(.hero, #hero) :is(.btn-primary, .btn-p) {
+  background: var(--pf-blue);
+  color: var(--pf-surface);
+  border-color: var(--pf-blue);
+}
+main.pf-page.pf-unified :is(.hero, #hero) :is(.btn-primary, .btn-p):hover {
+  background: var(--pf-blue-hover);
+  color: var(--pf-surface);
+}
+main.pf-page.pf-unified :is(.hero, #hero) :is(.btn-outline, .btn-o, .btn-g) {
+  background: var(--pf-surface);
+  color: var(--pf-blue);
+  border: 1px solid var(--pf-blue);
+}
+main.pf-page.pf-unified :is(.hero, #hero) :is(.btn-outline, .btn-o, .btn-g):hover {
+  background: var(--pf-blue-soft);
+  color: var(--pf-blue-hover);
+}
+
+/* Section labels and navigation use the same blue accent. */
+main.pf-page.pf-unified :is(.section-tag, .section-label, .sec-eyebrow, .sec-lbl, .eyebrow) {
+  color: var(--pf-blue);
+}
+main.pf-page.pf-unified nav {
+  background: var(--pf-surface);
+  color: var(--pf-text);
+  border-bottom: 1px solid var(--pf-line);
+}
+main.pf-page.pf-unified nav :is(.nav-logo, .nav-name, .nav-brand, .nav-title) { color: var(--pf-blue); }
+main.pf-page.pf-unified nav :is(a, .nav-link) { color: var(--pf-soft); }
+main.pf-page.pf-unified nav :is(a, .nav-link):is(:hover, .active) {
+  background: var(--pf-blue-soft);
+  color: var(--pf-blue);
+}
+
+/* Bring large decorative section treatments back to the light page theme. */
+main.pf-page.pf-unified.pg-vr :is(#abstract, #objective1, #objective3) { background: var(--pf-surface); }
+main.pf-page.pf-unified.pg-vr .hmeta-pill { background: var(--pf-surface); }
+main.pf-page.pf-unified.pg-vr #methodology { background: var(--pf-page); }
+main.pf-page.pf-unified.pg-vr #conclusions { background: var(--pf-page); color: var(--pf-text); }
+main.pf-page.pf-unified.pg-vr #conclusions .sec-lbl { color: var(--pf-blue); }
+main.pf-page.pf-unified.pg-vr #conclusions .sec-lbl::before { background: var(--pf-blue); }
+main.pf-page.pf-unified.pg-vr #conclusions h2.sec-t { color: var(--pf-text); }
+main.pf-page.pf-unified.pg-vr #conclusions :is(.ccon, .cov) {
+  background: var(--pf-surface);
+  border-color: var(--pf-line);
+}
+main.pf-page.pf-unified.pg-vr #conclusions .ccon:hover { background: var(--pf-blue-soft); }
+main.pf-page.pf-unified.pg-vr #conclusions .ccon .cn { color: var(--pf-blue); }
+main.pf-page.pf-unified.pg-vr #conclusions :is(.ccon h3, .cov .bq) { color: var(--pf-text); }
+main.pf-page.pf-unified.pg-vr #conclusions :is(.ccon p, .cov p) { color: var(--pf-soft); }
+
+/* Uniform page footers, with explicit fixes for former dark-background text. */
+main.pf-page.pf-unified footer {
+  background: var(--pf-surface);
+  color: var(--pf-soft);
+  border-top: 1px solid var(--pf-line);
+}
+main.pf-page.pf-unified footer a { color: var(--pf-blue); }
+main.pf-page.pf-unified.pg-amorist footer .footer-brand,
+main.pf-page.pf-unified.pg-nykaa footer .footer-left .name { color: var(--pf-text); }
+main.pf-page.pf-unified.pg-amorist footer .footer-sub,
+main.pf-page.pf-unified.pg-nykaa footer :is(.detail, .org) { color: var(--pf-soft); }
+/* Amorist's footer has a legacy inline light-blue colour for this line. */
+main.pf-page.pf-unified.pg-amorist footer .footer-sub strong { color: var(--pf-text) !important; }
+main.pf-page.pf-unified.pg-nykaa footer .comp,
+main.pf-page.pf-unified.pg-vr footer span { color: var(--pf-blue); }
+
+/* Reference palette: light surfaces, blue highlights, no decorative dark panels.
+ * Keep diagrams and product previews outside these selectors. */
+main.pf-page.pf-unified {
+  --pf-grey: #8A90A0;
+  --pf-good: #2E7D4F;
+  --pf-bad: #B3382C;
+  --pf-orange: #C4521F;
+  --pf-teal: #14958A;
+  --pf-violet: #8E4FB0;
+  --pf-gold: #A8861A;
+  color-scheme: light;
+}
+main.pf-page.pf-unified :is(.hero, #hero)::after { background: none; }
+main.pf-page.pf-unified :is(.card, .pf-card, .chart-card, .chart-wrap, .pf-chart, .hero-stat, .hero-kpi, .stat-card, .hcard) { box-shadow: none; }
+main.pf-page.pf-unified :is(.card, .pf-card, .chart-card, .chart-wrap, .hero-stat, .hero-kpi, .hcard):hover { box-shadow: none; }
+main.pf-page.pf-unified :is(.section-title, .sec-title, .sec-t) { color: var(--pf-text); }
+main.pf-page.pf-unified .sec-eyebrow-line { background: var(--pf-blue); }
+main.pf-page.pf-unified :is(.hero, #hero) .hero-ring { border-color: var(--pf-line) !important; }
+main.pf-page.pf-unified.pg-gnn { --accent: var(--pf-blue); }
+main.pf-page.pf-unified.pg-gnn :is(.stat-card, .deploy-card) { background: var(--pf-surface); color: var(--pf-text); border: 1px solid var(--pf-line); }
+main.pf-page.pf-unified.pg-gnn .stat-card .big { color: var(--pf-blue); }
+main.pf-page.pf-unified.pg-gnn .stat-card .small { color: var(--pf-soft); opacity: 1; }
+main.pf-page.pf-unified.pg-gnn .deploy-card h3 { color: var(--pf-text); }
+main.pf-page.pf-unified.pg-gnn :is(.deploy-link, .tab-chip) { background: var(--pf-blue-soft); color: var(--pf-blue); border-color: var(--pf-line); }
+main.pf-page.pf-unified.pg-gnn .deploy-link:hover { background: var(--pf-blue); color: var(--pf-surface); }
+main.pf-page.pf-unified.pg-electromart .result-hero { background: var(--pf-surface); border-color: var(--pf-line); }
+main.pf-page.pf-unified.pg-electromart :is(.bg-gold, .bg-blue) { background: var(--pf-blue); }
+main.pf-page.pf-unified.pg-electromart .bg-cyan { background: var(--pf-teal); }
+main.pf-page.pf-unified.pg-electromart .bg-purple { background: var(--pf-violet); }
+main.pf-page.pf-unified.pg-electromart .bg-green { background: var(--pf-good); }
+main.pf-page.pf-unified.pg-electromart .bg-red { background: var(--pf-bad); }
+main.pf-page.pf-unified.pg-electromart .bg-muted { background: var(--pf-grey); }
+main.pf-page.pf-unified.pg-nykaa :is(.market-size-card, .metric-card.l0) { background: var(--pf-surface); border: 1px solid var(--pf-line); }
+main.pf-page.pf-unified.pg-nykaa .market-size-card :is(.msc-year, .msc-arrow) { color: var(--pf-soft); }
+main.pf-page.pf-unified.pg-nykaa .market-size-card .msc-arrow span { color: var(--pf-soft) !important; }
+main.pf-page.pf-unified.pg-nykaa .market-size-card .msc-val,
+main.pf-page.pf-unified.pg-nykaa .metric-card.l0 .metric-target { color: var(--pf-blue); }
+main.pf-page.pf-unified.pg-nykaa .metric-card.l0 .metric-type { color: var(--pf-soft); }
+main.pf-page.pf-unified.pg-nykaa .metric-card.l0 .metric-name { color: var(--pf-text); }
+main.pf-page.pf-unified.pg-nykaa .sentiment-chip.neg .pct { color: var(--pf-bad); }
+main.pf-page.pf-unified.pg-nykaa .sentiment-chip.pos .pct { color: var(--pf-good); }
+main.pf-page.pf-unified.pg-nykaa .sentiment-chip.neu .pct { color: var(--pf-soft); }
+main.pf-page.pf-unified.pg-nykaa .persona-header { background: var(--pf-blue-soft); }
+main.pf-page.pf-unified.pg-nykaa .rice-table th,
+main.pf-page.pf-unified.pg-amorist :is(.scent-tbl, .fin-tbl) th,
+main.pf-page.pf-unified.pg-vr :is(.datable, .ct) th { background: var(--pf-page); color: var(--pf-text); border-color: var(--pf-line); }
+main.pf-page.pf-unified.pg-amorist :is(.oliver-strip, .pt-hero, .lt-curator) { background: var(--pf-surface); border-color: var(--pf-line); }
+main.pf-page.pf-unified.pg-amorist :is(.oliver-title, .os-phase-lbl, .pt-hero .ptier-price, .lt-curator .lt-tier-name) { color: var(--pf-blue); }
+main.pf-page.pf-unified.pg-amorist .os-loyalty-type { color: var(--pf-text); }
+main.pf-page.pf-unified.pg-amorist :is(.os-desc, .pt-hero .ptier-name, .pt-hero .ptier-desc, .lt-curator .lt-tier-sub, .lt-curator .lt-perk) { color: var(--pf-soft); }
+main.pf-page.pf-unified.pg-amorist .pt-hero .ptier-role-lbl { background: var(--pf-blue-soft); color: var(--pf-blue); }
+main.pf-page.pf-unified.pg-amorist .oliver-stage { background: var(--pf-page); border-color: var(--pf-line); }
+main.pf-page.pf-unified.pg-vr :is(.obj-statement, .sdv) { background: var(--pf-surface); color: var(--pf-text); border-color: var(--pf-blue); }
+main.pf-page.pf-unified.pg-vr .obj-statement .os-label,
+main.pf-page.pf-unified.pg-vr .sdv .dr { color: var(--pf-blue); }
+main.pf-page.pf-unified.pg-vr .obj-statement .os-text { color: var(--pf-soft); }
+main.pf-page.pf-unified.pg-vr :is(.dvp.ent, .dvp.con) { background: var(--pf-surface); }
+main.pf-page.pf-unified.pg-vr .afill { background: var(--pf-blue); }
+main.pf-page.pf-unified.pg-vr .afill.poor { background: var(--pf-bad); }
+main.pf-page.pf-unified.pg-vr .afill.marg { background: var(--pf-gold); }
+main.pf-page.pf-unified.pg-linguafly::before { background: none; }
+main.pf-page.pf-unified.pg-mirage .hero-grid { background-image: none; }
+
+/* Ranked HTML bar charts use one focus colour instead of unrelated hues. */
+main.pf-page.pf-unified.pg-electromart :is(#productBars, #budgetBars, #invBars, #kpiBars, #coefBars, #corrBars) .bar-fill { background: var(--pf-grey); }
+main.pf-page.pf-unified.pg-electromart :is(#productBars, #invBars) .bar-row:first-child .bar-fill,
+main.pf-page.pf-unified.pg-electromart :is(#budgetBars, #kpiBars, #coefBars) .bar-fill.bg-gold,
+main.pf-page.pf-unified.pg-electromart #corrBars :is(.bg-gold, .bg-cyan) { background: var(--pf-blue); }
+main.pf-page.pf-unified.pg-electromart :is(#corrBars, #coefBars) .bar-fill.bg-red { background: var(--pf-bad); }
+main.pf-page.pf-unified.pg-electromart :is(#productBars, #budgetBars, #invBars, #kpiBars, #coefBars, #corrBars) .bar-fill span { color: var(--pf-text); }
+main.pf-page.pf-unified.pg-electromart :is(#productBars, #invBars) .bar-row:first-child .bar-fill span,
+main.pf-page.pf-unified.pg-electromart :is(#budgetBars, #kpiBars, #coefBars) .bar-fill.bg-gold span,
+main.pf-page.pf-unified.pg-electromart #corrBars :is(.bg-gold, .bg-cyan, .bg-red) span,
+main.pf-page.pf-unified.pg-electromart #coefBars .bar-fill.bg-red span { color: var(--pf-surface); }
