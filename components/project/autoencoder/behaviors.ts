@@ -8,6 +8,8 @@ import { Chart } from "chart.js/auto"
 export function initAutoencoder() {
   let alive = true
   const timers = []
+  // Every delayed call goes through here so that cleanup can cancel it
+  const later = (f, ms) => { timers.push(setTimeout(() => { if (alive) f() }, ms)) }
   const raf = (f) => requestAnimationFrame((t) => { if (alive) f(t) })
   const root = document.querySelector(".pg-autoencoder")
   const charts = []
@@ -243,7 +245,7 @@ function animateBars() {
     const target = el.style.width;
     el.style.width = '0%';
     raf(() => {
-      setTimeout(() => { el.style.width = target; }, 200);
+      later(() => { el.style.width = target; }, 200);
     });
   });
 }
@@ -332,7 +334,7 @@ function animateBars() {
     const s = FP_STEPS[fpCurrent];
     const content = document.getElementById('fp-content');
     content.style.opacity = 0;
-    setTimeout(() => {
+    later(() => {
       content.innerHTML = `
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.25rem;">
           <div>
@@ -364,7 +366,7 @@ function animateBars() {
   function fpPrev() { fpCurrent = (fpCurrent-1+FP_STEPS.length) % FP_STEPS.length; renderFP(); }
   function fpGoto(n) { fpCurrent = n; renderFP(); }
 
-  setTimeout(renderFP, 300);
+  later(renderFP, 300);
   
   const onClick = (e) => {
     const t = e.target
@@ -375,11 +377,10 @@ function animateBars() {
     if (lb) { showLayerDetail(lb.dataset.id); return }
     const dot = t.closest("[data-fpgoto]")
     if (dot) { fpGoto(+dot.dataset.fpgoto); return }
-    const b = t.closest("button")
-    if (b && root && root.contains(b) && b.closest("#fp-dots") == null) {
-      const txt = b.textContent || ""
-      if (txt.includes("Prev")) fpPrev()
-      else if (txt.includes("Next")) fpNext()
+    const nav = t.closest("[data-fp]")
+    if (nav && root && root.contains(nav)) {
+      if (nav.dataset.fp === "prev") fpPrev()
+      else if (nav.dataset.fp === "next") fpNext()
     }
   }
   const onChange = (e) => { if (e.target && e.target.id === "hp-param") updateHPChart() }
@@ -387,6 +388,7 @@ function animateBars() {
   document.addEventListener("change", onChange)
   return () => {
     alive = false
+    timers.forEach(clearTimeout)
     document.removeEventListener("click", onClick)
     document.removeEventListener("change", onChange)
     charts.forEach((c) => c.destroy())
