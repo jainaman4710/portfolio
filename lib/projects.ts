@@ -158,7 +158,7 @@ export const projects: Project[] = [
       { value: "1.65M", label: "order records analysed" },
     ],
     tools: ["Python", "Ridge regression", "Gradient ascent", "dCor"],
-    thumbnail: thumbnailPath("electromart-budget-optimisation-thumbnail.png"),
+    thumbnail: thumbnailPath("electromart-budget-optimisation-thumbnail-cropped.png"),
     thumbnailBg: "#F3F5F7",
     href: "/projects/electromart-analytics",
   },
