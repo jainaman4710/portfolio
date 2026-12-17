@@ -238,10 +238,6 @@ main.pf-page.pf-unified.pg-linguafly .hsc-hd {
 main.pf-page.pf-unified.pg-vr .hero-cards .hcard::before { background: var(--pf-blue); }
 main.pf-page.pf-unified.pg-vr .btp-stamp { background: var(--pf-blue); }
 main.pf-page.pf-unified.pg-vr .btp-stamp .bs-badge { background: var(--pf-blue-hover); }
-main.pf-page.pf-unified.pg-mirage .stat-strip { background: var(--pf-surface); border-block: 1px solid var(--pf-line); }
-main.pf-page.pf-unified.pg-mirage .stat-strip .stat-item { border-color: var(--pf-line); }
-main.pf-page.pf-unified.pg-mirage .stat-strip .stat-num { color: var(--pf-blue); }
-main.pf-page.pf-unified.pg-mirage .stat-strip .stat-label { color: var(--pf-soft); }
 
 /* Shared primary and secondary hero actions. */
 main.pf-page.pf-unified :is(.hero, #hero) :is(.btn-primary, .btn-p) {
@@ -263,22 +259,10 @@ main.pf-page.pf-unified :is(.hero, #hero) :is(.btn-outline, .btn-o, .btn-g):hove
   color: var(--pf-blue-hover);
 }
 
-/* Section labels and navigation use the same blue accent. */
+/* Section labels use the same blue accent. */
 main.pf-page.pf-unified :is(.section-tag, .section-label, .sec-eyebrow, .sec-lbl, .eyebrow) {
   color: var(--pf-blue);
 }
-main.pf-page.pf-unified nav {
-  background: var(--pf-surface);
-  color: var(--pf-text);
-  border-bottom: 1px solid var(--pf-line);
-}
-main.pf-page.pf-unified nav :is(.nav-logo, .nav-name, .nav-brand, .nav-title) { color: var(--pf-blue); }
-main.pf-page.pf-unified nav :is(a, .nav-link) { color: var(--pf-soft); }
-main.pf-page.pf-unified nav :is(a, .nav-link):is(:hover, .active) {
-  background: var(--pf-blue-soft);
-  color: var(--pf-blue);
-}
-
 /* Bring large decorative section treatments back to the light page theme. */
 main.pf-page.pf-unified.pg-vr :is(#abstract, #objective1, #objective3) { background: var(--pf-surface); }
 main.pf-page.pf-unified.pg-vr .hmeta-pill { background: var(--pf-surface); }
@@ -373,7 +357,6 @@ main.pf-page.pf-unified.pg-vr .afill { background: var(--pf-blue); }
 main.pf-page.pf-unified.pg-vr .afill.poor { background: var(--pf-bad); }
 main.pf-page.pf-unified.pg-vr .afill.marg { background: var(--pf-gold); }
 main.pf-page.pf-unified.pg-linguafly::before { background: none; }
-main.pf-page.pf-unified.pg-mirage .hero-grid { background-image: none; }
 
 /* Ranked HTML bar charts use one focus colour instead of unrelated hues. */
 main.pf-page.pf-unified.pg-electromart :is(#productBars, #budgetBars, #invBars, #kpiBars, #coefBars, #corrBars) .bar-fill { background: var(--pf-grey); }
