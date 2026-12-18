@@ -1,6 +1,8 @@
 import { ProjectPage } from "../project-page"
 import { Fragment } from "react"
 import { ClassTabs } from "../class-tabs"
+import { PhaseTimeline } from "./phase-timeline"
+import { BrandLogo } from "./brand-logos"
 import "./vr.css"
 
 export const vrMeta = {
@@ -16,13 +18,8 @@ export function VrPage() {
         <div className="hbg2"></div>
         <div className="hero-inner">
           <div className="fu">
-            <div className="btp-stamp">
-              <span className="bs-badge">BTP</span>
-              {" "}
-              <span className="bs-text">Bachelor’s Thesis Project  •  Aman Tater</span>
-            </div>
             <h1 className="hero-t">
-              Exploring VR Adoption
+              BTP: Exploring VR Adoption
               {" "}
               <em>Divergence</em>
               {" "}
@@ -33,7 +30,7 @@ export function VrPage() {
               {" "}
               <abbr title="Virtual Reality">VR</abbr>
               {" "}
-              adoption accelerates at 24–34%
+              adoption accelerates at 24-34%
               {" "}
               <abbr title="Compound Annual Growth Rate">CAGR</abbr>
               {" "}
@@ -41,26 +38,7 @@ export function VrPage() {
               case studies, and producer strategy analysis across three interconnected research objectives.
             </p>
             <div className="hero-meta">
-              <div className="hmeta-pill">
-                👤
-                {" "}
-                <strong>Aman Tater</strong>
-              </div>
-              <div className="hmeta-pill">
-                🏛 Mechanical Engineering  •
-                {" "}
-                <abbr title="Indian Institute of Technology">IIT</abbr>
-                {" "}
-                Kharagpur
-              </div>
-              <div className="hmeta-pill">
-                📊
-                {" "}
-                <em>n</em>
-                {" "}
-                = 144 respondents
-              </div>
-              <div className="hmeta-pill">📅 Session 2025‑26</div>
+              <div className="hmeta-pill"><span>🎓 Supervisor: <strong>Prof. Kaushal Kumar Bhagat</strong>, ATDC, IIT Kharagpur</span></div>
             </div>
             <div className="cta-row">
               <a href="#objective1" className="btn-p">Survey Analysis ↓</a>
@@ -70,7 +48,7 @@ export function VrPage() {
           </div>
           <div className="hero-cards fu fu2">
             <div className="hcard blue">
-              <div className="hv">24–34%</div>
+              <div className="hv">24-34%</div>
               <div className="hl">
                 Enterprise VR
                 {" "}
@@ -81,7 +59,7 @@ export function VrPage() {
               <div className="hs">54.7% of total VR revenue is B2B • Projected 60% by 2030</div>
             </div>
             <div className="hcard red">
-              <div className="hv">−10–12%</div>
+              <div className="hv">−10-12%</div>
               <div className="hl">
                 Consumer Headset Shipments
                 {" "}
@@ -97,7 +75,7 @@ export function VrPage() {
                 Survey Model
                 {" "}
                 <em>R</em>
-                ² — Variance Explained
+                ²: Variance Explained
               </div>
               <div className="hs">Strong predictive baseline for an emerging technology category</div>
             </div>
@@ -106,7 +84,6 @@ export function VrPage() {
       </section>
       <section id="abstract">
         <div className="si">
-          <div className="sec-lbl">Overview</div>
           <h2 className="sec-t">Research Abstract</h2>
           <p className="sec-desc">
             Virtual Reality presents a compelling paradox in contemporary technology markets: enterprise
@@ -119,27 +96,26 @@ export function VrPage() {
               <div className="dvl">Enterprise VR (B2B)</div>
               <div className="dvv">54.7%</div>
               <div className="dvd">
-                Share of total VR revenue in 2024 — projected to reach 60% by 2030. Driven by quantifiable
+                Share of total VR revenue in 2024, projected to reach 60% by 2030. Driven by quantifiable
                 {" "}
                 <abbr title="Return on Investment">ROI</abbr>
                 {" "}
                 in training, simulation, and design visualisation contexts.
               </div>
-              <div className="dvtr">↑ 24–34% CAGR • ROI-driven adoption</div>
+              <div className="dvtr">↑ 24-34% CAGR • ROI-driven adoption</div>
             </div>
             <div className="dvp con">
               <div className="dvl">Consumer VR (B2C)</div>
-              <div className="dvv">−10–12%</div>
+              <div className="dvv">−10-12%</div>
               <div className="dvd">
                 Year-over-year headset shipment decline in 2024, despite Meta’s sustained hardware
-                subsidisation exceeding USD 83B in cumulative Reality Labs operating losses (2020–2025).
+                subsidisation exceeding USD 83B in cumulative Reality Labs operating losses (2020-2025).
               </div>
               <div className="dvtr">↓ Stagnant • Price-value gap unresolved</div>
             </div>
           </div>
           <div className="abs-grid">
             <div className="ocard fu fu1">
-              <div className="onum">01</div>
               <div className="otag rose">Consumer Survey</div>
               <h3>Barriers &amp; Drivers of Consumer VR Adoption</h3>
               <p>
@@ -161,15 +137,14 @@ export function VrPage() {
               </p>
             </div>
             <div className="ocard fu fu2">
-              <div className="onum">02</div>
               <div className="otag blue">Cross-Technology</div>
               <h3>B2B vs. B2C Purchasing Decision Dimensions</h3>
               <p>
-                Case studies of Personal Computers (1950–present), Electric Vehicles (1996–present), and
+                Case studies of Personal Computers (1950 to present), Electric Vehicles (1996 to present), and
                 {" "}
                 <abbr title="Artificial Intelligence">AI</abbr>
                 {" "}
-                Tools (2022–present) reveal that B2B adoption is
+                Tools (2022 to present) reveal that B2B adoption is
                 {" "}
                 <abbr title="Return on Investment">ROI</abbr>
                 -led; B2C requires subsidies, zero-friction access, or institutional diffusion. Consumer VR
@@ -177,7 +152,6 @@ export function VrPage() {
               </p>
             </div>
             <div className="ocard fu fu3">
-              <div className="onum">03</div>
               <div className="otag gold">Producer Strategy</div>
               <h3>Segmentation, Pricing &amp; Market Positioning</h3>
               <p>
@@ -192,54 +166,89 @@ export function VrPage() {
       </section>
       <section id="methodology">
         <div className="si">
-          <div className="sec-lbl">Research Design</div>
-          <h2 className="sec-t">Methodology</h2>
+          <h2 className="sec-t">Methodology Overview</h2>
           <p className="sec-desc">
-            A pragmatist mixed-methods design guided by the principle that knowledge generation should use
-            whatever combination of methods best serves the research question. Each methodology is matched
-            to its corresponding objective.
+            This research uses a mixed-methods design that combines secondary research, primary quantitative research and
+            primary qualitative research. A pragmatist orientation guides it: knowledge should be generated with whatever
+            combination of methods best serves the research question. Each objective therefore has its own method, described
+            in full at the start of that objective below.
           </p>
-          <div className="mflow">
-            <div className="mstep">
+          <div className="mo-grid">
+            <a className="mo-card" href="#objective1-method">
+              <h3>Objective 1: survey and literature review</h3>
+              <p>Systematic literature review, then a stratified consumer survey (<em>n</em> = 144) on an extended UTAUT2 framework, analysed with KMO and Bartlett’s tests, Cronbach’s α, one-way ANOVA and SEM path analysis.</p>
+              <span className="mo-go">Read the method</span>
+            </a>
+            <a className="mo-card" href="#objective2-method">
+              <h3>Objective 2: cross-technology case studies</h3>
+              <p>Personal computers, electric vehicles and AI tools, each analysed with the same five-part framework so that B2B and B2C purchasing patterns can be compared.</p>
+              <span className="mo-go">Read the method</span>
+            </a>
+            <a className="mo-card" href="#objective3-method">
+              <h3>Objective 3: producer strategy case studies</h3>
+              <p>Meta, Sony and HTC, chosen from five eligible manufacturers for strategic contrast, each followed through four phases and judged on four strategic levers.</p>
+              <span className="mo-go">Read the method</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section id="objective1">
+        <div className="si">
+          <h2 className="sec-t">Objective 1: Consumer VR Adoption Barriers, Drivers and Survey Analysis</h2>
+          <div className="obj-statement">
+            <div className="os-text">
+              To identify and assess the key barriers and drivers influencing consumer VR adoption across
+              affordability, content availability, use-case clarity, and technical complexity dimensions
+              through combined analysis of market research, consumer studies, and primary survey data (
+              <em>n</em>
+              {" "}
+              = 144) using an extended UTAUT2 framework.
+            </div>
+          </div>
+<div className="mblock" id="objective1-method">
+            <h3 className="sub-t">Methodology</h3>
+            <p className="body-p" style={{ marginBottom: '.8rem' }}>
+              <strong>Secondary research phase.</strong> A systematic literature review of consumer VR research, market
+              studies on consumer perception, and published reports on consumer technology adoption barriers. The search
+              covers academic databases (Google Scholar, EBSCO), market research publications (IDC, MarketsandMarkets,
+              Gartner) and industry analyses, to identify barrier categories across affordability, content availability,
+              technical complexity and use-case clarity.
+            </p>
+            <p className="body-p" style={{ marginBottom: '1.2rem' }}>
+              <strong>Primary research phase.</strong> A quantitative survey of consumer respondents using stratified
+              sampling, dividing the population into VR-experienced users (have tried or owned VR) and non-experienced
+              users, so that both segments are represented. The instrument uses Likert-scale items that rate adoption
+              barriers and enabling factors, and it measures eight independent constructs plus the dependent variable,
+              Behavioural Intention.
+            </p>
+            <div className="mflow">
+<div className="mstep">
               <div className="mnum s1">1</div>
               <h4>Literature Review</h4>
               <p>
-                Systematic review of consumer VR adoption research, IDC/Gartner market reports, and academic
-                databases (Google Scholar, EBSCO) on adoption barriers and technology diffusion theory.
+                Consumer VR adoption research, IDC and Gartner reports, and diffusion theory.
               </p>
             </div>
-            <div className="marr">→</div>
-            <div className="mstep">
+<div className="marr">→</div>
+<div className="mstep">
               <div className="mnum s2">2</div>
               <h4>Quantitative Survey</h4>
               <p>
-                Stratified sampling across VR-experienced and non-experienced consumers. 144 valid responses
-                on a 7-point Likert scale across 8 independent constructs plus the dependent variable.
+                Stratified sample, 144 valid responses, 7-point Likert items on 8 constructs.
               </p>
             </div>
-            <div className="marr">→</div>
-            <div className="mstep">
+<div className="marr">→</div>
+<div className="mstep">
               <div className="mnum s3">3</div>
               <h4>Statistical Analysis</h4>
               <p>
-                KMO/Bartlett’s suitability → Cronbach’s α reliability → One-way ANOVA → SEM Path Analysis →
-                Mediation and Moderation analyses.
+                KMO and Bartlett, Cronbach’s α, ANOVA, SEM, mediation and moderation.
               </p>
             </div>
-            <div className="marr">→</div>
-            <div className="mstep">
-              <div className="mnum s4">4</div>
-              <h4>Case Study Analysis</h4>
-              <p>
-                A consistent four-lever analytical framework applied to PC, EV, AI (Obj. 2) and Meta, Sony,
-                HTC (Obj. 3) to ensure cross-case comparability.
-              </p>
-            </div>
-          </div>
-          <div className="fbox">
+</div>
+            <div className="fbox">
             <div>
-              <div className="flbl">Theoretical Foundation</div>
-              <div className="ftitle">Extended UTAUT2 Framework</div>
+                            <div className="ftitle">Extended UTAUT2 Framework</div>
               <p className="fdesc">
                 The survey operationalises the
                 {" "}
@@ -254,35 +263,35 @@ export function VrPage() {
               <div className="cgrid">
                 <div className="cpill">
                   <span className="ccode">PE</span>
-                  <span className="cname">Performance Expectancy — Use-Case Clarity</span>
+                  <span className="cname">Performance Expectancy: Use-Case Clarity</span>
                 </div>
                 <div className="cpill">
                   <span className="ccode">EE</span>
-                  <span className="cname">Effort Expectancy — Technical Complexity</span>
+                  <span className="cname">Effort Expectancy: Technical Complexity</span>
                 </div>
                 <div className="cpill">
                   <span className="ccode">PV</span>
-                  <span className="cname">Price Value — Affordability &amp; Justification</span>
+                  <span className="cname">Price Value: Affordability &amp; Justification</span>
                 </div>
                 <div className="cpill">
                   <span className="ccode">FC</span>
-                  <span className="cname">Facilitating Conditions — Infrastructure Barriers</span>
+                  <span className="cname">Facilitating Conditions: Infrastructure Barriers</span>
                 </div>
                 <div className="cpill">
                   <span className="ccode">HM</span>
-                  <span className="cname">Hedonic Motivation — The Fun Factor</span>
+                  <span className="cname">Hedonic Motivation: The Fun Factor</span>
                 </div>
                 <div className="cpill">
                   <span className="ccode">SR</span>
-                  <span className="cname">Somatic Risk — Physical Discomfort ★</span>
+                  <span className="cname">Somatic Risk: Physical Discomfort ★</span>
                 </div>
                 <div className="cpill">
                   <span className="ccode">EM</span>
-                  <span className="cname">Ecosystem Maturity — Content Quality ★</span>
+                  <span className="cname">Ecosystem Maturity: Content Quality ★</span>
                 </div>
                 <div className="cpill">
                   <span className="ccode">TR</span>
-                  <span className="cname">Trialability — Exposure Barrier ★</span>
+                  <span className="cname">Trialability: Exposure Barrier ★</span>
                 </div>
               </div>
               <p style={{ fontSize: '.68rem', color: 'var(--text-xlight)', marginTop: '.6rem' }}>★ VR-specific extensions to UTAUT2, not present in the original framework</p>
@@ -307,30 +316,15 @@ export function VrPage() {
               </div>
             </div>
             <div className="defn-box" style={{ marginTop: '0', alignSelf: 'end' }}>
-              <div className="defn-term">Behavioural Intention (BI) — Dependent Variable</div>
+              <div className="defn-term">Behavioural Intention (BI): Dependent Variable</div>
               <div className="defn-text">
                 The degree to which a respondent intends to acquire, research, or make economic sacrifice
                 toward owning a VR headset. Operationalised across three dimensions: intent to acquire
-                (BI1–BI2), search effort (BI3), and economic sacrifice (BI4).
+                (BI1 to BI2), search effort (BI3), and economic sacrifice (BI4).
               </div>
             </div>
           </div>
-        </div>
-      </section>
-      <section id="objective1">
-        <div className="si">
-          <div className="sec-lbl">Objective 1</div>
-          <h2 className="sec-t">Consumer VR Adoption: Barriers, Drivers and Survey Analysis</h2>
-          <div className="obj-statement">
-            <div className="os-label">Research Objective 1</div>
-            <div className="os-text">
-              To identify and assess the key barriers and drivers influencing consumer VR adoption across
-              affordability, content availability, use-case clarity, and technical complexity dimensions
-              through combined analysis of market research, consumer studies, and primary survey data (
-              <em>n</em>
-              {" "}
-              = 144) using an extended UTAUT2 framework.
-            </div>
+
           </div>
           <ClassTabs label="o1tabs" ids={["rel", "path", "anova", "med", "mod"]} labels={["Data Suitability & Reliability", "SEM Path Analysis", "ANOVA: Subgroup Tests", "Mediation Analysis", "Moderation Analysis"]} barClass="tab-bar" tabClass="tb" paneClass="tp" paneIdPrefix="o1-"
             panes={[
@@ -389,7 +383,7 @@ export function VrPage() {
                   <strong>Cronbach’s alpha</strong>
                   {" "}
                   is a measure of internal consistency, estimating how closely related a set of items are as a group.
-                  It ranges from 0 to 1, with values ≥ 0.70 considered good, 0.60–0.70 acceptable in exploratory
+                  It ranges from 0 to 1, with values ≥ 0.70 considered good, 0.60-0.70 acceptable in exploratory
                   research, and below 0.60 indicating poor consistency.
                 </p>
                 <div style={{ overflowX: "auto" }}>
@@ -510,7 +504,7 @@ export function VrPage() {
                       </td>
                       <td>3</td>
                       <td>0.545</td>
-                      <td>Poor — interpret with caution</td>
+                      <td>Poor: interpret with caution</td>
                       <td>
                         <div className="abar">
                           <div className="afill poor" style={{ width: '55px' }}></div>
@@ -616,21 +610,21 @@ export function VrPage() {
                       </div>
                     </div>
                     <svg width={70} height={316} viewBox="0 0 70 316" style={{ flexShrink: '0' }}>
-                      <line x1={4} y1={19} x2={64} y2={158} stroke="#EBD5DA" strokeWidth={1.5}></line>
+                      <line x1={4} y1={19} x2={64} y2={158} stroke="#9C6F7C" strokeWidth={1.5}></line>
                       {" "}
-                      <line x1={4} y1={58} x2={64} y2={158} stroke="#EBD5DA" strokeWidth={1.5}></line>
+                      <line x1={4} y1={58} x2={64} y2={158} stroke="#9C6F7C" strokeWidth={1.5}></line>
                       {" "}
-                      <line x1={4} y1={97} x2={64} y2={158} stroke="#EBD5DA" strokeWidth={1.5}></line>
+                      <line x1={4} y1={97} x2={64} y2={158} stroke="#9C6F7C" strokeWidth={1.5}></line>
                       {" "}
-                      <line x1={4} y1={136} x2={64} y2={158} stroke="#EBD5DA" strokeWidth={1.5}></line>
+                      <line x1={4} y1={136} x2={64} y2={158} stroke="#9C6F7C" strokeWidth={1.5}></line>
                       {" "}
-                      <line x1={4} y1={175} x2={64} y2={158} stroke="#EBD5DA" strokeWidth={1.5}></line>
+                      <line x1={4} y1={175} x2={64} y2={158} stroke="#9C6F7C" strokeWidth={1.5}></line>
                       {" "}
-                      <line x1={4} y1={214} x2={64} y2={158} stroke="#d1d5db" strokeWidth={1} strokeDasharray="4"></line>
+                      <line x1={4} y1={214} x2={64} y2={158} stroke="#8A90A0" strokeWidth={1} strokeDasharray="4"></line>
                       {" "}
-                      <line x1={4} y1={253} x2={64} y2={158} stroke="#d1d5db" strokeWidth={1} strokeDasharray="4"></line>
+                      <line x1={4} y1={253} x2={64} y2={158} stroke="#8A90A0" strokeWidth={1} strokeDasharray="4"></line>
                       {" "}
-                      <line x1={4} y1={292} x2={64} y2={158} stroke="#d1d5db" strokeWidth={1} strokeDasharray="4"></line>
+                      <line x1={4} y1={292} x2={64} y2={158} stroke="#8A90A0" strokeWidth={1} strokeDasharray="4"></line>
                       {" "}
                       <polygon points="60,153 68,158 60,163" fill="#232A3B"></polygon>
                     </svg>
@@ -727,7 +721,7 @@ export function VrPage() {
                   <div className="bar-row">
                     <span className="bar-lbl">EM</span>
                     <div className="bar-track">
-                      <div className="bar-fill" style={{ width: '19%', background: '#EBD5DA' }}></div>
+                      <div className="bar-fill" style={{ width: '19%', background: '#9C6F7C' }}></div>
                     </div>
                     <span className="bar-val">+0.096</span>
                     <span className="bar-sig">n.s.</span>
@@ -735,7 +729,7 @@ export function VrPage() {
                   <div className="bar-row">
                     <span className="bar-lbl">EE</span>
                     <div className="bar-track">
-                      <div className="bar-fill" style={{ width: '1%', background: '#EBD5DA' }}></div>
+                      <div className="bar-fill" style={{ width: '1%', background: '#9C6F7C' }}></div>
                     </div>
                     <span className="bar-val">+0.002</span>
                     <span className="bar-sig">n.s.</span>
@@ -747,9 +741,9 @@ export function VrPage() {
                     <h4>Price Value is the Dominant Motivator</h4>
                     <p>
                       <span className="bb bp">β=+0.331</span>
-                      Consumers must feel the high upfront cost is justified over time — not merely that the device is
+                      Consumers must feel the high upfront cost is justified over time, not merely that the device is
                       cheap in absolute terms. Confirmed by Sony PSVR2’s 2,300% single-day sales surge when discounted
-                      from USD 549 to USD 349. Demand existed but was price-suppressed above the ~USD 350–400
+                      from USD 549 to USD 349. Demand existed but was price-suppressed above the ~USD 350-400
                       threshold.
                     </p>
                   </div>
@@ -766,7 +760,7 @@ export function VrPage() {
                   </div>
                   <div className="fc-card pos">
                     <div className="fc-tag">Entertainment Driver</div>
-                    <h4>Hedonic Motivation — The “Wow Factor”</h4>
+                    <h4>Hedonic Motivation: The “Wow Factor”</h4>
                     <p>
                       <span className="bb bp">β=+0.243</span>
                       Anticipation of awe and intrinsic pleasure is a meaningful purchase motivator. Validates an
@@ -780,8 +774,8 @@ export function VrPage() {
                     <p>
                       <span className="bb bp">β=+0.179</span>
                       Consumers without adequate physical space or compatible hardware show significantly lower
-                      adoption intent. Product innovations that reduce spatial requirements — standalone headsets,
-                      seated experiences — directly address this structural barrier.
+                      adoption intent. Product innovations that reduce spatial requirements (standalone headsets,
+                      seated experiences) directly address this structural barrier.
                     </p>
                   </div>
                   <div className="fc-card warn">
@@ -791,7 +785,7 @@ export function VrPage() {
                       <span className="bb bn">β=−0.152</span>
                       Higher trial barriers reduce intent. VR cannot be adequately communicated through 2D media; the
                       value proposition of immersion requires direct sensory experience. However, ANOVA confirms
-                      hands-on experience alone does not shift value perception — structural pricing and content fixes
+                      hands-on experience alone does not shift value perception; structural pricing and content fixes
                       remain necessary.
                     </p>
                   </div>
@@ -814,7 +808,7 @@ export function VrPage() {
                   {" "}
                   tests whether the means of a dependent variable differ significantly across three or more groups.
                   Here, it tests whether gaming experience and prior VR exposure produce statistically different
-                  construct perceptions — i.e., whether adoption barriers are segment-specific or universal. A
+                  construct perceptions, i.e., whether adoption barriers are segment-specific or universal. A
                   significance level of
                   {" "}
                   <em>p</em>
@@ -824,7 +818,7 @@ export function VrPage() {
                 <div className="split2">
                   <div className="sc b2b">
                     <div className="slbl">
-                      ANOVA by Gaming Time — All
+                      ANOVA by Gaming Time: All
                       {" "}
                       <em>p</em>
                       {" "}
@@ -833,7 +827,7 @@ export function VrPage() {
                     <ul>
                       <li>Hypothesis: Hardcore gamers perceive lower technical barriers and higher VR value</li>
                       <li>Result: No significant differences for any of the eight constructs</li>
-                      <li>All η² (eta-squared) values below 0.05 — trivial effect sizes throughout</li>
+                      <li>All η² (eta-squared) values below 0.05: trivial effect sizes throughout</li>
                       <li>
                         Largest (trivial) effect: Price Value, η²=0.049,
                         {" "}
@@ -851,7 +845,7 @@ export function VrPage() {
                   </div>
                   <div className="sc b2c">
                     <div className="slbl">
-                      ANOVA by Prior VR Usage (Guttman Scale) — All
+                      ANOVA by Prior VR Usage (Guttman Scale): All
                       {" "}
                       <em>p</em>
                       {" "}
@@ -869,7 +863,7 @@ export function VrPage() {
                         =0.018,
                         {" "}
                         <em>p</em>
-                        =0.997 — near-zero effect
+                        =0.997: near-zero effect
                       </li>
                       <li>
                         Largest (trivial) effect: Behavioural Intention, η²=0.023,
@@ -890,10 +884,10 @@ export function VrPage() {
                 <div style={{ background: 'var(--sky)', border: '1px solid var(--sky-mid)', borderRadius: '9px', padding: '1.15rem', marginTop: '.85rem' }}>
                   <p style={{ fontSize: '.82rem', color: 'var(--navy)', fontWeight: '700', marginBottom: '.35rem' }}>Strategic Implication of Demographic Invariance</p>
                   <p style={{ fontSize: '.78rem', color: 'var(--text-mid)', lineHeight: '1.76' }}>
-                    Consumer VR adoption barriers are not segment-specific — they are structural and universal.
+                    Consumer VR adoption barriers are not segment-specific; they are structural and universal.
                     Neither gaming expertise nor first-hand VR experience provides a meaningful perceptual advantage.
                     The primary levers for improving consumer adoption are structural: price reduction toward the
-                    empirically validated ~USD 350–400 adoption threshold, entertainment-focused marketing, and
+                    empirically validated ~USD 350-400 adoption threshold, entertainment-focused marketing, and
                     expanded trial infrastructure.
                   </p>
                 </div>
@@ -1001,7 +995,7 @@ export function VrPage() {
                       <div className="pnode">PV</div>
                       <span className="pedge">
                         →
-                        <sub style={{ color: '#15803d', fontSize: '.64rem' }}>a=0.231*</sub>
+                        <sub style={{ color: '#127035', fontSize: '.64rem' }}>a=0.231*</sub>
                       </span>
                       <div className="pnode">HM</div>
                       <span className="pedge">
@@ -1108,13 +1102,12 @@ export function VrPage() {
                         </tbody>
                       </table>
                     </div>
-                    <span className="vpill vpart">Partial Mediation — Not Statistically Significant</span>
+                    <span className="vpill vpart">Partial Mediation: Not Statistically Significant</span>
                     <p style={{ fontSize: '.73rem', color: 'var(--text-mid)', marginTop: '.7rem', lineHeight: '1.68' }}>
                       HM partially mediates PV → BI, but the indirect effect does not reach significance (Sobel
                       {" "}
                       <em>p</em>
-                      =0.207). This confirms that price-value assessment is a direct, rational cognitive judgement —
-                      consumers are not primarily “talked into” valuing VR through hedonic associations. The
+                      =0.207). This confirms that price-value assessment is a direct, rational cognitive judgement: consumers are not primarily “talked into” valuing VR through hedonic associations. The
                       price-value and fun pathways operate largely independently, requiring separate strategic
                       interventions.
                     </p>
@@ -1129,8 +1122,7 @@ export function VrPage() {
                         Price value drives adoption intent through a
                         {" "}
                         <strong>direct cognitive path</strong>
-                        {" "}
-                        — consumers assess the cost-benefit trade-off directly, not through the emotional valence of
+                        : consumers assess the cost-benefit trade-off directly, not through the emotional valence of
                         anticipated pleasure.
                       </li>
                       <li style={{ marginBottom: '.5rem' }}>
@@ -1142,7 +1134,7 @@ export function VrPage() {
                         Interventions must address price-value and hedonic motivation as
                         {" "}
                         <strong>independent levers</strong>
-                        : price reduction toward the ~USD 350–400 threshold and entertainment content investment are
+                        : price reduction toward the ~USD 350-400 threshold and entertainment content investment are
                         separately necessary, not interchangeable.
                       </li>
                     </ul>
@@ -1248,8 +1240,7 @@ export function VrPage() {
                         two barriers are
                         {" "}
                         <strong>orthogonal</strong>
-                        {" "}
-                        — co-occurring but not interacting.
+                        : co-occurring but not interacting.
                       </li>
                       <li style={{ marginBottom: '.5rem' }}>
                         A consumer who lacks physical space
@@ -1285,22 +1276,41 @@ export function VrPage() {
       </section>
       <section id="objective2">
         <div className="si">
-          <div className="sec-lbl">Objective 2</div>
-          <h2 className="sec-t">B2B vs. B2C Technology Purchasing: Cross-Technology Case Studies</h2>
+          <h2 className="sec-t">Objective 2: Cross-Technology Case Studies of B2B vs. B2C Purchasing</h2>
           <div className="obj-statement">
-            <div className="os-label">Research Objective 2</div>
             <div className="os-text">
               To explore and characterise the fundamental dimensions of B2B versus B2C technology purchasing
-              decision processes through case study analysis of three diverse technology adoption contexts —
-              examining how business and consumer markets approach technology evaluation, justification, and
+              decision processes through case study analysis of three diverse technology adoption contexts, examining how business and consumer markets approach technology evaluation, justification, and
               implementation decisions, to provide a structural explanation for VR’s adoption divergence.
             </div>
+          </div>
+<div className="mblock" id="objective2-method">
+            <h3 className="sub-t">Methodology</h3>
+            <p className="body-p" style={{ marginBottom: '1.2rem' }}>
+              A literature review of organisational purchasing research and consumer decision-making theory, combined with
+              case study compilation across three technology domains: Personal Computers (1950 to present), Electric
+              Vehicles (1996 to present) and AI tools (2022 to present). They were selected because together they cover
+              the full range of B2B/B2C adoption sequences: PCs show traditional enterprise-led adoption, EVs show
+              subsidy-accelerated consumer adoption, and AI shows consumer-led adoption driven by zero-friction access.
+              The same framework is applied to each, which makes the cases comparable and lets structural patterns emerge.
+            </p>
+            <div className="mflow">
+<div className="mstep"><div className="mnum s1">1</div><h4>Historical context</h4><p>Pre-commercial conditions of each technology.</p></div>
+<div className="marr">→</div>
+<div className="mstep"><div className="mnum s2">2</div><h4>Phase-by-phase analysis</h4><p>B2B, B2C and regulatory analysis in each phase.</p></div>
+<div className="marr">→</div>
+<div className="mstep"><div className="mnum s3">3</div><h4>Divergence summary</h4><p>How B2B and B2C paths split in each phase.</p></div>
+<div className="marr">→</div>
+<div className="mstep"><div className="mnum s4">4</div><h4>Perception factors</h4><p>General B2B and B2C purchasing factors.</p></div>
+<div className="marr">→</div>
+<div className="mstep"><div className="mnum s5">5</div><h4>Characteristic dimensions</h4><p>A standard B2B vs. B2C table across the lifecycle.</p></div>
+</div>
           </div>
           <ClassTabs label="o2tabs" ids={["pc", "ev", "ai"]} labels={["Personal Computers", "Electric Vehicles", "AI Tools"]} barClass="tab-bar" tabClass="tb" paneClass="tp" paneIdPrefix="o2-"
             panes={[
                     <Fragment key="pc">
-                <h3 className="sub-t">Case Study A: Personal Computers (1950–Present)</h3>
-                <p style={{ fontSize: '.82rem', color: 'var(--text-mid)', marginBottom: '1.15rem', background: 'var(--sky)', padding: '.85rem 1rem', borderRadius: '8px', borderLeft: '3px solid var(--blue)' }}>
+                <h3 className="sub-t">Case Study A: Personal Computers (1950 to Present)</h3>
+                <p style={{ fontSize: '.82rem', color: 'var(--text-mid)', marginBottom: '1.15rem', background: 'var(--sky)', padding: '.85rem 1rem', borderRadius: '8px', border: '1px solid var(--border)' }}>
                   <strong>Adoption Pattern:</strong>
                   {" "}
                   Enterprise-leading adoption followed by workplace-to-home social diffusion. Establishes the baseline
@@ -1323,7 +1333,7 @@ export function VrPage() {
                         Y2K crisis (1999) functioned as enforcement mechanism compelling mandatory fleet replacement
                       </li>
                       <li>
-                        Phase 4 (2011–present): AI PCs as compliance and on-device processing tools, shifting from
+                        Phase 4 (2011 to present): AI PCs as compliance and on-device processing tools, shifting from
                         CapEx to Device-as-a-Service (DaaS)
                       </li>
                     </ul>
@@ -1331,7 +1341,7 @@ export function VrPage() {
                   <div className="sc b2c">
                     <div className="slbl">B2C Adoption Enabler: Institutional Diffusion</div>
                     <ul>
-                      <li>Workplace familiarity created social learning diffusion — no government subsidy required</li>
+                      <li>Workplace familiarity created social learning diffusion: no government subsidy required</li>
                       <li>
                         Email network effects multiplied PC value as more peers adopted: the device only had utility
                         if recipients were connected
@@ -1343,89 +1353,8 @@ export function VrPage() {
                     </ul>
                   </div>
                 </div>
-                <div className="ptl">
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">Institutional Era</div>
-                    <div className="pyr">1950–1974</div>
-                  </div>
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">Hobbyist Genesis</div>
-                    <div className="pyr">1975–1980</div>
-                  </div>
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">ROI Pivot</div>
-                    <div className="pyr">1981–1994</div>
-                  </div>
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">Connected Utility</div>
-                    <div className="pyr">1995–2010</div>
-                  </div>
-                </div>
-                <div className="tl-wrap">
-                  <div className="tl-item">
-                    <div className="tl-dot on"></div>
-                    <div className="tl-hdr">
-                      <span className="tl-ph">Phase 0</span>
-                      <span className="tl-yr">1950–1974</span>
-                    </div>
-                    <div className="tl-title">Centralised Institutional Ownership</div>
-                    <div className="tl-body">
-                      Computing existed exclusively as capital-intensive institutional infrastructure. IBM System/360
-                      (1964, ~USD 5B development cost) commanded 70% of the global installed base. The consumer market
-                      was non-existent — computers were “Electronic Brains” with zero perceived personal utility and
-                      no B2C purchasing mechanisms of any kind.
-                    </div>
-                  </div>
-                  <div className="tl-item">
-                    <div className="tl-dot on"></div>
-                    <div className="tl-hdr">
-                      <span className="tl-ph">Phase 1</span>
-                      <span className="tl-yr">1975–1980</span>
-                    </div>
-                    <div className="tl-title">Fragmentation and Hobbyist Genesis</div>
-                    <div className="tl-body">
-                      Intel 8080 enabled radical miniaturisation. Altair 8800 (1975, USD 439) received 4,000 orders
-                      against a 200-unit break-even expectation. The “1977 Trinity” (Apple II, Commodore PET, TRS-80)
-                      established that ordinary individuals would purchase computing if friction was sufficiently
-                      reduced. First “Shadow IT” instances appeared: engineers buying Apple IIs with petty cash to
-                      escape mainframe queues.
-                    </div>
-                  </div>
-                  <div className="tl-item">
-                    <div className="tl-dot on"></div>
-                    <div className="tl-hdr">
-                      <span className="tl-ph">Phase 2</span>
-                      <span className="tl-yr">1981–1994</span>
-                    </div>
-                    <div className="tl-title">Professional Standardisation: The ROI Pivot</div>
-                    <div className="tl-body">
-                      VisiCalc’s automatic recalculation eliminated manual recomputation: 200,000+ copies sold by
-                      1982. CFOs could quantify the payback period in weeks. IBM’s 1981 entry (65,000 units in 4
-                      months) provided the institutional legitimacy signal. This is the definitive B2B adoption
-                      trigger model — quantifiable ROI preceding and enabling scale. Enterprise VR deployments in
-                      training and safety currently mirror this exact phase.
-                    </div>
-                  </div>
-                  <div className="tl-item">
-                    <div className="tl-dot on"></div>
-                    <div className="tl-hdr">
-                      <span className="tl-ph">Phase 3</span>
-                      <span className="tl-yr">1995–2010</span>
-                    </div>
-                    <div className="tl-title">Connected Utility: The B2C Diffusion Trigger</div>
-                    <div className="tl-body">
-                      Windows 95 repositioned the PC from standalone productivity device to internet portal. Household
-                      penetration rose from 37% (1997) to 75% (2005) — primarily through workplace familiarity
-                      creating social learning. Email network effects: the device only had value if the people you
-                      communicated with were also connected, creating compounding peer-driven adoption. This
-                      workplace-to-home spillover mechanism is precisely what consumer VR currently lacks.
-                    </div>
-                  </div>
-                </div>
+                <PhaseTimeline tech="pc" />
+                
                 <div className="ctw">
                   <div style={{ overflowX: "auto" }}>
                     <table className="ct">
@@ -1463,7 +1392,7 @@ export function VrPage() {
                       </tr>
                       <tr>
                         <td>Purchase Type</td>
-                        <td>CapEx asset, 5–7 year depreciation, evolving to DaaS (OpEx) in Phase 4</td>
+                        <td>CapEx asset, 5-7 year depreciation, evolving to DaaS (OpEx) in Phase 4</td>
                         <td>Consumer expense, post-tax, non-deductible; no payback period calculation</td>
                       </tr>
                       <tr>
@@ -1477,20 +1406,19 @@ export function VrPage() {
                 </div>
                     </Fragment>,
                     <Fragment key="ev">
-                <h3 className="sub-t">Case Study B: Electric Vehicles (1996–Present)</h3>
-                <p style={{ fontSize: '.82rem', color: 'var(--text-mid)', marginBottom: '1.15rem', background: 'var(--blush)', padding: '.85rem 1rem', borderRadius: '8px', borderLeft: '3px solid var(--rose-soft)' }}>
+                <h3 className="sub-t">Case Study B: Electric Vehicles (1996 to Present)</h3>
+                <p style={{ fontSize: '.82rem', color: 'var(--text-mid)', marginBottom: '1.15rem', background: 'var(--blush)', padding: '.85rem 1rem', borderRadius: '8px', border: '1px solid var(--border)' }}>
                   <strong>Adoption Pattern:</strong>
                   {" "}
                   Subsidy-accelerated consumer adoption compressing the usual enterprise-to-consumer lag. Demonstrates
-                  how government intervention can produce the B2C enabler that market economics alone cannot provide —
-                  directly applicable to consumer VR’s adoption challenge.
+                  how government intervention can produce the B2C enabler that market economics alone cannot provide, directly applicable to consumer VR’s adoption challenge.
                 </p>
                 <div className="split2">
                   <div className="sc b2b">
                     <div className="slbl">B2B Adoption Logic: Regulatory → TCO</div>
                     <ul>
                       <li>
-                        Phase 1 (1996–2010): Exclusively compliance-driven — California ZEV mandate (1990) created
+                        Phase 1 (1996-2010): Exclusively compliance-driven; California ZEV mandate (1990) created
                         assured demand
                       </li>
                       <li>
@@ -1522,100 +1450,14 @@ export function VrPage() {
                     </ul>
                   </div>
                 </div>
-                <div className="ptl">
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">Regulatory Genesis</div>
-                    <div className="pyr">1996–2010</div>
-                  </div>
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">Subsidy Acceleration</div>
-                    <div className="pyr">2010–2015</div>
-                  </div>
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">Commercial Scaling</div>
-                    <div className="pyr">2015–2022</div>
-                  </div>
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">Regulatory Dominance</div>
-                    <div className="pyr">2022–Present</div>
-                  </div>
-                </div>
-                <div className="tl-wrap">
-                  <div className="tl-item">
-                    <div className="tl-dot on"></div>
-                    <div className="tl-hdr">
-                      <span className="tl-ph">Phase 1</span>
-                      <span className="tl-yr">1996–2010</span>
-                    </div>
-                    <div className="tl-title">Commercial Genesis and Regulatory Catalyst</div>
-                    <div className="tl-body">
-                      The modern EV era began with regulatory mandate, not consumer demand. GM’s EV1 (USD 1B+
-                      investment, 1,117 units produced, lease-only) was compliance infrastructure rather than a
-                      commercial product. Tesla’s Roadster (2008, USD 100,000+) established the first true B2C model:
-                      performance parity with premium ICE vehicles as a lifestyle statement. B2B adoption was
-                      exclusively compliance-driven; B2C was prestige-niche. Combined annual volumes below 2,000
-                      units.
-                    </div>
-                  </div>
-                  <div className="tl-item">
-                    <div className="tl-dot on"></div>
-                    <div className="tl-hdr">
-                      <span className="tl-ph">Phase 2</span>
-                      <span className="tl-yr">2010–2015</span>
-                    </div>
-                    <div className="tl-title">Technology and Subsidy Acceleration</div>
-                    <div className="tl-body">
-                      Battery cost fell from ~USD 1,200/kWh (2010) to USD 137/kWh (2020) — an 89% reduction over a
-                      decade. Government subsidies fundamentally altered the EV value proposition: MIT research
-                      confirmed direct rebates generated ~8% BEV registration increase per USD 1,000 of incentive. Tax
-                      credits showed weaker significance due to consumer time-discounting of deferred benefits. This
-                      is the subsidy-as-B2C-enabler model directly applicable to VR — absent a comparable national
-                      programme, VR lacks this demand compression mechanism.
-                    </div>
-                  </div>
-                  <div className="tl-item">
-                    <div className="tl-dot on"></div>
-                    <div className="tl-hdr">
-                      <span className="tl-ph">Phase 3</span>
-                      <span className="tl-yr">2015–2022</span>
-                    </div>
-                    <div className="tl-title">Commercial Scaling and Policy Integration</div>
-                    <div className="tl-body">
-                      Global EV sales: 6.75M in 2021 (doubled from 2020; 8.8% market share). B2B: TCO parity with
-                      regulatory certainty enabled large-scale fleet procurement. B2C: price premiums collapsed from
-                      42% to 12%, 100+ viable models available, public fast-charging networks expanded to enable
-                      multi-state travel. Environmental and cost motivations merged into a single mainstream consumer
-                      motivation. US Inflation Reduction Act (2022) extended consumer tax credits through 2032.
-                    </div>
-                  </div>
-                  <div className="tl-item">
-                    <div className="tl-dot on"></div>
-                    <div className="tl-hdr">
-                      <span className="tl-ph">Phase 4</span>
-                      <span className="tl-yr">2022–Present</span>
-                    </div>
-                    <div className="tl-title">Infrastructure and Regulatory Dominance</div>
-                    <div className="tl-body">
-                      17M global EV sales in 2024 (22% of new vehicles). EU 2035 targets, UK 2030 ICE phase-out, China
-                      NEV targets at 45% penetration by 2025. B2B: regulatory timelines convert EV purchase from
-                      strategic option to compliance obligation — 87% of fleet owners plan electrification within 5
-                      years. B2C: 400,000+ public charging ports globally. IRA subsidy expiry (September 2025) tested
-                      structural sustainability; immediate demand uncertainty confirmed ongoing B2C subsidy
-                      dependence.
-                    </div>
-                  </div>
-                </div>
-                    </Fragment>,
+                <PhaseTimeline tech="ev" />
+                </Fragment>,
                     <Fragment key="ai">
-                <h3 className="sub-t">Case Study C: Artificial Intelligence Tools (2022–Present)</h3>
-                <p style={{ fontSize: '.82rem', color: 'var(--text-mid)', marginBottom: '1.15rem', background: 'var(--gold-pale)', padding: '.85rem 1rem', borderRadius: '8px', borderLeft: '3px solid var(--gold)' }}>
+                <h3 className="sub-t">Case Study C: Artificial Intelligence Tools (2022 to Present)</h3>
+                <p style={{ fontSize: '.82rem', color: 'var(--text-mid)', marginBottom: '1.15rem', background: 'var(--gold-pale)', padding: '.85rem 1rem', borderRadius: '8px', border: '1px solid var(--border)' }}>
                   <strong>Adoption Pattern (Inverted):</strong>
                   {" "}
-                  B2C consumer adoption preceded B2B enterprise adoption — 100 million users in two months (ChatGPT,
+                  B2C consumer adoption preceded B2B enterprise adoption: 100 million users in two months (ChatGPT,
                   November 2022) versus enterprise exploratory phase. Zero-friction free access and peer network
                   effects outpaced capital budgeting cycles. Consumer VR lacks this zero-friction access advantage.
                 </p>
@@ -1623,12 +1465,12 @@ export function VrPage() {
                   <div className="sc b2b">
                     <div className="slbl">B2B Adoption Logic: Quantified ROI at Scale</div>
                     <ul>
-                      <li>Phase 1 (2022–23): Exploratory sandbox mode — no ROI quantification, defensive assessment</li>
+                      <li>Phase 1 (2022-23): Exploratory sandbox mode, no ROI quantification, defensive assessment</li>
                       <li>Harvard Business School (2024): 25.1% faster task completion, 40%+ quality improvement</li>
                       <li>Sales productivity: +47%; customer service cost reduction: 30%</li>
                       <li>78% enterprise adoption by 2024; ChatGPT Enterprise base grew 10× in months</li>
                       <li>
-                        Only 6% of organisations achieving 5%+ EBIT impact; 70–85% of AI projects fail to reach
+                        Only 6% of organisations achieving 5%+ EBIT impact; 70-85% of AI projects fail to reach
                         production
                       </li>
                     </ul>
@@ -1636,12 +1478,12 @@ export function VrPage() {
                   <div className="sc b2c">
                     <div className="slbl">B2C Enabler: Zero-Friction Free Access</div>
                     <ul>
-                      <li>Email sign-up only — no payment, no API key, no technical knowledge required</li>
+                      <li>Email sign-up only: no payment, no API key, no technical knowledge required</li>
                       <li>
-                        1M users in 5 days; 100M users in 2 months — fastest consumer application growth in history
+                        1M users in 5 days; 100M users in 2 months, fastest consumer application growth in history
                       </li>
                       <li>
-                        Student adoption: 92% vs. general adult usage: 12% — stratified by digital capability, not
+                        Student adoption: 92% vs. general adult usage: 12%, stratified by digital capability, not
                         income
                       </li>
                       <li>Premium subscription penetration: &lt;2% despite strong retention (89% quarterly)</li>
@@ -1652,78 +1494,8 @@ export function VrPage() {
                     </ul>
                   </div>
                 </div>
-                <div className="ptl">
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">Research Era</div>
-                    <div className="pyr">2017–2022</div>
-                  </div>
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">Consumer Explosion</div>
-                    <div className="pyr">Nov 2022–Mar 2023</div>
-                  </div>
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">Enterprise Scaling</div>
-                    <div className="pyr">2023–2024</div>
-                  </div>
-                  <div className="pti">
-                    <div className="pdot on"></div>
-                    <div className="plab">Plateau Divergence</div>
-                    <div className="pyr">2024–Present</div>
-                  </div>
-                </div>
-                <div className="tl-wrap">
-                  <div className="tl-item">
-                    <div className="tl-dot on"></div>
-                    <div className="tl-hdr">
-                      <span className="tl-ph">Phase 1</span>
-                      <span className="tl-yr">Nov 2022–Mar 2023</span>
-                    </div>
-                    <div className="tl-title">Consumer Explosion: The Zero-Friction Effect</div>
-                    <div className="tl-body">
-                      OpenAI’s 30 November 2022 decision to release ChatGPT as a free, web-accessible application
-                      requiring only an email sign-up was the inflexion point. 1M users in 5 days; 100M users in 2
-                      months — faster than any prior technology platform (TikTok took 9 months for equivalent reach).
-                      Enterprise was in reactive sandbox mode. B2C peer diffusion through schools, offices, and social
-                      media preceded any formal B2B evaluation or capital budgeting process. This directly inverted
-                      the traditional enterprise-then-consumer adoption sequence.
-                    </div>
-                  </div>
-                  <div className="tl-item">
-                    <div className="tl-dot on"></div>
-                    <div className="tl-hdr">
-                      <span className="tl-ph">Phase 2</span>
-                      <span className="tl-yr">2023–2024</span>
-                    </div>
-                    <div className="tl-title">Enterprise Standardisation: ROI Quantification</div>
-                    <div className="tl-body">
-                      HBS research (2024) provided the definitive enterprise justification: 25.1% faster task
-                      completion, 30% customer service cost reduction, 47% sales productivity increase. ChatGPT
-                      Enterprise launched August 2023 with enhanced security and unlimited usage — enterprise customer
-                      base grew 10× within months. By end of Phase 2: 78% enterprise adoption, USD 37B enterprise AI
-                      market — fastest-scaling software category in history.
-                    </div>
-                  </div>
-                  <div className="tl-item">
-                    <div className="tl-dot on"></div>
-                    <div className="tl-hdr">
-                      <span className="tl-ph">Phase 3</span>
-                      <span className="tl-yr">2024–Present</span>
-                    </div>
-                    <div className="tl-title">Enterprise Scaling vs. Consumer Plateau</div>
-                    <div className="tl-body">
-                      Enterprise: 78% adoption, 92% of Fortune 500, average investment USD 6.5M — but only 6%
-                      achieving 5%+ EBIT impact; 70–85% of AI projects failing to reach production. Consumer: 800M
-                      weekly active users but only 12% of US adults actively using the product; &lt;2% premium
-                      subscription penetration despite strong retention. EU AI Act enforcement (August 2025: penalties
-                      up to €35M or 7% of global turnover) adding regulatory friction. The B2B bottleneck is now
-                      organisational capability and data quality, not technology availability.
-                    </div>
-                  </div>
-                </div>
-                    </Fragment>
+                <PhaseTimeline tech="ai" />
+                </Fragment>
             ]}
           />
           {" "}
@@ -1733,7 +1505,6 @@ export function VrPage() {
           {" "}
           {" "}
           <div className="syn-section">
-            <div className="sec-lbl" style={{ marginBottom: '.7rem' }}>Cross-Technology Synthesis</div>
             <h3 className="sub-t">Structural Patterns in B2B vs. B2C Adoption</h3>
             <p className="syn-intro">
               Four structural patterns emerge consistently across all three technology case studies. These
@@ -1750,8 +1521,8 @@ export function VrPage() {
                   data and customer service cost reduction figures provided enterprise justification. Before
                   ROI quantification, enterprise adoption remains in exploratory or compliance-driven mode;
                   once ROI is established, adoption scales rapidly. Enterprise VR succeeds precisely in
-                  contexts where ROI is quantifiable — training cost reduction, safety incident reduction,
-                  design visualisation — with 12–18 month payback periods documented in successful
+                  contexts where ROI is quantifiable (training cost reduction, safety incident reduction,
+                  design visualisation), with 12-18 month payback periods documented in successful
                   deployments.
                 </p>
               </div>
@@ -1784,10 +1555,10 @@ export function VrPage() {
                 <h4>4. Implementation Complexity Determines B2B Value Capture in Mature Adoption</h4>
                 <p>
                   Enterprise AI adoption reached 78%, but only 6% of organisations achieved meaningful EBIT
-                  impact; 70–85% of AI projects failed to reach production. Enterprise EV adoption was
+                  impact; 70-85% of AI projects failed to reach production. Enterprise EV adoption was
                   extensive among large fleet operators but minimal among SMEs lacking scale to justify
-                  charging infrastructure investment. For enterprise VR, organisational readiness — internal
-                  champions, compatible infrastructure, KPI frameworks, leadership alignment — is the
+                  charging infrastructure investment. For enterprise VR, organisational readiness (internal
+                  champions, compatible infrastructure, KPI frameworks, leadership alignment) is the
                   primary differentiator between successful deployments and abandoned pilots. Technology
                   availability is not the bottleneck; organisational capability to deploy and extract value
                   is.
@@ -1797,13 +1568,13 @@ export function VrPage() {
             <h4 className="sub4" style={{ marginTop: '2rem' }}>B2C Adoption Enablers: VR’s Current Position</h4>
             <div className="enab-row">
               <div className="ecard absent">
-                <span className="estatus no" style={{ background: '#fef3e2', color: '#b5640a' }}>Not Applicable</span>
+                <span className="estatus no" style={{ background: '#fef3e2', color: '#A55B09' }}>Not Applicable</span>
                 <div className="eicon">💰</div>
                 <h4>Government Subsidies</h4>
                 <p>
                   Direct purchase rebates compressed EV consumer adoption timelines by removing the need for
                   demonstrated enterprise ROI as a credibility signal. VR has no equivalent national subsidy
-                  programme — pricing remains above the empirically validated USD 350–400 adoption threshold
+                  programme; pricing remains above the empirically validated USD 350-400 adoption threshold
                   for the majority of potential buyers.
                 </p>
               </div>
@@ -1812,8 +1583,8 @@ export function VrPage() {
                 <div className="eicon">⚡</div>
                 <h4>Zero-Friction Access</h4>
                 <p>
-                  ChatGPT’s email-only sign-up generated 100M users in 2 months. VR requires a USD 299–500+
-                  hardware purchase commitment — a high-friction model that structurally prevents casual
+                  ChatGPT’s email-only sign-up generated 100M users in 2 months. VR requires a USD 299-500+
+                  hardware purchase commitment, a high-friction model that structurally prevents casual
                   trial and the peer-observation network effects that drove AI adoption without a single
                   dollar of subsidy.
                 </p>
@@ -1850,13 +1621,13 @@ export function VrPage() {
                   </tr>
                   <tr>
                     <td>B2C Adoption Enabler</td>
-                    <td>Workplace familiarity — institutional diffusion (no subsidy required)</td>
+                    <td>Workplace familiarity: institutional diffusion (no subsidy required)</td>
                     <td>Government subsidies compressing price barrier (8% per USD 1,000)</td>
-                    <td>Zero-friction free access — peer social proof (no subsidy required)</td>
+                    <td>Zero-friction free access: peer social proof (no subsidy required)</td>
                   </tr>
                   <tr>
                     <td>Adoption Sequence</td>
-                    <td>B2B → B2C (traditional; 10–15 year lag)</td>
+                    <td>B2B → B2C (traditional; 10-15 year lag)</td>
                     <td>Simultaneous; subsidies eliminated the enterprise-to-consumer credibility lag</td>
                     <td>B2C → B2B (inverted; zero-friction reversed the traditional sequence)</td>
                   </tr>
@@ -1896,28 +1667,41 @@ export function VrPage() {
       </section>
       <section id="objective3">
         <div className="si">
-          <div className="sec-lbl">Objective 3</div>
-          <h2 className="sec-t">Producer Strategies: Segmentation, Pricing &amp; Market Positioning</h2>
+          <h2 className="sec-t">Objective 3: Producer Strategies, Segmentation, Pricing &amp; Market Positioning</h2>
           <div className="obj-statement">
-            <div className="os-label">Research Objective 3</div>
             <div className="os-text">
-              To evaluate how producer segmentation strategies — pricing differentiation, channel selection,
-              feature focus, and partnership models — and targeted market positioning influence VR adoption
+              To evaluate how producer segmentation strategies (pricing differentiation, channel selection,
+              feature focus, and partnership models) and targeted market positioning influence VR adoption
               patterns and market dynamics between B2B and B2C segments, through in-depth case studies of
               three leading VR headset manufacturers.
             </div>
           </div>
+<div className="mblock" id="objective3-method">
+            <h3 className="sub-t">Methodology</h3>
+            <p className="body-p" style={{ marginBottom: '1.2rem' }}>
+              The VR market landscape is analysed through industry reports and in-depth case studies of three headset
+              manufacturers: Meta Platforms (Oculus/Reality Labs), Sony Interactive Entertainment (PlayStation VR/PSVR2) and
+              HTC Corporation (Vive series). They were selected from five eligible manufacturers to give the widest
+              strategic contrast across the four levers (pricing, channel, features, partnerships). Valve was excluded as a
+              private company with consistently niche positioning, and Apple Vision Pro for insufficient market history
+              (launched February 2024). All quantitative figures come from company disclosures, IDC and Counterpoint
+              Research tracker data, analyst reports and verified press releases. Interpretive conclusions are labelled as such.
+            </p>
+            <div className="mflow">
+<div className="mstep"><div className="mnum s1">1</div><h4>Phase I: market entry</h4><p>2013-2016</p></div>
+<div className="marr">→</div>
+<div className="mstep"><div className="mnum s2">2</div><h4>Phase II: product development and growth</h4><p>2016-2020</p></div>
+<div className="marr">→</div>
+<div className="mstep"><div className="mnum s3">3</div><h4>Phase III: market inflexion and reorientation</h4><p>2020-2024</p></div>
+<div className="marr">→</div>
+<div className="mstep"><div className="mnum s4">4</div><h4>Phase IV: current positioning</h4><p>2024-2025</p></div>
+</div>
+          </div>
           <div className="prod-grid">
             <div className="pcard">
               <div className="phdr meta">
-                <div className="logo-wrap">
-                  <svg viewBox="0 0 200 44" width={110} height={26}>
-                    <path d="M14 22C14 16.5 17.2 12 21.5 12C24.1 12 26.2 13.6 28 16.8C29.8 13.6 31.9 12 34.5 12C38.8 12 42 16.5 42 22C42 25.2 41.1 27.8 39.5 29.6C37.9 31.4 35.8 32 34 32C32 32 30.3 31.1 28.8 29.2L28 28L27.2 29.2C25.7 31.1 24 32 22 32C20.2 32 18.1 31.4 16.5 29.6C14.9 27.8 14 25.2 14 22ZM22 29.5C23.4 29.5 24.6 28.7 25.9 26.9L28 23.8L30.1 26.9C31.4 28.7 32.6 29.5 34 29.5C35.4 29.5 36.7 29 37.7 27.8C38.7 26.6 39.2 24.6 39.2 22C39.2 17.9 37.2 14.8 34.5 14.8C32.8 14.8 31.3 16 29.6 19L28 21.8L26.4 19C24.7 16 23.2 14.8 21.5 14.8C18.8 14.8 16.8 17.9 16.8 22C16.8 24.6 17.3 26.6 18.3 27.8C19.3 29 20.6 29.5 22 29.5Z" fill="white"></path>
-                    {" "}
-                    <text x={52} y={30} fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontSize="22" fontWeight="700" fill="white" letterSpacing="0.5">Meta</text>
-                  </svg>
-                </div>
-                <div className="psub">Oculus / Reality Labs  ·  2013–Present</div>
+                <div className="logo-wrap"><BrandLogo brand="meta" /></div>
+                <div className="psub">Oculus / Reality Labs  ·  2013 to Present</div>
               </div>
               <div className="pbody">
                 <span className="pstag b2c">Mass B2C + Nascent Enterprise</span>
@@ -1931,7 +1715,7 @@ export function VrPage() {
                     <span className="kv">84%</span>
                   </div>
                   <div className="pkpi">
-                    <span className="kl">Cumulative Reality Labs losses (2020–25)</span>
+                    <span className="kl">Cumulative Reality Labs losses (2020-25)</span>
                     <span className="kv">USD 83.6B</span>
                   </div>
                   <div className="pkpi">
@@ -1946,8 +1730,8 @@ export function VrPage() {
                 <p style={{ fontSize: '.76rem', color: 'var(--text-mid)', lineHeight: '1.67', margin: '.8rem 0' }}>
                   Meta’s subsidised pricing strategy collapsed standalone VR to near-console levels,
                   capturing dominant global market share. Quest 2 at USD 299 captured ~75% of the global
-                  market. The Quest Pro (USD 1,499, 2022) — enterprise hardware without enterprise channel,
-                  services, or ecosystem — demonstrated the lever misalignment failure mode and was
+                  market. The Quest Pro (USD 1,499, 2022), enterprise hardware without enterprise channel,
+                  services, or ecosystem, demonstrated the lever misalignment failure mode and was
                   discontinued within months of launch.
                 </p>
                 <div className="pins">
@@ -1961,41 +1745,37 @@ export function VrPage() {
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">Rift Entry</div>
-                    <div className="pyr">2013–16</div>
+                    <div className="pyr">2013-16</div>
                   </div>
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">Quest Pivot</div>
-                    <div className="pyr">2016–20</div>
+                    <div className="pyr">2016-20</div>
                   </div>
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">Metaverse Bet</div>
-                    <div className="pyr">2020–24</div>
+                    <div className="pyr">2020-24</div>
                   </div>
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">AI Reorientation</div>
-                    <div className="pyr">2024–25</div>
+                    <div className="pyr">2024-25</div>
                   </div>
                 </div>
               </div>
             </div>
             <div className="pcard">
               <div className="phdr sony">
-                <div className="logo-wrap">
-                  <svg viewBox="0 0 200 44" width={100} height={26}>
-                    <text x={0} y={31} fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontSize="26" fontWeight="700" fill="white" letterSpacing="2">SONY</text>
-                  </svg>
-                </div>
-                <div className="psub">PlayStation VR / PSVR2  ·  2013–Present</div>
+                <div className="logo-wrap"><BrandLogo brand="sony" /></div>
+                <div className="psub">PlayStation VR / PSVR2  ·  2013 to Present</div>
               </div>
               <div className="pbody">
-                <span className="pstag b2c">Pure B2C — Console Ecosystem</span>
+                <span className="pstag b2c">Pure B2C: Console Ecosystem</span>
                 <div className="pkpi-row">
                   <div className="pkpi">
                     <span className="kl">2024 AR/VR global market share</span>
-                    <span className="kv">4.3–6.7%</span>
+                    <span className="kv">4.3-6.7%</span>
                   </div>
                   <div className="pkpi">
                     <span className="kl">PSVR2 total units sold (mid-2025 est.)</span>
@@ -2016,7 +1796,7 @@ export function VrPage() {
                 </div>
                 <p style={{ fontSize: '.76rem', color: 'var(--text-mid)', lineHeight: '1.67', margin: '.8rem 0' }}>
                   The analytically significant pricing event: when PSVR2 was temporarily discounted from USD
-                  549 to USD 349, one retailer reported a 2,300% increase in daily sales on day one — more
+                  549 to USD 349, one retailer reported a 2,300% increase in daily sales on day one: more
                   units sold that day than in the entire prior period at USD 549. Sony subsequently reverted
                   to USD 549, forgoing volume. Price was finally cut to USD 399 only in August 2025 under
                   sustained competitive pressure.
@@ -2024,43 +1804,37 @@ export function VrPage() {
                 <div className="pins">
                   Key Finding: Ecosystem lock-in sustains a loyal, highly engaged segment (40% weekly use
                   rate) but structurally caps total addressable market. Approximately 96% of PS5 owners
-                  chose not to adopt PSVR2 — even within a warm, qualified audience that had already
+                  chose not to adopt PSVR2, even within a warm, qualified audience that had already
                   invested in the platform ecosystem.
                 </div>
                 <div className="ptl-sm">
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">Project Morpheus</div>
-                    <div className="pyr">2013–16</div>
+                    <div className="pyr">2013-16</div>
                   </div>
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">PSVR Growth</div>
-                    <div className="pyr">2016–20</div>
+                    <div className="pyr">2016-20</div>
                   </div>
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">PSVR2 Launch</div>
-                    <div className="pyr">2020–24</div>
+                    <div className="pyr">2020-24</div>
                   </div>
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">PC Compatibility</div>
-                    <div className="pyr">2024–25</div>
+                    <div className="pyr">2024-25</div>
                   </div>
                 </div>
               </div>
             </div>
             <div className="pcard">
               <div className="phdr htc">
-                <div className="logo-wrap">
-                  <svg viewBox="0 0 200 44" width={100} height={26}>
-                    <text x={0} y={31} fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontSize="26" fontWeight="700" fill="white" letterSpacing="3">HTC</text>
-                    {" "}
-                    <text x={0} y={44} fontFamily="'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif" fontSize="11" fontWeight="400" fill="rgba(255,255,255,0.65)" letterSpacing="4">VIVE</text>
-                  </svg>
-                </div>
-                <div className="psub">Vive Series  ·  2013–Present</div>
+                <div className="logo-wrap"><BrandLogo brand="htc" /></div>
+                <div className="psub">Vive Series  ·  2013 to Present</div>
               </div>
               <div className="pbody">
                 <span className="pstag piv">Consumer → Enterprise Pivot</span>
@@ -2095,7 +1869,7 @@ export function VrPage() {
                 </p>
                 <div className="pins">
                   Key Finding: A credible B2B pivot requires simultaneous transformation across all four
-                  levers — enterprise hardware, enterprise channel, enterprise service models, and vertical
+                  levers: enterprise hardware, enterprise channel, enterprise service models, and vertical
                   market case studies as procurement credibility signals. Meta’s Quest Pro failure (USD
                   1,499, 2022) directly demonstrates the inverse: enterprise hardware without enterprise
                   channel and services resulted in commercial failure despite technically competitive
@@ -2105,22 +1879,22 @@ export function VrPage() {
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">Consumer Leader</div>
-                    <div className="pyr">2013–16</div>
+                    <div className="pyr">2013-16</div>
                   </div>
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">Pro Pivot Begins</div>
-                    <div className="pyr">2016–20</div>
+                    <div className="pyr">2016-20</div>
                   </div>
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">Full B2B Exit</div>
-                    <div className="pyr">2020–24</div>
+                    <div className="pyr">2020-24</div>
                   </div>
                   <div className="pti">
                     <div className="pdot on"></div>
                     <div className="plab">Enterprise Brand</div>
-                    <div className="pyr">2024–25</div>
+                    <div className="pyr">2024-25</div>
                   </div>
                 </div>
               </div>
@@ -2140,7 +1914,7 @@ export function VrPage() {
               <p>
                 Subsidised pricing is the dominant variable in B2C adoption: Meta (USD 299) vs. Sony (USD
                 549) vs. HTC (USD 1,000+) reflects fundamentally different financial models. Consumer demand
-                is highly price-elastic below ~USD 350–400 and suppressed non-linearly above it.
+                is highly price-elastic below ~USD 350-400 and suppressed non-linearly above it.
               </p>
             </div>
             <div className="lcard">
@@ -2190,11 +1964,10 @@ export function VrPage() {
       </section>
       <section id="conclusions">
         <div className="si">
-          <div className="sec-lbl">Key Findings</div>
           <h2 className="sec-t">Conclusions</h2>
           <div className="con-grid">
             <div className="ccon">
-              <span className="cn">OBJECTIVE 1 • SEM PATH ANALYSIS</span>
+              <span className="cn">Objective 1: SEM path analysis</span>
               <h3>VR Adoption is a Price-Value and Entertainment Positioning Problem</h3>
               <p>
                 Price Value (β=+0.331,
@@ -2218,7 +1991,7 @@ export function VrPage() {
               </p>
             </div>
             <div className="ccon">
-              <span className="cn">OBJECTIVE 1 • ANOVA SUBGROUP TESTS</span>
+              <span className="cn">Objective 1: ANOVA subgroup tests</span>
               <h3>Barriers are Universally Felt Across Consumer Segments</h3>
               <p>
                 One-way ANOVAs across gaming experience and prior VR usage returned no significant
@@ -2226,15 +1999,15 @@ export function VrPage() {
                 {" "}
                 <em>p</em>
                 {" "}
-                &gt; 0.05; all η² below 0.05). VR adoption barriers are not segment-specific — they are
+                &gt; 0.05; all η² below 0.05). VR adoption barriers are not segment-specific; they are
                 structural and universal. This has a direct strategic implication: targeted campaigns for
                 gamers or VR-experienced users will not generate dramatically different adoption outcomes
                 than general population approaches. Structural interventions are required: price convergence
-                to ~USD 350–400, entertainment-first marketing, and expanded trial infrastructure.
+                to ~USD 350-400, entertainment-first marketing, and expanded trial infrastructure.
               </p>
             </div>
             <div className="ccon">
-              <span className="cn">OBJECTIVE 1 • MEDIATION &amp; MODERATION ANALYSIS</span>
+              <span className="cn">Objective 1: mediation &amp; moderation analysis</span>
               <h3>Price-Value and Hedonic Motivation are Independent Adoption Levers</h3>
               <p>
                 Mediation analysis (Sobel
@@ -2243,8 +2016,7 @@ export function VrPage() {
                 =1.262,
                 {" "}
                 <em>p</em>
-                =0.207) confirms that Hedonic Motivation does not significantly mediate the PV → BI pathway
-                — price-value assessment is a direct, rational cognitive judgement. Moderation analysis
+                =0.207) confirms that Hedonic Motivation does not significantly mediate the PV → BI pathway: price-value assessment is a direct, rational cognitive judgement. Moderation analysis
                 confirms Facilitating Conditions do not moderate Somatic Risk’s effect on BI (interaction
                 β=0.031,
                 {" "}
@@ -2256,36 +2028,36 @@ export function VrPage() {
               </p>
             </div>
             <div className="ccon">
-              <span className="cn">OBJECTIVE 2 • CROSS-TECHNOLOGY CASE STUDIES</span>
+              <span className="cn">Objective 2: cross-technology case studies</span>
               <h3>B2B and B2C Technology Adoption are Structurally Different Processes</h3>
               <p>
                 B2B adoption is consistently ROI-led and requires quantifiable business case justification
                 before scaling. B2C adoption requires at least one of three structural enablers: government
                 subsidies, zero-friction access, or strong institutional diffusion. Consumer VR currently
-                lacks all three. Implementation complexity — not technology availability — is the primary
+                lacks all three. Implementation complexity, not technology availability, is the primary
                 B2B bottleneck in mature adoption phases (cf. AI: 78% enterprise adoption but only 6%
                 achieving meaningful EBIT impact). VR’s regulatory neutrality explains the absence of the
                 policy-driven demand acceleration visible in EVs.
               </p>
             </div>
             <div className="ccon">
-              <span className="cn">OBJECTIVE 3 • PRODUCER STRATEGY CASE STUDIES</span>
+              <span className="cn">Objective 3: producer strategy case studies</span>
               <h3>Subsidised Pricing Dominates Consumer Market Share; B2B Requires Full Lever Alignment</h3>
               <p>
                 Meta’s USD 299 Quest 3S captured 74.6% of the 2024 global AR/VR market despite competitors
                 offering superior technical specifications. Sony’s 2,300% single-day sales surge at USD 349
                 vs. near-zero demand at USD 549 directly confirms that consumer demand exists but is
-                price-suppressed above the ~USD 350–400 adoption threshold. HTC’s #2 enterprise brand trust
-                ranking demonstrates that a credible B2B pivot is achievable — but only with simultaneous
+                price-suppressed above the ~USD 350-400 adoption threshold. HTC’s #2 enterprise brand trust
+                ranking demonstrates that a credible B2B pivot is achievable, but only with simultaneous
                 transformation across all four strategic levers: pricing, channel, feature focus, and
                 partnerships.
               </p>
             </div>
             <div className="ccon">
-              <span className="cn">OBJECTIVE 3 • STRATEGIC ASSESSMENT</span>
+              <span className="cn">Objective 3: strategic assessment</span>
               <h3>Meta’s Loss-Leading Model Has Reached Its Strategic Limits</h3>
               <p>
-                USD 83.6B in cumulative Reality Labs losses (2020–2025) with no near-term profitability
+                USD 83.6B in cumulative Reality Labs losses (2020-2025) with no near-term profitability
                 path, combined with the late 2025 reorientation toward AI wearables (Ray-Ban Meta smart
                 glasses) and approximately 1,000 Reality Labs layoffs in January 2026, signals that even the
                 world’s best-capitalised VR producer has concluded standalone VR headsets cannot
@@ -2298,7 +2070,7 @@ export function VrPage() {
           <div className="cov">
             <div className="bq">
               “VR adoption divergence reflects structural differences in how enterprise and consumer markets
-              evaluate technology — not temporary market conditions or hardware immaturity.”
+              evaluate technology, not temporary market conditions or hardware immaturity.”
             </div>
             <p>
               Enterprise VR adoption succeeds because it operates within a B2B purchasing logic that is
@@ -2310,438 +2082,256 @@ export function VrPage() {
               non-gaming “killer application” for broader demographics, and VR lacks all three structural
               enablers that drove mass consumer adoption in PCs, EVs, and AI tools. The path to consumer VR
               mass adoption runs through the same structural requirements that preceded every prior consumer
-              technology transition — and identifying which of those pathways is available to VR producers
+              technology transition, and identifying which of those pathways is available to VR producers
               is the central strategic challenge of the next phase of market development.
             </p>
           </div>
         </div>
       </section>
-      <section id="supervisor">
-        <div className="si">
-          <div className="sec-lbl">Research Team</div>
-          <h2 className="sec-t">About this Research</h2>
-          <div className="sup-grid">
-            <div>
-              <h3 className="sub-t">Principal Researcher</h3>
-              <div className="supcard">
-                <div style={{ flex: '1' }}>
-                  <div className="sname">Aman Tater</div>
-                  <div className="stitle">
-                    Bachelor Thesis Project (BTP) • Session 2025‑26
-                    <br />
-                    Department of Mechanical Engineering
-                    <br />
-                    Indian Institute of Technology Kharagpur
-                  </div>
-                  <p style={{ fontSize: '.77rem', color: 'var(--text-mid)', lineHeight: '1.68', margin: '.5rem 0' }}>
-                    This BTP research spans quantitative survey design and analysis (
-                    <em>n</em>
-                    =144, extended UTAUT2 framework), structural equation modelling including mediation and
-                    moderation analysis, systematic cross-technology case study development (PC, EV, AI),
-                    and producer strategy analysis (Meta, Sony, HTC) — integrated into a unified
-                    mixed-methods investigation into VR adoption divergence across B2B and B2C markets.
-                  </p>
-                  <div className="slinks">
-                    <a href="mailto:amantater026@gmail.com" className="slink mail">✉ amantater026@gmail.com</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div>
-              <h3 className="sub-t">Thesis Supervisor</h3>
-              <div className="supcard">
-                <div style={{ flex: '1' }}>
-                  <div className="sname">Prof. Kaushal Kumar Bhagat</div>
-                  <div className="stitle">
-                    Advanced Technology Development Centre (ATDC)
-                    <br />
-                    Indian Institute of Technology Kharagpur
-                  </div>
-                  <p style={{ fontSize: '.77rem', color: 'var(--text-mid)', lineHeight: '1.68', margin: '.5rem 0' }}>
-                    Professor Bhagat’s research focuses on educational technology, technology-enhanced
-                    learning, immersive learning environments, mobile learning, and game-based learning. His
-                    work at ATDC at IIT Kharagpur bridges emerging immersive technologies — including
-                    virtual reality and augmented reality — with their pedagogical and organisational
-                    applications. This research focus directly informed the study’s theoretical framework
-                    for examining VR adoption barriers, enterprise value capture, and the educational and
-                    enterprise diffusion of immersive hardware.
-                  </p>
-                  <div className="slinks">
-                    <a href="https://scholar.google.com/citations?user=zE9msuwAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" className="slink sch">🎓 Google Scholar Profile</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <hr className="divider" />
-          <div className="abs-grid">
-            <div className="ocard">
-              <div className="otag blue">Methodology</div>
-              <h3>Mixed Methods Research</h3>
-              <p>
-                Pragmatist philosophical orientation. Integrates quantitative SEM path analysis (
-                <em>n</em>
-                =144), Cronbach’s alpha reliability, KMO/Bartlett’s suitability, one-way ANOVA, mediation
-                analysis (Sobel test), moderation analysis, and qualitative cross-case analysis across six
-                organisations and three technology domains spanning 75 years of adoption history.
-              </p>
-            </div>
-            <div className="ocard">
-              <div className="otag rose">Theoretical Framework</div>
-              <h3>Extended UTAUT2</h3>
-              <p>
-                Built on Venkatesh, Thong &amp; Xu (2012). Extended with three VR-specific constructs:
-                Somatic Risk, Ecosystem Maturity, and Trialability. Validated through data suitability tests
-                (KMO=0.734; Bartlett’s
-                {" "}
-                <em>p</em>
-                &lt;0.001), construct reliability (Cronbach’s α), and demographic invariance (ANOVA). Model
-                {" "}
-                <em>R</em>
-                ²=0.426.
-              </p>
-            </div>
-            <div className="ocard">
-              <div className="otag gold">Research Scope</div>
-              <h3>Multi-Level Analysis</h3>
-              <p>
-                Consumer-level (survey analysis), technology-level (PC, EV, AI case studies spanning
-                1950–2025), and firm-level (Meta, Sony, HTC producer case studies) analyses integrated into
-                a unified explanatory framework for VR adoption divergence from individual perception to
-                market structure.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
       <section id="references">
         <div className="si">
-          <div className="sec-lbl">Bibliography</div>
           <h2 className="sec-t">References</h2>
           <p className="sec-desc" style={{ marginBottom: '1.75rem' }}>
-            All sources cited in this research, organised by category. Market and industry data are sourced
+            All 43 sources cited in this research, in 7 groups. Market and industry data are sourced
             from IDC, Counterpoint Research, and verified company disclosures. Producer case study figures
             are sourced from company earnings releases and analyst reports. Interpretive conclusions are
             explicitly identified as such throughout the main text.
           </p>
-          <span className="ref-cat">A. Technology Adoption Theory</span>
-          <div className="ref-grid">
-            <div className="ref-item">
-              <span>Venkatesh, V., Thong, J.Y.L. and Xu, X. (2012)</span>
+                    <div className="ref-groups">
+          <details className="ref-group" open>
+            <summary><span className="rg-name">A. Technology Adoption Theory</span><span className="rg-count">6 sources</span></summary>
+            <ol className="ref-list">
+              <li className="ref-item"><span>Venkatesh, V., Thong, J.Y.L. and Xu, X. (2012)</span>
               {" "}
               ‘Consumer Acceptance and Use of Information Technology: Extending the Unified Theory of
               Acceptance and Use of Technology’,
               {" "}
               <em>MIS Quarterly</em>
-              , 36(1), pp. 157–178.
-            </div>
-            <div className="ref-item">
-              <span>Venkatesh, V., Morris, M.G., Davis, G.B. and Davis, F.D. (2003)</span>
+              , 36(1), pp. 157-178.</li>
+              <li className="ref-item"><span>Venkatesh, V., Morris, M.G., Davis, G.B. and Davis, F.D. (2003)</span>
               {" "}
               ‘User Acceptance of Information Technology: Toward a Unified View’,
               {" "}
               <em>MIS Quarterly</em>
-              , 27(3), pp. 425–478.
-            </div>
-            <div className="ref-item">
-              <span>Davis, F.D. (1989)</span>
+              , 27(3), pp. 425-478.</li>
+              <li className="ref-item"><span>Davis, F.D. (1989)</span>
               {" "}
               ‘Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology’,
               {" "}
               <em>MIS Quarterly</em>
-              , 13(3), pp. 319–340.
-            </div>
-            <div className="ref-item">
-              <span>Rogers, E.M. (2003)</span>
+              , 13(3), pp. 319-340.</li>
+              <li className="ref-item"><span>Rogers, E.M. (2003)</span>
               {" "}
               <em>Diffusion of Innovations</em>
-              , 5th edn. New York: Free Press.
-            </div>
-            <div className="ref-item">
-              <span>Christensen, C.M. (1997)</span>
+              , 5th edn. New York: Free Press.</li>
+              <li className="ref-item"><span>Christensen, C.M. (1997)</span>
               {" "}
               <em>The Innovator’s Dilemma</em>
-              . Boston: Harvard Business School Press.
-            </div>
-            <div className="ref-item">
-              <span>Baron, R.M. and Kenny, D.A. (1986)</span>
+              . Boston: Harvard Business School Press.</li>
+              <li className="ref-item"><span>Baron, R.M. and Kenny, D.A. (1986)</span>
               {" "}
               ‘The Moderator-Mediator Variable Distinction in Social Psychological Research’,
               {" "}
               <em>Journal of Personality and Social Psychology</em>
-              , 51(6), pp. 1173–1182.
-            </div>
-          </div>
-          <span className="ref-cat">B. Survey Methodology and Statistical Analysis</span>
-          <div className="ref-grid">
-            <div className="ref-item">
-              <span>Kaiser, H.F. (1970)</span>
+              , 51(6), pp. 1173-1182.</li>
+            </ol>
+          </details>
+          <details className="ref-group">
+            <summary><span className="rg-name">B. Survey Methodology and Statistical Analysis</span><span className="rg-count">6 sources</span></summary>
+            <ol className="ref-list">
+              <li className="ref-item"><span>Kaiser, H.F. (1970)</span>
               {" "}
               ‘A second generation Little Jiffy’,
               {" "}
               <em>Psychometrika</em>
-              , 35, pp. 401–415. [KMO test basis]
-            </div>
-            <div className="ref-item">
-              <span>Bartlett, M.S. (1950)</span>
+              , 35, pp. 401-415. [KMO test basis]</li>
+              <li className="ref-item"><span>Bartlett, M.S. (1950)</span>
               {" "}
               ‘Tests of significance in factor analysis’,
               {" "}
               <em>British Journal of Statistical Psychology</em>
-              , 3, pp. 77–85. [Bartlett’s test basis]
-            </div>
-            <div className="ref-item">
-              <span>Cronbach, L.J. (1951)</span>
+              , 3, pp. 77-85. [Bartlett’s test basis]</li>
+              <li className="ref-item"><span>Cronbach, L.J. (1951)</span>
               {" "}
               ‘Coefficient alpha and the internal structure of tests’,
               {" "}
               <em>Psychometrika</em>
-              , 16, pp. 297–334. [Cronbach’s α basis]
-            </div>
-            <div className="ref-item">
-              <span>Sobel, M.E. (1982)</span>
+              , 16, pp. 297-334. [Cronbach’s α basis]</li>
+              <li className="ref-item"><span>Sobel, M.E. (1982)</span>
               {" "}
               ‘Asymptotic confidence intervals for indirect effects in structural equation models’,
               {" "}
               <em>Sociological Methodology</em>
-              , 13, pp. 290–312. [Sobel test basis]
-            </div>
-            <div className="ref-item">
-              <span>Hair, J.F., Black, W.C., Babin, B.J. and Anderson, R.E. (2010)</span>
+              , 13, pp. 290-312. [Sobel test basis]</li>
+              <li className="ref-item"><span>Hair, J.F., Black, W.C., Babin, B.J. and Anderson, R.E. (2010)</span>
               {" "}
               <em>Multivariate Data Analysis</em>
-              , 7th edn. Upper Saddle River: Pearson Prentice Hall.
-            </div>
-            <div className="ref-item">
-              <span>Guttman, L. (1950)</span>
+              , 7th edn. Upper Saddle River: Pearson Prentice Hall.</li>
+              <li className="ref-item"><span>Guttman, L. (1950)</span>
               {" "}
               ‘The basis for scalogram analysis’ in Stouffer, S.A. et al. (eds.)
               {" "}
               <em>Measurement and Prediction</em>
-              . Princeton: Princeton University Press. [Guttman scale for VR experience segmentation]
-            </div>
-          </div>
-          <span className="ref-cat">C. VR Market and Industry Data</span>
-          <div className="ref-grid">
-            <div className="ref-item">
-              <span>IDC Worldwide Quarterly AR/VR Headset Tracker</span>
+              . Princeton: Princeton University Press. [Guttman scale for VR experience segmentation]</li>
+            </ol>
+          </details>
+          <details className="ref-group">
+            <summary><span className="rg-name">C. VR Market and Industry Data</span><span className="rg-count">6 sources</span></summary>
+            <ol className="ref-list">
+              <li className="ref-item"><span>IDC Worldwide Quarterly AR/VR Headset Tracker</span>
               {" "}
-              Q2 2017–Q4 2024. Framingham: International Data Corporation.
-            </div>
-            <div className="ref-item">
-              <span>Counterpoint Research</span>
+              Q2 2017 to Q4 2024. Framingham: International Data Corporation.</li>
+              <li className="ref-item"><span>Counterpoint Research</span>
               {" "}
-              Global XR Market Share Quarterly (2024). Various quarterly reports.
-            </div>
-            <div className="ref-item">
-              <span>MarketsandMarkets</span>
+              Global XR Market Share Quarterly (2024). Various quarterly reports.</li>
+              <li className="ref-item"><span>MarketsandMarkets</span>
               {" "}
               (2024)
               {" "}
               <em>Virtual Reality Market: Global Forecast to 2030</em>
-              . Chicago: MarketsandMarkets.
-            </div>
-            <div className="ref-item">
-              <span>PwC</span>
+              . Chicago: MarketsandMarkets.</li>
+              <li className="ref-item"><span>PwC</span>
               {" "}
               (2020)
               {" "}
               <em>Seeing Is Believing: How VR and AR Will Transform Business and the Economy</em>
-              . London: PricewaterhouseCoopers.
-            </div>
-            <div className="ref-item">
-              <span>Gartner</span>
+              . London: PricewaterhouseCoopers.</li>
+              <li className="ref-item"><span>Gartner</span>
               {" "}
-              Hype Cycle for Immersive Technologies. Various editions 2018–2024. Stamford: Gartner Inc.
-            </div>
-            <div className="ref-item">
-              <span>SuperData Research</span>
+              Hype Cycle for Immersive Technologies. Various editions 2018-2024. Stamford: Gartner Inc.</li>
+              <li className="ref-item"><span>SuperData Research</span>
               {" "}
               (2018)
               {" "}
               <em>XR Annual Report</em>
-              . New York: SuperData Research (Nielsen).
-            </div>
-          </div>
-          <span className="ref-cat">D. Producer Case Study Sources</span>
-          <div className="ref-grid">
-            <div className="ref-item">
-              <span>Meta Platforms Inc.</span>
+              . New York: SuperData Research (Nielsen).</li>
+            </ol>
+          </details>
+          <details className="ref-group">
+            <summary><span className="rg-name">D. Producer Case Study Sources</span><span className="rg-count">8 sources</span></summary>
+            <ol className="ref-list">
+              <li className="ref-item"><span>Meta Platforms Inc.</span>
               {" "}
-              Quarterly Earnings Releases and Reality Labs Segment Financial Disclosures, Q1 2020–Q4 2024.
-              Menlo Park: Meta Platforms Inc. Available at: investor.fb.com.
-            </div>
-            <div className="ref-item">
-              <span>Sony Interactive Entertainment</span>
+              Quarterly Earnings Releases and Reality Labs Segment Financial Disclosures, Q1 2020 to Q4 2024.
+              Menlo Park: Meta Platforms Inc. Available at: investor.fb.com.</li>
+              <li className="ref-item"><span>Sony Interactive Entertainment</span>
               {" "}
-              PlayStation VR Unit Sales Milestones (Press Releases, 2017–2020) and Investor Relations
-              Presentations (2022–2025). Tokyo: Sony Interactive Entertainment LLC.
-            </div>
-            <div className="ref-item">
-              <span>Bloomberg</span>
+              PlayStation VR Unit Sales Milestones (Press Releases, 2017-2020) and Investor Relations
+              Presentations (2022-2025). Tokyo: Sony Interactive Entertainment LLC.</li>
+              <li className="ref-item"><span>Bloomberg</span>
               {" "}
               (2023) Sony Halved PSVR2 Internal Sales Forecast Before Launch. Bloomberg Technology, January
-              2023.
-            </div>
-            <div className="ref-item">
-              <span>HTC Corporation</span>
+              2023.</li>
+              <li className="ref-item"><span>HTC Corporation</span>
               {" "}
               Press Releases: Vive Business Edition (2016), Vive Pro (2018), Vive Pro Eye (2019), Vive Focus
-              3 (2021), Vive XR Elite (2023), Vive Focus Vision (2024). New Taipei City: HTC Corporation.
-            </div>
-            <div className="ref-item">
-              <span>HTC Corporation</span>
+              3 (2021), Vive XR Elite (2023), Vive Focus Vision (2024). New Taipei City: HTC Corporation.</li>
+              <li className="ref-item"><span>HTC Corporation</span>
               {" "}
               (2024) GDC 2024 Announcement: VIVEPORT 90% Developer Revenue Share. New Taipei City: HTC
-              Corporation.
-            </div>
-            <div className="ref-item">
-              <span>Road to VR</span>
+              Corporation.</li>
+              <li className="ref-item"><span>Road to VR</span>
               {" "}
-              Various articles on HTC strategic positioning, 2020–2024. Available at: roadtovr.com.
-              [Accessed 2024–2025]
-            </div>
-            <div className="ref-item">
-              <span>2024 XR Industry Insider Survey</span>
+              Various articles on HTC strategic positioning, 2020-2024. Available at: roadtovr.com.
+              [Accessed 2024-2025]</li>
+              <li className="ref-item"><span>2024 XR Industry Insider Survey</span>
               {" "}
-              Enterprise VR Brand Trust Rankings. XR Association, 2024.
-            </div>
-            <div className="ref-item">
-              <span>Oculus/Meta Press Releases:</span>
+              Enterprise VR Brand Trust Rankings. XR Association, 2024.</li>
+              <li className="ref-item"><span>Oculus/Meta Press Releases:</span>
               {" "}
               Rift (2016), Quest (2019), Quest 2 (2020), Quest Pro (2022), Quest 3 (2023), Quest 3S (2024).
-              Menlo Park: Meta Platforms Inc.
-            </div>
-          </div>
-          <span className="ref-cat">E. Personal Computer Case Study Sources</span>
-          <div className="ref-grid">
-            <div className="ref-item">
-              <span>Computer History Museum</span>
+              Menlo Park: Meta Platforms Inc.</li>
+            </ol>
+          </details>
+          <details className="ref-group">
+            <summary><span className="rg-name">E. Personal Computer Case Study Sources</span><span className="rg-count">5 sources</span></summary>
+            <ol className="ref-list">
+              <li className="ref-item"><span>Computer History Museum</span>
               {" "}
-              Historical records on PC adoption, 1975–2010. Available at: computerhistory.org.
-            </div>
-            <div className="ref-item">
-              <span>IBM Corporation</span>
+              Historical records on PC adoption, 1975-2010. Available at: computerhistory.org.</li>
+              <li className="ref-item"><span>IBM Corporation</span>
               {" "}
               (1964) System/360 Announcement, 7 April 1964. Armonk: IBM Corporation. [Historical press
-              release]
-            </div>
-            <div className="ref-item">
-              <span>Microsoft Corporation</span>
+              release]</li>
+              <li className="ref-item"><span>Microsoft Corporation</span>
               {" "}
-              (1995) Windows 95 Sales Data and Launch Documentation. Redmond: Microsoft Corporation.
-            </div>
-            <div className="ref-item">
-              <span>IDC</span>
+              (1995) Windows 95 Sales Data and Launch Documentation. Redmond: Microsoft Corporation.</li>
+              <li className="ref-item"><span>IDC</span>
               {" "}
-              Global PC Shipments Historical Data. Various years 1980–2024. Framingham: International Data
-              Corporation.
-            </div>
-            <div className="ref-item">
-              <span>MarketsandMarkets</span>
+              Global PC Shipments Historical Data. Various years 1980-2024. Framingham: International Data
+              Corporation.</li>
+              <li className="ref-item"><span>MarketsandMarkets</span>
               {" "}
               (2024) Global AI PC Market: USD 50.68B (2024); 42.8% CAGR projection through 2034. Chicago:
-              MarketsandMarkets.
-            </div>
-          </div>
-          <span className="ref-cat">F. Electric Vehicle Case Study Sources</span>
-          <div className="ref-grid">
-            <div className="ref-item">
-              <span>California Air Resources Board</span>
+              MarketsandMarkets.</li>
+            </ol>
+          </details>
+          <details className="ref-group">
+            <summary><span className="rg-name">F. Electric Vehicle Case Study Sources</span><span className="rg-count">6 sources</span></summary>
+            <ol className="ref-list">
+              <li className="ref-item"><span>California Air Resources Board</span>
               {" "}
               (1990) Zero Emissions Vehicle (ZEV) Mandate Documentation. Sacramento: CARB. Available at:
-              arb.ca.gov.
-            </div>
-            <div className="ref-item">
-              <span>BloombergNEF</span>
+              arb.ca.gov.</li>
+              <li className="ref-item"><span>BloombergNEF</span>
               {" "}
-              (2020–2024)
+              (2020-2024)
               {" "}
               <em>Electric Vehicle Outlook</em>
-              . Annual editions. New York: Bloomberg New Energy Finance.
-            </div>
-            <div className="ref-item">
-              <span>International Energy Agency</span>
+              . Annual editions. New York: Bloomberg New Energy Finance.</li>
+              <li className="ref-item"><span>International Energy Agency</span>
               {" "}
-              (2021–2024)
+              (2021-2024)
               {" "}
               <em>Global EV Outlook</em>
-              . Annual editions. Paris: IEA. Available at: iea.org.
-            </div>
-            <div className="ref-item">
-              <span>MIT Technology Review</span>
+              . Annual editions. Paris: IEA. Available at: iea.org.</li>
+              <li className="ref-item"><span>MIT Technology Review</span>
               {" "}
-              Analysis of EV subsidy effectiveness based on 2011–2015 registration data. Cambridge:
-              Massachusetts Institute of Technology.
-            </div>
-            <div className="ref-item">
-              <span>United States Congress</span>
+              Analysis of EV subsidy effectiveness based on 2011-2015 registration data. Cambridge:
+              Massachusetts Institute of Technology.</li>
+              <li className="ref-item"><span>United States Congress</span>
               {" "}
               (2022) Inflation Reduction Act: Electric Vehicle Tax Credit Provisions. Washington D.C.: 117th
-              United States Congress.
-            </div>
-            <div className="ref-item">
-              <span>European Commission</span>
+              United States Congress.</li>
+              <li className="ref-item"><span>European Commission</span>
               {" "}
               EU 2035 Zero-Emission Vehicle Targets and Regulatory Documentation. Brussels: European
-              Commission. Available at: ec.europa.eu.
-            </div>
-          </div>
-          <span className="ref-cat">G. Artificial Intelligence Tools Case Study Sources</span>
-          <div className="ref-grid">
-            <div className="ref-item">
-              <span>OpenAI</span>
+              Commission. Available at: ec.europa.eu.</li>
+            </ol>
+          </details>
+          <details className="ref-group">
+            <summary><span className="rg-name">G. Artificial Intelligence Tools Case Study Sources</span><span className="rg-count">6 sources</span></summary>
+            <ol className="ref-list">
+              <li className="ref-item"><span>OpenAI</span>
               {" "}
-              (2022–2023) ChatGPT Launch Announcement (30 November 2022); GPT-4 Release (14 March 2023);
-              ChatGPT Enterprise Launch (August 2023). San Francisco: OpenAI. Available at: blog.openai.com.
-            </div>
-            <div className="ref-item">
-              <span>Harvard Business School</span>
+              (2022-2023) ChatGPT Launch Announcement (30 November 2022); GPT-4 Release (14 March 2023);
+              ChatGPT Enterprise Launch (August 2023). San Francisco: OpenAI. Available at: blog.openai.com.</li>
+              <li className="ref-item"><span>Harvard Business School</span>
               {" "}
               (2024) AI Productivity Study: 25.1% faster task completion, cited in Fullview.io (2024) ‘200+
-              AI Statistics and Trends for 2025’. Available at: fullview.io. [Accessed December 2024]
-            </div>
-            <div className="ref-item">
-              <span>BCG</span>
+              AI Statistics and Trends for 2025’. Available at: fullview.io. [Accessed December 2024]</li>
+              <li className="ref-item"><span>BCG</span>
               {" "}
-              (2025) ‘Are You Generating Value from AI?’ 15 October 2025. Boston: Boston Consulting Group.
-            </div>
-            <div className="ref-item">
-              <span>IBM Institute for Business Value</span>
+              (2025) ‘Are You Generating Value from AI?’ 15 October 2025. Boston: Boston Consulting Group.</li>
+              <li className="ref-item"><span>IBM Institute for Business Value</span>
               {" "}
               (2024) ‘Data Suggests Growth in Enterprise Adoption of AI’, 10 January 2024. Armonk: IBM
-              Corporation.
-            </div>
-            <div className="ref-item">
-              <span>European Parliament and Council</span>
+              Corporation.</li>
+              <li className="ref-item"><span>European Parliament and Council</span>
               {" "}
-              (2024) Regulation (EU) 2024/1689 — Artificial Intelligence Act. Brussels: Official Journal of
-              the European Union. [Enforcement began 2 August 2025]
-            </div>
-            <div className="ref-item">
-              <span>Menlo VC</span>
+              (2024) Regulation (EU) 2024/1689: Artificial Intelligence Act. Brussels: Official Journal of
+              the European Union. [Enforcement began 2 August 2025]</li>
+              <li className="ref-item"><span>Menlo VC</span>
               {" "}
               (2025)
               {" "}
               <em>2025: The State of Generative AI in the Enterprise</em>
-              , 14 December 2025. Menlo Park: Menlo Ventures.
-            </div>
+              , 14 December 2025. Menlo Park: Menlo Ventures.</li>
+            </ol>
+          </details>
           </div>
         </div>
       </section>
-      <footer>
-        <p>
-          Bachelor Thesis Project (BTP)  ·
-          {" "}
-          <span>Aman Tater</span>
-          {" "}
-          ·  Department of Mechanical Engineering  ·  IIT Kharagpur  ·  Session 2025‑26
-        </p>
-        <p style={{ marginTop: '.3rem', fontSize: '.68rem' }}>
-          Supervisor: Prof. Kaushal Kumar Bhagat  ·  Advanced Technology Development Centre  ·  IIT
-          Kharagpur
-        </p>
-      </footer>
     </ProjectPage>
   )
 }
