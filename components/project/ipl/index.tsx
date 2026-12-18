@@ -9,7 +9,7 @@ export const iplMeta = {
 
 export function IplPage() {
   return (
-    <ProjectPage accent="#2D5A7B" className="pg-ipl">
+    <ProjectPage className="pg-ipl">
       <header className="hero">
         <div className="wrap">
           <p className="meta">Analytics case study · Sports analytics · SQL, Postgres, dashboard design</p>

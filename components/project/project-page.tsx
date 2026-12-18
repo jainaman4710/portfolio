@@ -4,10 +4,9 @@ import "../../app/projects/project.css"
 
 /**
  * Shell for every project page: the site header, then the page body in the project-page theme.
- * All projects use the shared portfolio palette. The legacy accent prop is accepted
- * for compatibility with existing project components, but no longer overrides the theme.
+ * All projects use the shared portfolio palette.
  */
-export function ProjectPage({ className, children }: { accent: string; className?: string; children: ReactNode }) {
+export function ProjectPage({ className, children }: { className?: string; children: ReactNode }) {
   return (
     <>
       <Header />

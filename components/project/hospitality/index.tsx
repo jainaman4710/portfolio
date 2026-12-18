@@ -25,7 +25,7 @@ export const hospitalityMeta = {
 
 export function HospitalityPage() {
   return (
-    <ProjectPage accent="#0D6E6E">
+    <ProjectPage>
       <>
       <section id="hero" className="pf-hero">
         <div className="pf-container">

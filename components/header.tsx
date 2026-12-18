@@ -1,5 +1,7 @@
 "use client"
 
+import { Menu, X } from "lucide-react"
+import { EMAIL, EMAIL_HREF, GITHUB_URL, LINKEDIN_URL } from "@/lib/contact"
 import { useState } from "react"
 import Link from "next/link"
 import { GithubIcon, LinkedinIcon } from "./icons"
@@ -41,7 +43,7 @@ export function Header() {
 
         <div className="flex items-center gap-1">
           <a
-            href="https://www.linkedin.com/in/aman-tater"
+            href={LINKEDIN_URL}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
@@ -50,7 +52,7 @@ export function Header() {
             <LinkedinIcon className="h-4 w-4" />
           </a>
           <a
-            href="https://github.com/jainaman4710"
+            href={GITHUB_URL}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -59,10 +61,10 @@ export function Header() {
             <GithubIcon className="h-4 w-4" />
           </a>
           <a
-            href="mailto:amantater026@gmail.com"
+            href={EMAIL_HREF}
             className="t-ui no-underline transition-colors hidden md:inline-flex items-center min-h-11 px-2 text-primary hover:text-blue-hover"
           >
-            amantater026@gmail.com
+            {EMAIL}
           </a>
 
           {/* Mobile menu toggle — only shown below the `sm` breakpoint */}
@@ -74,21 +76,7 @@ export function Header() {
             aria-controls="mobile-nav"
             onClick={() => setIsMenuOpen((open) => !open)}
           >
-            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-              fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              {isMenuOpen ? (
-                <>
-                  <line x1="18" y1="6" x2="6" y2="18" />
-                  <line x1="6" y1="6" x2="18" y2="18" />
-                </>
-              ) : (
-                <>
-                  <line x1="3" y1="6" x2="21" y2="6" />
-                  <line x1="3" y1="12" x2="21" y2="12" />
-                  <line x1="3" y1="18" x2="21" y2="18" />
-                </>
-              )}
-            </svg>
+            {isMenuOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
       </div>

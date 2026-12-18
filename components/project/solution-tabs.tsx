@@ -1,49 +1,23 @@
 "use client"
 
-import { useId, useState, type ReactNode } from "react"
+import type { ReactNode } from "react"
+import { ClassTabs } from "./class-tabs"
 
 type Tab = { id: string; label: string; content: ReactNode }
 
-/** Segmented tab control with one visible panel. Keyboard: left/right arrows move between tabs. */
+/** Segmented tab control with one visible panel. Same behaviour as ClassTabs (including arrow keys) with the hospitality page's styling. */
 export function SolutionTabs({ tabs, label }: { tabs: Tab[]; label: string }) {
-  const [active, setActive] = useState(tabs[0].id)
-  const uid = useId()
-
-  function onKey(e: React.KeyboardEvent, index: number) {
-    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return
-    e.preventDefault()
-    const next = (index + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length
-    setActive(tabs[next].id)
-    document.getElementById(`${uid}-tab-${tabs[next].id}`)?.focus()
-  }
-
   return (
-    <>
-      <div className="pf-tabs" role="tablist" aria-label={label}>
-        {tabs.map((t, i) => (
-          <button
-            key={t.id}
-            id={`${uid}-tab-${t.id}`}
-            type="button"
-            role="tab"
-            aria-selected={active === t.id}
-            aria-controls={`${uid}-panel-${t.id}`}
-            tabIndex={active === t.id ? 0 : -1}
-            className="pf-tab"
-            onClick={() => setActive(t.id)}
-            onKeyDown={(e) => onKey(e, i)}
-          >
-            {t.label}
-          </button>
-        ))}
-      </div>
-      {tabs.map((t) =>
-        active === t.id ? (
-          <div key={t.id} id={`${uid}-panel-${t.id}`} role="tabpanel" aria-labelledby={`${uid}-tab-${t.id}`} className="sol-panel">
-            {t.content}
-          </div>
-        ) : null,
-      )}
-    </>
+    <ClassTabs
+      label={label}
+      ids={tabs.map((t) => t.id)}
+      labels={tabs.map((t) => t.label)}
+      panes={tabs.map((t) => t.content)}
+      barClass="pf-tabs"
+      tabClass="pf-tab"
+      paneClass="sol-panel"
+      paneIdPrefix="panel-"
+      hideInactive
+    />
   )
 }

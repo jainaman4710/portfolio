@@ -1,5 +1,4 @@
 // @ts-nocheck
-/* eslint-disable */
 // Interactions for the Mirage page. Returns a cleanup function.
 export function initMirage() {
   let alive = true

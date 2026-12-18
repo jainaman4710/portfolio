@@ -10,7 +10,7 @@ export const mirageMeta = {
 
 export function MiragePage() {
   return (
-    <ProjectPage accent="#1E4E9C" className="pg-mirage">
+    <ProjectPage className="pg-mirage">
       <div id="prog">
       </div>
       <nav className="mg-nav">

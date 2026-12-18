@@ -11,7 +11,7 @@ export const ethicalMeta = {
 
 export function EthicalPage() {
   return (
-    <ProjectPage accent="#4A7C2A" className="pg-ethical">
+    <ProjectPage className="pg-ethical">
       <div className="hero fade-up">
         <div>
           <div className="hero-tag">Portfolio Case Study</div>

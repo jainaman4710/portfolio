@@ -9,7 +9,7 @@ export const linguaflyMeta = {
 
 export function LinguaflyPage() {
   return (
-    <ProjectPage accent="#c84b2f" className="pg-linguafly">
+    <ProjectPage className="pg-linguafly">
       <section className="hero" id="hero" style={{ borderTop: 'none' }}>
         <div className="hero-canvas">
           <svg viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice">

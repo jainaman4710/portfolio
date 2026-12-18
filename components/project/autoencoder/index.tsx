@@ -10,7 +10,7 @@ export const autoencoderMeta = {
 
 export function AutoencoderPage() {
   return (
-    <ProjectPage accent="#1A56DB" className="pg-autoencoder">
+    <ProjectPage className="pg-autoencoder">
       <div className="main">
         {" "}
         {" "}

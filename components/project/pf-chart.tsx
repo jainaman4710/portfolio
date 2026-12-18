@@ -1,10 +1,8 @@
 "use client"
 
-import { Chart as ChartJS, registerables, type ChartConfiguration, type ChartType } from "chart.js"
+import { type ChartConfiguration, type ChartType } from "chart.js"
 import { Chart } from "react-chartjs-2"
 import { setupCharts } from "./chart-setup"
-
-ChartJS.register(...registerables)
 
 /**
  * Renders a Chart.js configuration as a canvas. Used by the ported project pages: each page keeps its chart

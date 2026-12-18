@@ -16,6 +16,7 @@ export function ClassTabs({
   paneClass,
   paneIdPrefix = "pane-",
   activeClass = "active",
+  hideInactive = false,
 }: {
   label: string
   ids: string[]
@@ -26,6 +27,8 @@ export function ClassTabs({
   paneClass: string
   paneIdPrefix?: string
   activeClass?: string
+  /** Render only the selected panel instead of hiding the others with the active class. */
+  hideInactive?: boolean
 }) {
   const [index, setIndex] = useState(0)
   const move = (to: number) => {
@@ -56,7 +59,7 @@ export function ClassTabs({
           </button>
         ))}
       </div>
-      {panes.map((pane, i) => (
+      {panes.map((pane, i) => (hideInactive && i !== index ? null : (
         <div
           key={ids[i]}
           id={`${paneIdPrefix}${ids[i]}`}
@@ -66,7 +69,7 @@ export function ClassTabs({
         >
           {pane}
         </div>
-      ))}
+      )))}
     </>
   )
 }

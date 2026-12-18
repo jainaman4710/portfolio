@@ -1,27 +1,16 @@
 "use client"
 
-import {
-  ArcElement,
-  BarElement,
-  CategoryScale,
-  Chart as ChartJS,
-  Filler,
-  Legend,
-  LineElement,
-  LinearScale,
-  PointElement,
-  Tooltip,
-} from "chart.js"
+import { Chart as ChartJS, registerables } from "chart.js"
 import { PF } from "@/lib/chart-theme"
 
 let ready = false
 
-/** Registers Chart.js parts and applies the portfolio chart theme once per page load. */
+/** Registers every Chart.js part and applies the portfolio chart theme once per page load. */
 export function setupCharts() {
   if (ready) return
   ready = true
 
-  ChartJS.register(ArcElement, BarElement, CategoryScale, Filler, Legend, LineElement, LinearScale, PointElement, Tooltip)
+  ChartJS.register(...registerables)
 
   const d = ChartJS.defaults
   d.font.family = PF.font

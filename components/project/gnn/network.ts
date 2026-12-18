@@ -1,13 +1,18 @@
-// @ts-nocheck
  
-// Interactive hub network for the GNN case study (ported from the original page script; drawing code unchanged).
-export function initNetwork() {
-  // NETWORK CANVAS
-const cv=document.getElementById('networkCanvas');
-  const ctx=cv.getContext('2d');
-  let W,H,nodes=[],edges=[],hov=null;
+// Interactive hub network for the GNN case study (drawing code unchanged from the original page script).
+type Risk='high'|'med'|'low';
+type Hub={id:string;bt:number;delay:number;risk:Risk};
+type GraphNode=Hub&{x:number;y:number;r:number};
+type Edge={s:number;t:number;breach:boolean};
 
-  const topHubs=[
+export function initNetwork() {
+  const cvEl=document.getElementById('networkCanvas') as HTMLCanvasElement|null;
+  const ctxEl=cvEl?.getContext('2d');
+  if(!cvEl||!ctxEl)return;
+  const cv:HTMLCanvasElement=cvEl,ctx:CanvasRenderingContext2D=ctxEl;
+  let W=0,H=0,nodes:GraphNode[]=[],edges:Edge[]=[],hov:number|null=null;
+
+  const topHubs:Hub[]=[
     {id:'IND712311AAA',bt:0.148,delay:3.0,risk:'high'},
     {id:'IND562132AAA',bt:0.175,delay:2.0,risk:'high'},
     {id:'IND000000ACB',bt:0.153,delay:2.0,risk:'high'},
@@ -56,7 +61,7 @@ const cv=document.getElementById('networkCanvas');
     render();
   }
 
-  function clr(risk){return risk==='high'?'#C0392B':risk==='med'?'#C98A1B':'#2E7D4F';}
+  function clr(risk:Risk){return risk==='high'?'#C0392B':risk==='med'?'#C98A1B':'#2E7D4F';}
 
   function render(){
     ctx.clearRect(0,0,W,H);
@@ -101,9 +106,9 @@ const cv=document.getElementById('networkCanvas');
     }
   }
 
-  const onMove=e=>{
+  const onMove=(e:MouseEvent)=>{
     const rc=cv.getBoundingClientRect(),mx=e.clientX-rc.left,my=e.clientY-rc.top;
-    let f=null;
+    let f:number|null=null;
     nodes.forEach((n,i)=>{if(Math.hypot(n.x-mx,n.y-my)<n.r+4)f=i;});
     if(f!==hov){hov=f;render();}
     cv.style.cursor=f!==null?'pointer':'crosshair';

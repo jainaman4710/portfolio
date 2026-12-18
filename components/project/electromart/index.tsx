@@ -9,7 +9,7 @@ export const electromartMeta = {
 
 export function ElectromartPage() {
   return (
-    <ProjectPage accent="#C8962E" className="pg-electromart">
+    <ProjectPage className="pg-electromart">
       <section className="hero" id="overview">
         <p className="eyebrow">IIT Kharagpur · General Championship Data Analytics 2025</p>
         <h1>

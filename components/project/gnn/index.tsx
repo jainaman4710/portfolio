@@ -10,7 +10,7 @@ export const gnnMeta = {
 
 export function GnnPage() {
   return (
-    <ProjectPage accent="#1F4E79" className="pg-gnn">
+    <ProjectPage className="pg-gnn">
       <div className="hero">
         <div className="hero-tag">Machine Learning · Graph Neural Networks · Logistics</div>
         <h1>

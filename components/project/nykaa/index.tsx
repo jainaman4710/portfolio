@@ -9,7 +9,7 @@ export const nykaaMeta = {
 
 export function NykaaPage() {
   return (
-    <ProjectPage accent="#FF1F6D" className="pg-nykaa">
+    <ProjectPage className="pg-nykaa">
       <section className="hero">
         <div className="hero-tag">Product Teardown Season 12  |  Product Space</div>
         <h1>

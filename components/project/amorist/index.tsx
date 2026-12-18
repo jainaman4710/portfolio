@@ -9,7 +9,7 @@ export const amoristMeta = {
 
 export function AmoristPage() {
   return (
-    <ProjectPage accent="#6C3FCF" className="pg-amorist">
+    <ProjectPage className="pg-amorist">
       <div className="hero">
         <div className="hero-ring" style={{ width: '500px', height: '500px', borderColor: 'rgba(30,78,156,0.1)', top: '-120px', right: '-100px' }}></div>
         <div className="hero-ring" style={{ width: '280px', height: '280px', borderColor: 'rgba(30,78,156,0.12)', bottom: '-60px', left: '8%' }}></div>

@@ -10,7 +10,7 @@ export const vrMeta = {
 
 export function VrPage() {
   return (
-    <ProjectPage accent="#1d4ed8" className="pg-vr">
+    <ProjectPage className="pg-vr">
       <section id="hero">
         <div className="hbg1"></div>
         <div className="hbg2"></div>

@@ -1,28 +1,28 @@
-// @ts-nocheck
  
 // Behaviour for the autoencoder report: tab switching, the layer explorer, the hyper-parameter chart, the
 // training curves and the forward/backward-pass flipbook. Ported from the original page scripts (data and
 // chart settings unchanged). Inline handlers of the old page are replaced by one delegated click handler.
 import katex from "katex"
-import { Chart } from "chart.js/auto"
+import { Chart, type ChartConfiguration, type ChartItem } from "chart.js"
 import { PF } from "@/lib/chart-theme"
 import { setupCharts } from "../chart-setup"
 
 export function initAutoencoder() {
   setupCharts()
   let alive = true
-  const timers = []
+  const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T
+  const timers: ReturnType<typeof setTimeout>[] = []
   // Every delayed call goes through here so that cleanup can cancel it
-  const later = (f, ms) => { timers.push(setTimeout(() => { if (alive) f() }, ms)) }
-  const raf = (f) => requestAnimationFrame((t) => { if (alive) f(t) })
+  const later = (f: () => void, ms: number) => { timers.push(setTimeout(() => { if (alive) f() }, ms)) }
+  const raf = (f: FrameRequestCallback) => requestAnimationFrame((t) => { if (alive) f(t) })
   const root = document.querySelector(".pg-autoencoder")
-  const charts = []
-  class TrackedChart extends Chart { constructor(...a) { super(...a); charts.push(this) } }
+  const charts: Chart[] = []
+  class TrackedChart extends Chart { constructor(item: ChartItem, config: ChartConfiguration) { super(item, config); charts.push(this) } }
 
 // ---- Tab switching (click only) ----
 const TAB_IDS = ['standard','vae','denoising','sparse','unet'];
 
-function switchTab(id, idx) {
+function switchTab(id: string, idx?: number) {
   if (idx === undefined) idx = TAB_IDS.indexOf(id);
   document.querySelectorAll('.tab-btn').forEach((b,i) => {
     b.classList.toggle('active', i === idx);
@@ -35,7 +35,7 @@ function switchTab(id, idx) {
 
 
 // ---- Chart.js: Loss Curves ----
-const lossCtx = document.getElementById('lossChart').getContext('2d');
+const lossCtx = $<HTMLCanvasElement>('lossChart').getContext('2d')!;
 const epochs = [1,2,3,4,5];
 // Real training logs, Fold 1 (primary display)
 const trainLoss = [0.2993, 0.2585, 0.2585, 0.2585, 0.2585];
@@ -88,7 +88,7 @@ new TrackedChart(lossCtx, {
 });
 
 // ---- Chart.js: Dice Coefficient ----
-const diceCtx = document.getElementById('diceChart').getContext('2d');
+const diceCtx = $<HTMLCanvasElement>('diceChart').getContext('2d')!;
 // Real training logs, Fold 1 (primary display)
 const trainDice = [0.7007, 0.7415, 0.7415, 0.7415, 0.7415];
 const valDice   = [0.7420, 0.7420, 0.7420, 0.7420, 0.7420];
@@ -143,8 +143,9 @@ new TrackedChart(diceCtx, {
 // ============================================================
 
 // §A: Interactive Architecture Explorer (clickable layer info)
-function showLayerDetail(id) {
-  const details = {
+type LayerDetail = { title: string; shape: string; params: string; desc: string; color: string }
+function showLayerDetail(id: string) {
+  const details: Record<string, LayerDetail> = {
     input:   { title: 'Input Tensor', shape: '(64, 64, 5)', params: 'n/a', desc: 'Five-channel input: 2 load channels (Fx, Fy per pixel) concatenated with 3 prescribed-fraction channels encoding volume constraint and boundary conditions.', color: '#1E4E9C' },
     ec1:     { title: 'Encoder Conv-1', shape: '(64, 64, 32)', params: '1,472', desc: 'Conv2D with 32 filters of size 3×3, same padding, ReLU activation. Extracts low-level spatial features (edges, load gradients) while preserving spatial resolution.', color: '#5B7DB8' },
     mp1:     { title: 'MaxPool-1', shape: '(32, 32, 32)', params: 'n/a', desc: 'MaxPooling2D with 2×2 window. Reduces spatial dimensions by half (64→32), progressively abstracting spatial content and increasing receptive field.', color: '#555B6E' },
@@ -159,21 +160,23 @@ function showLayerDetail(id) {
   };
   const d = details[id];
   if (!d) return;
-  const panel = document.getElementById('layer-detail-panel');
+  const panel = $('layer-detail-panel');
+  const q = (sel: string) => panel.querySelector<HTMLElement>(sel)!;
   panel.style.borderLeftColor = d.color;
-  panel.querySelector('.ld-title').textContent = d.title;
-  panel.querySelector('.ld-title').style.color = d.color;
-  panel.querySelector('.ld-shape').textContent = 'Shape: ' + d.shape;
-  panel.querySelector('.ld-params').textContent = 'Parameters: ' + d.params;
-  panel.querySelector('.ld-desc').textContent = d.desc;
+  q('.ld-title').textContent = d.title;
+  q('.ld-title').style.color = d.color;
+  q('.ld-shape').textContent = 'Shape: ' + d.shape;
+  q('.ld-params').textContent = 'Parameters: ' + d.params;
+  q('.ld-desc').textContent = d.desc;
   document.querySelectorAll('.arch-layer-btn').forEach(b => b.classList.remove('alb-active'));
   document.querySelectorAll('.arch-layer-btn[data-id="'+id+'"]').forEach(b => b.classList.add('alb-active'));
 }
 
 // §C: Hyperparameter sensitivity
+let hpChart: Chart | null = null
 function updateHPChart() {
-  const param = document.getElementById('hp-param').value;
-  const datasets = {
+  const param = $<HTMLSelectElement>('hp-param').value;
+  const datasets: Record<string, { labels: string[]; data: number[]; xlabel: string }> = {
     lr: {
       labels: ['1e-5','5e-5','1e-4','5e-4','1e-3','5e-3','1e-2'],
       data:   [0.41,  0.55,  0.68,  0.742, 0.71,  0.58,  0.38],
@@ -201,23 +204,23 @@ function updateHPChart() {
     }
   };
   const d = datasets[param];
-  if (!d || !window.hpChart) return;
-  window.hpChart.data.labels = d.labels;
-  window.hpChart.data.datasets[0].data = d.data;
-  window.hpChart.options.scales.x.title.text = d.xlabel;
+  if (!d || !hpChart) return;
+  hpChart.data.labels = d.labels;
+  hpChart.data.datasets[0].data = d.data;
+  (hpChart.options.scales?.x as { title: { text: string } }).title.text = d.xlabel;
   // Highlight the "used" value
-  window.hpChart.data.datasets[0].backgroundColor = d.data.map(v => v === 0.742 ? PF.blue : PF.grey);
-  window.hpChart.data.datasets[0].borderColor = d.data.map(v => v === 0.742 ? PF.blue : PF.grey);
-  window.hpChart.update();
+  hpChart.data.datasets[0].backgroundColor = d.data.map((v) => v === 0.742 ? PF.blue : PF.grey);
+  hpChart.data.datasets[0].borderColor = d.data.map((v) => v === 0.742 ? PF.blue : PF.grey);
+  hpChart.update();
 }
 
 
 // Initialize everything when DOM is ready
 {
   // Initialize HP chart
-  const hpCtx = document.getElementById('hp-chart');
+  const hpCtx = document.getElementById('hp-chart') as HTMLCanvasElement | null;
   if (hpCtx) {
-    window.hpChart = new TrackedChart(hpCtx.getContext('2d'), {
+    hpChart = new TrackedChart(hpCtx.getContext('2d')!, {
       type: 'bar',
       data: {
         labels: ['1e-5','5e-5','1e-4','5e-4','1e-3','5e-3','1e-2'],
@@ -244,7 +247,7 @@ function updateHPChart() {
 }
 
 function animateBars() {
-  document.querySelectorAll('.prog-fill').forEach(el => {
+  document.querySelectorAll<HTMLElement>('.prog-fill').forEach(el => {
     const target = el.style.width;
     el.style.width = '0%';
     raf(() => {
@@ -256,7 +259,7 @@ function animateBars() {
 
 // ---- flipbook ----
 
-  const tex = (source, block = false) => katex.renderToString(source, { displayMode: block, throwOnError: false })
+  const tex = (source: string, block = false) => katex.renderToString(source, { displayMode: block, throwOnError: false })
 
   const FP_STEPS = [
     {
@@ -337,8 +340,8 @@ function animateBars() {
 
   function renderFP() {
     const s = FP_STEPS[fpCurrent];
-    const content = document.getElementById('fp-content');
-    content.style.opacity = 0;
+    const content = $('fp-content');
+    content.style.opacity = '0';
     later(() => {
       content.innerHTML = `
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.25rem;">
@@ -356,38 +359,38 @@ function animateBars() {
           </div>
         </div>
       `;
-      content.style.opacity = 1;
+      content.style.opacity = '1';
     }, 200);
 
-    document.getElementById('fp-step-label').textContent = `Step ${fpCurrent+1} / ${FP_STEPS.length}`;
+    $('fp-step-label').textContent = `Step ${fpCurrent+1} / ${FP_STEPS.length}`;
 
     // Update dots
-    const dots = document.getElementById('fp-dots');
+    const dots = $('fp-dots');
     dots.innerHTML = FP_STEPS.map((_, i) => `<div data-fpgoto="${i}" style="width:${i===fpCurrent?24:8}px; height:8px; border-radius:4px; background:${i===fpCurrent?s.color:'rgba(85,91,110,0.3)'}; transition:all 0.3s; cursor:pointer;"></div>`).join('');
   }
 
   function fpNext() { fpCurrent = (fpCurrent+1) % FP_STEPS.length; renderFP(); }
   function fpPrev() { fpCurrent = (fpCurrent-1+FP_STEPS.length) % FP_STEPS.length; renderFP(); }
-  function fpGoto(n) { fpCurrent = n; renderFP(); }
+  function fpGoto(n: number) { fpCurrent = n; renderFP(); }
 
   later(renderFP, 300);
   
-  const onClick = (e) => {
-    const t = e.target
-    if (!t.closest) return
+  const onClick = (e: MouseEvent) => {
+    const t = e.target as Element | null
+    if (!t?.closest) return
     const tab = t.closest(".tab-btn")
     if (tab) { const i = [...document.querySelectorAll(".tab-btn")].indexOf(tab); switchTab(TAB_IDS[i], i); return }
-    const lb = t.closest(".arch-layer-btn")
-    if (lb) { showLayerDetail(lb.dataset.id); return }
-    const dot = t.closest("[data-fpgoto]")
-    if (dot) { fpGoto(+dot.dataset.fpgoto); return }
-    const nav = t.closest("[data-fp]")
+    const lb = t.closest<HTMLElement>(".arch-layer-btn")
+    if (lb) { showLayerDetail(lb.dataset.id ?? ""); return }
+    const dot = t.closest<HTMLElement>("[data-fpgoto]")
+    if (dot) { fpGoto(Number(dot.dataset.fpgoto)); return }
+    const nav = t.closest<HTMLElement>("[data-fp]")
     if (nav && root && root.contains(nav)) {
       if (nav.dataset.fp === "prev") fpPrev()
       else if (nav.dataset.fp === "next") fpNext()
     }
   }
-  const onChange = (e) => { if (e.target && e.target.id === "hp-param") updateHPChart() }
+  const onChange = (e: Event) => { if ((e.target as HTMLElement | null)?.id === "hp-param") updateHPChart() }
   document.addEventListener("click", onClick)
   document.addEventListener("change", onChange)
   return () => {

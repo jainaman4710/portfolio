@@ -8,7 +8,7 @@ export const promptassistMeta = {
 
 export function PromptassistPage() {
   return (
-    <ProjectPage accent="#0B8A6C" className="pg-promptassist">
+    <ProjectPage className="pg-promptassist">
       <div className="wrap">
         <header className="hero">
           <div>
