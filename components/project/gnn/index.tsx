@@ -1,6 +1,5 @@
 import { ProjectPage } from "../project-page"
-import { BenchmarkChartChart, BfeChartChart, BottleneckChartChart, CorrChartChart, DegreeChartChart, FactorDistChart, HitRateChartChart, HourlyFactorChart, MaeDeltaChartChart, OsrmActualChart, RouteChartChart, RouteFactorChartChart, ScatterChartChart, StateChartChart, TrainingChartChart } from "./charts"
-import { NetworkCanvas } from "./client"
+import { BenchmarkChartChart, BottleneckChartChart, CorrChartChart, DegreeChartChart, FactorDistChart, HitRateChartChart, MaeDeltaChartChart, OsrmActualChart, OsrmHitChart, RouteChartChart, RouteFactorChartChart, StateChartChart, TrainingChartChart } from "./charts"
 import "./gnn.css"
 
 export const gnnMeta = {
@@ -29,7 +28,7 @@ export function GnnPage() {
         </div>
         <div className="hero-stats">
           <div className="hero-stat">
-            <div className="val">38.96%</div>
+            <div className="val">37.1%</div>
             <div className="lbl">MAE Improvement over XGBoost</div>
           </div>
           <div className="hero-stat">
@@ -64,7 +63,7 @@ export function GnnPage() {
           </div>
           <div className="stat-card sc-orange">
             <div className="big">2,616</div>
-            <div className="small">SLA Breach Corridors (&gt;20% over OSRM)</div>
+            <div className="small">Corridors (of 2,750) running &gt;20% over OSRM</div>
           </div>
           <div className="stat-card sc-red">
             <div className="big">21.1%</div>
@@ -95,12 +94,8 @@ export function GnnPage() {
               neighbours matter most for predicting delay at any given hub.
             </p>
             <p className="x-fs-9rem_c-mid" >
-              This spatial awareness: knowing
-              {" "}
-              <em>where</em>
-              {" "}
-              a hub sits in the network, not just its own history: is the primary source of predictive gain
-              over tabular baselines.
+              The graph model sees hub and corridor history that the tabular baselines do not, and it
+              outperforms them. Separating the effect of graph structure from that history is a next step.
             </p>
           </div>
         </div>
@@ -148,97 +143,94 @@ export function GnnPage() {
           Before building any model, we need to understand where OSRM fails, what drives delay, and how the
           network is structured geographically and temporally.
         </div>
-        <div className="grid-2 x-mbottom-1-5rem" >
-          <div className="chart-wrap">
+        <div className="eda-3">
+          <div className="gcard">
             <div className="chart-title">Delivery Factor Distribution</div>
             <div className="chart-sub">
-              Factor = Actual Time ÷ OSRM Time. Factor &gt; 1.0 = delayed. Distribution is strongly
-              right-skewed: most trips are 1.0–2.5×, but a long tail extends beyond 10×.
+              Factor = Actual Time ÷ OSRM Time. Factor &gt; 1.0 means delayed. Bar height is trips per 1.0×
+              of factor, so the uneven bin widths do not distort the shape.
             </div>
-            <FactorDistChart />
+            <div className="chart-box cb-sm"><FactorDistChart /></div>
+            <p className="takeaway">Strongly right-skewed: most trips run 1.0–2.5×, with a long tail above 6× (398 trips, about 1.5%).</p>
           </div>
-          <div className="chart-wrap">
-            <div className="chart-title">Route Type: FTL vs Carting</div>
+          <div className="gcard">
+            <div className="chart-title">FTL vs Carting: Volume and OSRM Profile</div>
             <div className="chart-sub">
-              FTL trips cover longer distances with fewer intermediate stops. Carting trips are shorter,
-              higher frequency, but more variable in delay. Both charts use the same 26K trip sample.
+              Each metric is scaled against its larger value, because the units differ. Hover for the
+              actual figures.
             </div>
-            <p style={{ fontSize: '.78rem', fontWeight: '600', color: 'var(--blue)', marginBottom: '.4rem' }}>Volume and OSRM Characteristics</p>
-            <RouteChartChart />
-            <p style={{ fontSize: '.78rem', fontWeight: '600', color: 'var(--blue)', margin: '.9rem 0 .4rem' }}>Delay Factor Distribution</p>
-            <RouteFactorChartChart />
+            <div className="chart-box cb-sm"><RouteChartChart /></div>
+            <p className="takeaway">FTL trips are longer and fewer. Carting trips are shorter and more frequent.</p>
+          </div>
+          <div className="gcard">
+            <div className="chart-title">FTL vs Carting: Delay Factor</div>
+            <div className="chart-sub">Median, P75 and P90 delivery factor by route type.</div>
+            <div className="chart-box cb-sm"><RouteFactorChartChart /></div>
+            <p className="takeaway">Carting is more variable and worse at every percentile.</p>
           </div>
         </div>
-        <div className="chart-wrap x-mbottom-1-5rem" >
+        <div className="gcard x-mbottom-1-5rem" >
           <div className="chart-title">OSRM vs Actual Time Distribution (Percentiles)</div>
           <div className="chart-sub">
-            OSRM consistently underestimates actual delivery time across all percentiles. The gap widens
-            sharply at higher percentiles.
+            OSRM underestimates actual delivery time at every percentile, and the gap widens sharply at
+            the high end.
           </div>
-          <div style={{ display: 'flex', gap: '1.5rem', alignItems: 'flex-start', marginTop: '1rem', flexWrap: 'wrap' }}>
-            <div style={{ flex: '1', minWidth: '280px' }}>
-              <OsrmActualChart height={260} />
-            </div>
-            <div style={{ width: '310px', flexShrink: '0', display: 'flex', flexDirection: 'column', gap: '.6rem' }}>
-              <div style={{ padding: '.8rem 1rem', background: '#F8E3E0', borderLeft: '4px solid #B3382C', borderRadius: '0 8px 8px 0' }}>
-                <div className="x-fs-8rem_fw-700_c-8e2a20_mbottom-2rem" >P25: Bottom Quarter of Trips</div>
-                <p className="x-fs-77rem_c-3a4358_line-height-1-5" >OSRM: 18 mins. Actual: 32 mins. Even the fastest quarter of trips run 78% over estimate.</p>
+          <div className="osrm-split">
+            <div className="chart-box cb-md"><OsrmActualChart /></div>
+            <div className="osrm-side">
+              <div className="table-scroll">
+                <table className="mini-table">
+                  <thead><tr><th>Percentile</th><th>OSRM</th><th>Actual</th><th>Over estimate</th></tr></thead>
+                  <tbody>
+                    <tr><td>P25</td><td>18 min</td><td>32 min</td><td className="over">+78%</td></tr>
+                    <tr><td>P50</td><td>35 min</td><td>68 min</td><td className="over">+94%</td></tr>
+                    <tr><td>P75</td><td>72 min</td><td>145 min</td><td className="over">+101%</td></tr>
+                    <tr><td>P90</td><td>130 min</td><td>285 min</td><td className="over">+119%</td></tr>
+                  </tbody>
+                </table>
               </div>
-              <div style={{ padding: '.8rem 1rem', background: '#FBEFE3', borderLeft: '4px solid #A85F0C', borderRadius: '0 8px 8px 0' }}>
-                <div style={{ fontSize: '.8rem', fontWeight: '700', color: '#8A6D12', marginBottom: '.2rem' }}>P50: The Median Trip</div>
-                <p className="x-fs-77rem_c-3a4358_line-height-1-5" >
-                  OSRM: 35 mins. Actual: 68 mins. A typical trip takes nearly twice the estimate, directly
-                  causing SLA misses at scale.
-                </p>
-              </div>
-              <div style={{ padding: '.8rem 1rem', background: '#F8E3E0', borderLeft: '4px solid #8E2A20', borderRadius: '0 8px 8px 0' }}>
-                <div className="x-fs-8rem_fw-700_c-8e2a20_mbottom-2rem" >P75 and P90: Slow Trips</div>
-                <p className="x-fs-77rem_c-3a4358_line-height-1-5" >
-                  OSRM: 72 and 130 mins. Actual: 145 and 285 mins. Delays compound — late trips get far
-                  later than OSRM accounts for.
-                </p>
-              </div>
-              <div style={{ padding: '.8rem 1rem', background: '#E8EEF9', borderLeft: '4px solid #1E4E9C', borderRadius: '0 8px 8px 0' }}>
-                <div style={{ fontSize: '.8rem', fontWeight: '700', color: '#163C7A', marginBottom: '.2rem' }}>Why the Model Is Necessary</div>
-                <p className="x-fs-77rem_c-3a4358_line-height-1-5" >
-                  When 50% of trips exceed OSRM by 2x, half your deliveries miss their SLA window.
-                  Predicting the actual factor turns SLA accuracy from a guess into a calculation.
-                </p>
-              </div>
+              <p className="takeaway">
+                Why the model is necessary: the median trip takes nearly twice the OSRM estimate, so half of
+                deliveries miss an estimate-based SLA window.
+              </p>
             </div>
           </div>
-        </div>
-        <div className="chart-wrap x-mbottom-1-5rem" >
-          <div className="chart-title">Delay Factor by Departure Hour</div>
-          <div className="chart-sub">
-            Night departures (10PM–5AM) show systematically higher delay factors. Early morning windows
-            (6AM–10AM) are most reliable — a temporal signal the model captures via cyclic encoding.
-          </div>
-          <HourlyFactorChart height={220} />
         </div>
         <div className="grid-2 x-mbottom-1-5rem" >
-          <div className="chart-wrap">
+          <div className="gcard">
+            <div className="chart-title">How Often OSRM Is Close to Actual Time</div>
+            <div className="chart-sub">Share of records where the OSRM time falls within X% of the actual time.</div>
+            <div className="chart-box cb-fill"><OsrmHitChart /></div>
+            <div className="stat-pair">
+              <div><strong>3.45%</strong>land within ±15% of OSRM</div>
+              <div><strong>17.7%</strong>land within ±50% of OSRM</div>
+            </div>
+            <p className="takeaway">Computed on all 144,867 records, before filtering to trips.</p>
+          </div>
+          <div className="gcard">
             <div className="chart-title">Top States by Trip Volume</div>
             <div className="chart-sub">
-              Maharashtra, Karnataka, and Gujarat dominate volume. Concentration creates structural
-              vulnerability: delays in these states cascade across the network.
+              Maharashtra, Karnataka and Gujarat dominate volume. Concentration creates structural
+              vulnerability.
             </div>
-            <StateChartChart />
-          </div>
-          <div className="chart-wrap">
-            <div className="chart-title">Feature Correlations with Delivery Factor</div>
-            <div className="chart-sub">
-              OSRM time and distance are weakly correlated with the factor: confirming trip-level features
-              alone are insufficient. Graph-level features (median_time_factor, segment_variance) show
-              stronger signal.
-            </div>
-            <CorrChartChart />
+            <div className="chart-box cb-fill cb-tall"><StateChartChart /></div>
+            <p className="takeaway">Delays in the top three states cascade across the network.</p>
           </div>
         </div>
-        <div className="card">
-          <h3 style={{ color: 'var(--blue)', marginBottom: '1rem', fontSize: '.95rem', fontWeight: '700' }}>Key EDA Findings</h3>
-          <div className="grid-3">
-            <div>
+        <div className="grid-2 x-mbottom-1-5rem" >
+          <div className="gcard">
+            <div className="chart-title">Feature Correlations with Delivery Factor</div>
+            <div className="chart-sub">
+              Absolute Pearson correlation with the delivery factor. OSRM time and distance barely correlate
+              with it, so trip-level features alone are insufficient.
+            </div>
+            <div className="chart-box cb-fill cb-tall"><CorrChartChart /></div>
+            <p className="takeaway">Route-level history (median_time_factor, segment_variance) carries the strongest signal. Hour-of-day features are weak (|r| ≤ 0.08).</p>
+          </div>
+          <div className="card">
+            <h3 style={{ color: 'var(--blue)', marginBottom: '1rem', fontSize: '.95rem', fontWeight: '700' }}>Key EDA Findings</h3>
+            <div className="findings">
+              <div>
               <div className="x-fw-700_c-blue_mbottom-35rem_fs-88rem" >⚠️ Severe Right Skew in Factor</div>
               <p className="x-fs-83rem_c-mid" >
                 Most trips cluster between 1.2–2.5×, but outliers extend beyond 30×. Extreme cases reflect
@@ -246,21 +238,22 @@ export function GnnPage() {
                 chosen specifically for robustness against these outliers.
               </p>
             </div>
-            <div>
-              <div className="x-fw-700_c-blue_mbottom-35rem_fs-88rem" >🕐 Real Temporal Signal</div>
+              <div>
+              <div className="x-fw-700_c-blue_mbottom-35rem_fs-88rem" >📈 Route History Carries the Signal</div>
               <p className="x-fs-83rem_c-mid" >
-                Night departures show consistently higher delay. A simple integer hour encoding would fail
-                (23 and 0 appear maximally different when they&apos;re adjacent). This motivated the cyclic
-                sine/cosine encoding used in the final model.
+                The historical route median (r = 0.41) and segment variance (0.28) correlate most with the
+                delivery factor, while OSRM time and distance sit near zero. Time of day is a refinement,
+                encoded cyclically so that 23:00 and 00:00 stay adjacent.
               </p>
             </div>
-            <div>
+              <div>
               <div className="x-fw-700_c-blue_mbottom-35rem_fs-88rem" >🗺️ Geographic Concentration Risk</div>
               <p className="x-fs-83rem_c-mid" >
                 Maharashtra, Karnataka, and Gujarat account for a disproportionate share of both volume and
                 delay incidents. This concentration means hub-level structural analysis: not just trip-level
                 features: is essential for meaningful SLA management.
               </p>
+            </div>
             </div>
           </div>
         </div>
@@ -274,10 +267,10 @@ export function GnnPage() {
           corridors as edges: capturing spatial dependencies that tabular models completely ignore.
         </div>
         <div className="grid-2 x-mbottom-1-5rem" >
-          <div>
-            <div className="card x-mbottom-1rem" >
-              <h3 className="x-c-blue_mbottom-8rem_fs-92rem_fw-700" >📍 Node Features (per facility): dim: 4</h3>
-              <div className="x-display-flex_flex-direction-column_gap-45rem" >
+          <div className="gcard">
+            <h3 className="x-c-blue_mbottom-8rem_fs-92rem_fw-700" >What Each Node and Edge Carries</h3>
+            <h4 className="feat-head">📍 Node Features (per facility): dim 4</h4>
+            <div className="x-display-flex_flex-direction-column_gap-45rem" >
                 <div className="x-1" >
                   <span className="x-c-muted" >Source Degree</span>
                   <span className="x-fw-600_c-dark" >Distinct destinations served</span>
@@ -295,10 +288,8 @@ export function GnnPage() {
                   <span className="x-fw-600_c-dark" >Modal inbound delay ratio</span>
                 </div>
               </div>
-            </div>
-            <div className="card">
-              <h3 className="x-c-blue_mbottom-8rem_fs-92rem_fw-700" >🛤️ Edge Features (per corridor): dim: 4</h3>
-              <div className="x-display-flex_flex-direction-column_gap-45rem" >
+            <h4 className="feat-head">🛤️ Edge Features (per corridor): dim 4</h4>
+            <div className="x-display-flex_flex-direction-column_gap-45rem" >
                 <div className="x-1" >
                   <span className="x-c-muted" >Mode Distance Factor</span>
                   <span className="x-fw-600_c-dark" >Actual vs OSRM distance ratio</span>
@@ -316,55 +307,28 @@ export function GnnPage() {
                   <span className="x-fw-600_c-dark" >Historical volume on corridor</span>
                 </div>
               </div>
-            </div>
           </div>
-          <div className="chart-wrap">
+          <div className="gcard">
             <div className="chart-title">Hub Out-Degree Distribution</div>
             <div className="chart-sub">
               Most hubs serve 1–5 corridors. A small number of high-degree hubs are critical junctions:
               structural bottlenecks whose delays propagate network-wide.
             </div>
-            <DegreeChartChart />
-          </div>
-        </div>
-        <div className="chart-wrap x-mbottom-1-5rem" >
-          <div className="chart-title">Interactive Network Visualisation: Top Hubs by Betweenness Centrality</div>
-          <div className="chart-sub">
-            Node size = betweenness centrality (structural importance). Node colour = delay risk (red =
-            high, amber = medium, green = low). Red edges = SLA breach corridors. Hover nodes for details.
-          </div>
-          <NetworkCanvas />
-          <div className="legend-row">
-            <div className="legend-item">
-              <div className="legend-dot" style={{ background: '#B3382C' }}></div>
-              High Risk Hub
-            </div>
-            <div className="legend-item">
-              <div className="legend-dot" style={{ background: '#C98A1B' }}></div>
-              Medium Risk Hub
-            </div>
-            <div className="legend-item">
-              <div className="legend-dot x-bg-2e7d4f" ></div>
-              Low Risk Hub
-            </div>
-            <div className="legend-item">
-              <div style={{ width: '20px', height: '3px', background: '#B3382C', borderRadius: '2px' }}></div>
-              SLA Breach Corridor
-            </div>
-            <div className="legend-item">
-              <div style={{ width: '20px', height: '1px', background: '#555B6E', borderRadius: '2px' }}></div>
-              Normal Corridor
+            <div className="chart-box cb-fill"><DegreeChartChart /></div>
+            <div className="stat-pair">
+              <div><strong>70%</strong>of hubs serve 5 or fewer corridors</div>
+              <div><strong>89</strong>hubs serve 21 or more corridors</div>
             </div>
           </div>
         </div>
-        <div className="grid-2 x-mbottom-1-5rem" >
-          <div className="chart-wrap">
+        <div className="grid-2">
+          <div className="gcard">
             <div className="chart-title">Top 10 Bottleneck Hubs: Composite Risk Score</div>
             <div className="chart-sub">
               Risk Score = Betweenness Centrality x Source Delay Factor. Structurally critical AND
               operationally slow.
             </div>
-            <BottleneckChartChart />
+            <div className="chart-box cb-fill cb-tall"><BottleneckChartChart /></div>
           </div>
           <div className="card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: '.5rem' }}>
             <h4 style={{ color: 'var(--blue)', fontSize: '.88rem', fontWeight: '700', marginBottom: '.3rem' }}>What is Betweenness Centrality?</h4>
@@ -381,100 +345,74 @@ export function GnnPage() {
             <div style={{ marginTop: '.5rem', padding: '.8rem', background: 'var(--light)', borderRadius: '8px', fontSize: '.82rem', color: 'var(--blue)', fontWeight: '600' }}>IND712311AAA: betweenness 0.148, delay factor 3.0x: risk score 0.443 (highest in network)</div>
           </div>
         </div>
-        <div className="x-mbottom-2rem" >
-          <div className="chart-wrap">
-            <div className="chart-title">Betweenness Centrality vs Delay Factor: Hub Risk Quadrant</div>
-            <div className="chart-sub">
-              Every dot is a logistics hub. The x-axis is structural importance (betweenness centrality);
-              the y-axis is operational slowness (delay factor). Together they define four distinct risk
-              categories.
-            </div>
-            <ScatterChartChart height={320} />
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: '.75rem', marginTop: '1.25rem' }}>
-              <div style={{ padding: '.85rem 1rem', background: '#F8E3E0', borderTop: '4px solid #B3382C', borderRadius: '8px 8px 0 0' }}>
-                <div style={{ fontSize: '.78rem', fontWeight: '700', color: '#B3382C', marginBottom: '.25rem' }}>Top-Right: Critical Priority</div>
-                <p className="x-fs-76rem_c-3a4358_line-height-1-5" >
-                  High betweenness AND high delay. Structurally central and operationally slow. Disruptions
-                  here propagate farthest. Highest-priority for investment.
-                </p>
-              </div>
-              <div style={{ padding: '.85rem 1rem', background: '#FBEFE3', borderTop: '4px solid #A85F0C', borderRadius: '8px 8px 0 0' }}>
-                <div style={{ fontSize: '.78rem', fontWeight: '700', color: '#A85F0C', marginBottom: '.25rem' }}>Top-Left: Localised Delay</div>
-                <p className="x-fs-76rem_c-3a4358_line-height-1-5" >
-                  High delay, low centrality. Impact is contained to nearby corridors. Operational fixes
-                  (staffing, scheduling) work better than infrastructure here.
-                </p>
-              </div>
-              <div style={{ padding: '.85rem 1rem', background: '#E8EEF9', borderTop: '4px solid #1E4E9C', borderRadius: '8px 8px 0 0' }}>
-                <div style={{ fontSize: '.78rem', fontWeight: '700', color: '#1E4E9C', marginBottom: '.25rem' }}>Bottom-Right: Latent Risk</div>
-                <p className="x-fs-76rem_c-3a4358_line-height-1-5" >
-                  High centrality, currently low delay. Most fragile category: if delay rises here,
-                  network-wide impact follows immediately. Monitor proactively.
-                </p>
-              </div>
-              <div style={{ padding: '.85rem 1rem', background: '#EAF4EE', borderTop: '4px solid #2E7D4F', borderRadius: '8px 8px 0 0' }}>
-                <div style={{ fontSize: '.78rem', fontWeight: '700', color: '#2E7D4F', marginBottom: '.25rem' }}>Bottom-Left: Low Risk</div>
-                <p className="x-fs-76rem_c-3a4358_line-height-1-5" >
-                  Low centrality and low delay. Peripheral hubs with limited volume performing close to OSRM
-                  estimates. Standard monitoring sufficient.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
       </section>
       <div className="divider"></div>
       <section id="features" className="fade-in">
         <div className="section-tag">Feature Engineering</div>
         <div className="section-title">Building the Trip-Level Feature Set</div>
         <div className="section-sub">
-          Eight features selected through Backward Feature Elimination: each capturing a signal that OSRM
-          misses.
+          How the trip-level features were chosen, and why time is encoded cyclically.
         </div>
         <div className="grid-2">
-          <div>
-            <h3 style={{ color: 'var(--blue)', marginBottom: '.9rem', fontSize: '.92rem', fontWeight: '700' }}>Final Feature Set (post-BFE)</h3>
-            <div className="x-mbottom-1rem" >
-              <span className="feat-pill">osrm_time</span>
-              <span className="feat-pill">osrm_distance</span>
-              {" "}
-              <span className="feat-pill">start_day_sin</span>
-              <span className="feat-pill">start_day_cos</span>
-              {" "}
-              <span className="feat-pill">start_hour_sin</span>
-              <span className="feat-pill">is_weekend</span>
-              {" "}
-              <span className="feat-pill">start_month</span>
-              <span className="feat-pill">route_type</span>
+          <div className="gcard">
+            <h3 className="x-c-blue_mbottom-8rem_fs-92rem_fw-700" >How the Features Were Chosen</h3>
+            <div className="steps">
+              <div className="reco-card">
+                <div className="reco-num">1</div>
+                <div className="reco-body">
+                  <h4>BFE as a Quick Check</h4>
+                  <p>
+                    Features were removed one at a time to see which ones added noise. This was a check only:
+                    it used lighter training than the final model, so it guided the search without being
+                    treated as a result.
+                  </p>
+                </div>
+              </div>
+              <div className="reco-card">
+                <div className="reco-num">2</div>
+                <div className="reco-body">
+                  <h4>Full-Scale Retest</h4>
+                  <p>
+                    The feature set suggested by BFE was then trained at full scale, with 200 epochs, and
+                    compared against the main model.
+                  </p>
+                </div>
+              </div>
+              <div className="reco-card">
+                <div className="reco-num">3</div>
+                <div className="reco-body">
+                  <h4>Feature Logic</h4>
+                  <p>
+                    Features that form a cyclic pair are kept or dropped together. start_hour_sin and
+                    start_hour_cos, for example, only describe the time of day jointly, so one without the
+                    other leaves an ambiguous signal.
+                  </p>
+                </div>
+              </div>
             </div>
-            <p style={{ fontSize: '.78rem', color: 'var(--muted)', marginBottom: '.4rem' }}>Removed by BFE (added noise):</p>
-            <div style={{ marginBottom: '1.2rem' }}>
-              <span className="feat-pill removed">start_hour_cos</span>
-              {" "}
-              <span className="feat-pill removed">start_date</span>
-              {" "}
-              <span className="feat-pill removed">is_night</span>
-            </div>
-            <div className="card">
-              <h4 style={{ fontSize: '.86rem', fontWeight: '700', color: 'var(--blue)', marginBottom: '.6rem' }}>Why Cyclic Encoding?</h4>
-              <p style={{ fontSize: '.83rem', color: 'var(--mid)', marginBottom: '.6rem' }}>
-                A plain integer hour (0–23) creates a false discontinuity: hour 23 and hour 0 appear
-                maximally different, yet they are adjacent in time. Cyclic encoding solves this:
-              </p>
-              <div className="math-box">hour_sin = sin(2π · hour / 24) day_sin = sin(2π · day / 7) day_cos = cos(2π · day / 7)</div>
-              <p className="x-fs-83rem_c-mid" >
-                This ensures 11PM and midnight are mathematically close: critical for capturing overnight
-                departure delay patterns correctly.
-              </p>
-            </div>
+            <p className="takeaway">Together, the BFE check, the full-scale retest and the feature logic led to the best model.</p>
           </div>
-          <div className="chart-wrap">
-            <div className="chart-title">Backward Feature Elimination: Test MAE by Feature Count</div>
-            <div className="chart-sub">
-              BFE iteratively removes the least useful feature. Optimal at 8 features. Adding start_date,
-              is_night, start_hour_cos increases test MAE.
+          <div className="gcard">
+            <h3 className="x-c-blue_mbottom-8rem_fs-92rem_fw-700" >Trip-Level Feature Sets</h3>
+            <p className="x-fs-83rem_c-mid" >Eight features each. The BFE-suggested set keeps both halves of every cyclic pair.</p>
+            <h4 className="feat-head">BFE-suggested set</h4>
+            <div className="pill-row">
+              <span className="feat-pill">osrm_distance</span><span className="feat-pill">start_day_sin</span><span className="feat-pill">start_day_cos</span><span className="feat-pill">start_hour_sin</span><span className="feat-pill">start_hour_cos</span><span className="feat-pill">is_weekend</span><span className="feat-pill">start_month</span><span className="feat-pill">is_night</span>
             </div>
-            <BfeChartChart />
+            <h4 className="feat-head">Iteration 3 set</h4>
+            <div className="pill-row">
+              <span className="feat-pill">osrm_time</span><span className="feat-pill">osrm_distance</span><span className="feat-pill">start_day_sin</span><span className="feat-pill">start_day_cos</span><span className="feat-pill">start_hour_sin</span><span className="feat-pill">is_weekend</span><span className="feat-pill">start_month</span><span className="feat-pill">route_type</span>
+            </div>
+            <h4 className="feat-head">Why Cyclic Encoding?</h4>
+            <p className="x-fs-83rem_c-mid" >
+              A plain hour (0–23) makes 11PM and midnight look maximally different, though they are
+              adjacent. Cyclic encoding keeps them close:
+            </p>
+            <div className="math-box">
+              hour_sin = sin(2π · hour / 24)
+              {" "}
+              day_sin = sin(2π · day / 7) · day_cos = cos(2π · day / 7)
+            </div>
           </div>
         </div>
       </section>
@@ -483,15 +421,16 @@ export function GnnPage() {
         <div className="section-tag">Model Architecture</div>
         <div className="section-title">From Baselines to Graph Attention Networks</div>
         <div className="section-sub">
-          Three GNN architectures developed iteratively, each addressing a specific limitation of the
-          previous. Three tabular baselines provide the benchmark floor.
+          GNN variants developed iteratively, each addressing a specific limitation of the previous.
+          Three tabular baselines provide the benchmark floor.
         </div>
         <div className="x-mbottom-2rem" >
           <div className="iter-card base">
             <span className="iter-badge badge-gray">BASELINES</span>
             <h4 className="x-fs-92rem_mbottom-35rem" >Linear Regression · Random Forest · XGBoost</h4>
             <p className="x-fs-84rem_c-mid" >
-              Each trip treated as an independent row. No network topology. Best baseline (XGBoost) achieves
+              Each trip treated as an independent row with trip-level features only: no network topology and no
+              route or hub history. Best baseline (XGBoost) achieves
               MAE 1.133, MAPE 41.78%, Hit Rate@15% of 29.63%. These establish the floor the graph models
               must beat: and beat convincingly.
             </p>
@@ -538,8 +477,9 @@ export function GnnPage() {
           </div>
         </div>
         <div className="grid-2">
-          <div>
+          <div className="gcard">
             <h3 className="x-c-blue_mbottom-1rem_fs-92rem_fw-700" >Deployed Architecture: ST-GAT Iteration 3</h3>
+            <div className="arch-stack">
             <div className="arch-block" style={{ background: 'var(--blue)' }}>
               <div className="arch-label">Input</div>
               <div className="arch-detail">Node features (4-dim) · Edge attributes (4-dim) · Trip features (8-dim)</div>
@@ -567,7 +507,18 @@ export function GnnPage() {
               <div className="arch-label">Output: Predicted Delivery Factor</div>
               <div className="arch-detail">Multiply by OSRM time → Predicted ETA in minutes</div>
             </div>
-            <div className="card" style={{ marginTop: '1.1rem' }}>
+            </div>
+          </div>
+          <div className="stack-col">
+            <div className="gcard grow">
+              <div className="chart-title">Training Convergence: ST-GAT Iteration 3</div>
+              <div className="chart-sub">
+                MAE on train and test sets across 200 epochs. Test MAE plateaus from about epoch 140 while
+                the train–test gap stays modest (0.57 vs 0.71): the regularisation is holding.
+              </div>
+              <div className="chart-box cb-fill"><TrainingChartChart /></div>
+            </div>
+            <div className="card">
               <h4 style={{ fontSize: '.84rem', fontWeight: '700', color: 'var(--blue)', marginBottom: '.5rem' }}>GATv2 Attention Mechanism</h4>
               <div className="math-box">
                 e_ij = a^T · LeakyReLU(W · [h_i ‖ h_j ‖ edge_ij]) α_ij = softmax_j(e_ij) h_out = σ(Σ_j α_ij
@@ -579,14 +530,6 @@ export function GnnPage() {
                 network delay propagation patterns automatically.
               </p>
             </div>
-          </div>
-          <div className="chart-wrap">
-            <div className="chart-title">Training Convergence: ST-GAT Iteration 3</div>
-            <div className="chart-sub">
-              MAE on train and test sets across 200 epochs. Test MAE stabilises around epoch 140 with no
-              significant overfitting: the regularisation is working.
-            </div>
-            <TrainingChartChart />
           </div>
         </div>
       </section>
@@ -712,8 +655,8 @@ export function GnnPage() {
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
             <div style={{ textAlign: 'center', padding: '1.4rem', background: 'linear-gradient(135deg,#1F5E38,#2E7D4F)', borderRadius: '10px', color: '#FFF9FA' }}>
-              <div className="x-fs-2-6rem_fw-800" >38.96%</div>
-              <div className="x-fs-82rem_opacity-85_mtop-2rem" >MAE improvement over best baseline (XGBoost)</div>
+              <div className="x-fs-2-6rem_fw-800" >37.1%</div>
+              <div className="x-fs-82rem_opacity-85_mtop-2rem" >MAE improvement over XGBoost (ST-GAT Iteration 3). 39.0% with BFE</div>
             </div>
             <div style={{ textAlign: 'center', padding: '1.4rem', background: 'linear-gradient(135deg,#163C7A,#1E4E9C)', borderRadius: '10px', color: '#FFF9FA' }}>
               <div className="x-fs-2-6rem_fw-800" >1.77×</div>
@@ -879,9 +822,9 @@ export function GnnPage() {
           <div className="reco-body">
             <h4>Implement Time-of-Day Routing Rules</h4>
             <p>
-              Hour-of-day sensitivity analysis shows 10–15% ETA improvement by scheduling FTL departures
-              during low-congestion early morning windows (6AM–10AM). This is a zero-capex intervention:
-              pure scheduling discipline recovers significant delay on high-factor corridors.
+              Scheduling FTL departures in low-congestion windows (typically early morning) can recover 10–15%
+              of delay on high-factor corridors. This is a zero-capex intervention: pure scheduling discipline
+              recovers significant delay on high-factor corridors.
             </p>
           </div>
         </div>
@@ -891,7 +834,9 @@ export function GnnPage() {
             <div>
               <h4 className="x-fs-86rem_fw-700_c-mid_mbottom-5rem" >Current Limitations</h4>
               <ul className="x-fs-83rem_c-mid_pleft-1-1rem_line-height-2" >
-                <li>Single-day dataset (Sept 2018): limited longitudinal seasonal variation</li>
+                <li>A few weeks of 2018 data (not a single day): no full seasonal cycle</li>
+                <li>The BFE check was guided by test MAE, so a separate validation split would give an unbiased final estimate</li>
+                <li>Baselines saw trip-level features only, while the graph model also uses hub and corridor delay history; an XGBoost baseline with the same history is needed to isolate the graph effect</li>
                 <li>No real-time traffic integration: model uses historical medians</li>
                 <li>Scaled features in training require consistent preprocessing in production</li>
                 <li>
@@ -904,6 +849,7 @@ export function GnnPage() {
             <div>
               <h4 className="x-fs-86rem_fw-700_c-mid_mbottom-5rem" >High-Value Next Steps</h4>
               <ul className="x-fs-83rem_c-mid_pleft-1-1rem_line-height-2" >
+                <li>XGBoost with the same history features, to measure the graph effect on its own</li>
                 <li>GraphSAGE / node2vec for inductive generalisation to new hubs</li>
                 <li>Multi-day rolling training to capture week-of-year seasonality</li>
                 <li>Binary SLA breach prediction as a downstream classification task</li>
@@ -913,12 +859,6 @@ export function GnnPage() {
           </div>
         </div>
       </section>
-      <footer>
-        <p>Graph-Based ETA Prediction for Logistics Networks</p>
-        <p style={{ marginTop: '.5rem' }}>
-          <a href="https://huggingface.co/spaces/jain-npc/graph-based-ETA-prediction" target="_blank">🚀 Open Live Dashboard</a>
-        </p>
-      </footer>
     </ProjectPage>
   )
 }

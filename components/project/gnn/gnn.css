@@ -91,14 +91,8 @@
 .pf-page.pg-gnn .deploy-link:hover {background:rgba(255,255,255,.25)}
 .pf-page.pg-gnn .tab-preview {display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
 .pf-page.pg-gnn .tab-chip {background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#FFF9FA;padding:.35rem .8rem;border-radius:7px;font-size:.78rem}
-.pf-page.pg-gnn #networkCanvas {width:100%;height:700px;border-radius:12px;background:#232A3B;cursor:crosshair;display:block}
-.pf-page.pg-gnn .legend-row {display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:.9rem}
-.pf-page.pg-gnn .legend-item {display:flex;align-items:center;gap:.4rem;font-size:.78rem;color:var(--muted)}
-.pf-page.pg-gnn .legend-dot {width:11px;height:11px;border-radius:50%;flex-shrink:0}
 .pf-page.pg-gnn .fade-in {opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
 .pf-page.pg-gnn .fade-in.visible {opacity:1;transform:none}
-.pf-page.pg-gnn footer {background:var(--blue);color:rgba(255,255,255,.7);text-align:center;padding:2rem;font-size:.84rem}
-.pf-page.pg-gnn footer a {color:rgba(255,255,255,.9);text-decoration:none;font-weight:600}
 @media(max-width:768px) {
 .pf-page.pg-gnn .hero-stats {gap:1.5rem}
 .pf-page.pg-gnn .pipeline {gap:.8rem}
@@ -152,3 +146,62 @@
 .pf-page.pg-gnn .x-fs-72rem_c-muted { font-size: .72rem; color: var(--muted); }
 .pf-page.pg-gnn .x-fs-86rem_fw-700_c-mid_mbottom-5rem { font-size: .86rem; font-weight: 700; color: var(--mid); margin-bottom: .5rem; }
 .pf-page.pg-gnn .x-fs-83rem_c-mid_pleft-1-1rem_line-height-2 { font-size: .83rem; color: var(--mid); padding-left: 1.1rem; line-height: 2; }
+
+/* ------------------------------------------------------------------------------------
+   Responsive chart cards (data, graph, feature and model sections)
+   Every chart sits in a .chart-box. The box has a height, the chart fills it, and the
+   card around it stretches to its row, so no card ends with empty space under its chart.
+   ------------------------------------------------------------------------------------ */
+.pf-page.pg-gnn .gcard {background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem;display:flex;flex-direction:column;min-width:0}
+.pf-page.pg-gnn .chart-box {position:relative;width:100%;min-width:0;margin-bottom:.9rem}
+.pf-page.pg-gnn .chart-box canvas {max-height:none}
+.pf-page.pg-gnn .cb-sm {height:250px}
+.pf-page.pg-gnn .cb-md {height:280px;margin-bottom:0}
+.pf-page.pg-gnn .cb-fill {flex:1 1 auto;min-height:240px}
+.pf-page.pg-gnn .cb-tall {min-height:340px}
+.pf-page.pg-gnn .takeaway {border-top:1px solid var(--border);margin:auto 0 0;padding-top:.8rem;font-size:.8rem;color:var(--mid);line-height:1.5}
+.pf-page.pg-gnn .stat-pair {display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.75rem;margin-bottom:.9rem}
+.pf-page.pg-gnn .stat-pair > div {background:var(--bg);border-radius:8px;padding:.7rem .9rem;font-size:.78rem;color:var(--muted);line-height:1.4}
+.pf-page.pg-gnn .stat-pair strong {display:block;font-size:1.5rem;line-height:1.2;color:var(--dark)}
+.pf-page.pg-gnn .feat-head {font-size:.8rem;font-weight:700;color:var(--muted);margin:1.1rem 0 .55rem}
+.pf-page.pg-gnn .pill-row {display:flex;flex-wrap:wrap}
+.pf-page.pg-gnn .findings {display:flex;flex-direction:column;gap:1.1rem}
+
+/* Data section: three equal cards, then the OSRM chart with its table */
+.pf-page.pg-gnn .eda-3 {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin-bottom:1.5rem}
+.pf-page.pg-gnn .eda-3 .chart-sub {min-height:7em}
+.pf-page.pg-gnn .osrm-split {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.5rem;align-items:stretch}
+.pf-page.pg-gnn .osrm-side {display:flex;flex-direction:column;min-width:0}
+.pf-page.pg-gnn .osrm-side .takeaway {margin-top:auto}
+.pf-page.pg-gnn .table-scroll {overflow-x:auto;margin-bottom:.9rem}
+.pf-page.pg-gnn .mini-table {width:100%;border-collapse:collapse;font-size:.84rem}
+.pf-page.pg-gnn .mini-table th {text-align:left;font-size:.74rem;font-weight:700;color:var(--muted);padding:.4rem .6rem;border-bottom:1px solid var(--border);white-space:nowrap}
+.pf-page.pg-gnn .mini-table td {padding:.5rem .6rem;border-bottom:1px solid var(--border);height:2.5rem;white-space:nowrap}
+.pf-page.pg-gnn .mini-table td.over {font-weight:700;color:#B3382C}
+
+/* Feature and model sections: columns that end at the same height */
+.pf-page.pg-gnn .steps {display:flex;flex-direction:column;justify-content:space-between;flex:1;margin-bottom:.9rem}
+.pf-page.pg-gnn .arch-stack {display:flex;flex-direction:column;justify-content:space-between;flex:1}
+.pf-page.pg-gnn .stack-col {display:flex;flex-direction:column;gap:1.5rem;min-width:0}
+.pf-page.pg-gnn .gcard.grow {flex:1}
+
+@media (max-width: 1000px) {
+  .pf-page.pg-gnn .eda-3 {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pf-page.pg-gnn .eda-3 > :last-child {grid-column:1 / -1}
+  .pf-page.pg-gnn .eda-3 .chart-sub {min-height:0}
+}
+@media (max-width: 900px) {
+  .pf-page.pg-gnn .osrm-split {grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width: 700px) {
+  .pf-page.pg-gnn .eda-3 {grid-template-columns:minmax(0,1fr)}
+  .pf-page.pg-gnn .cb-tall {min-height:300px}
+}
+@media (max-width: 600px) {
+  .pf-page.pg-gnn section {padding:3rem 1rem}
+  .pf-page.pg-gnn .hero {padding:4rem 1rem 3rem}
+  .pf-page.pg-gnn .gcard {padding:1.1rem}
+  .pf-page.pg-gnn .cb-sm {height:230px}
+  .pf-page.pg-gnn .cb-md {height:250px}
+  .pf-page.pg-gnn .cb-fill {min-height:220px}
+}
