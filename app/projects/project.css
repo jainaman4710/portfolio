@@ -235,7 +235,6 @@ main.pf-page.pf-unified.pg-linguafly .hsc-hd {
   background: var(--pf-blue-soft);
   color: var(--pf-blue);
 }
-main.pf-page.pf-unified.pg-vr .hero-cards .hcard::before { background: var(--pf-blue); }
 main.pf-page.pf-unified.pg-vr .btp-stamp { background: var(--pf-blue); }
 main.pf-page.pf-unified.pg-vr .btp-stamp .bs-badge { background: var(--pf-blue-hover); }
 
@@ -348,7 +347,7 @@ main.pf-page.pf-unified.pg-amorist .os-loyalty-type { color: var(--pf-text); }
 main.pf-page.pf-unified.pg-amorist :is(.os-desc, .pt-hero .ptier-name, .pt-hero .ptier-desc, .lt-curator .lt-tier-sub, .lt-curator .lt-perk) { color: var(--pf-soft); }
 main.pf-page.pf-unified.pg-amorist .pt-hero .ptier-role-lbl { background: var(--pf-blue-soft); color: var(--pf-blue); }
 main.pf-page.pf-unified.pg-amorist .oliver-stage { background: var(--pf-page); border-color: var(--pf-line); }
-main.pf-page.pf-unified.pg-vr :is(.obj-statement, .sdv) { background: var(--pf-surface); color: var(--pf-text); border-color: var(--pf-blue); }
+main.pf-page.pf-unified.pg-vr :is(.obj-statement, .sdv) { background: var(--pf-surface); color: var(--pf-text); border-color: var(--pf-line); }
 main.pf-page.pf-unified.pg-vr .obj-statement .os-label,
 main.pf-page.pf-unified.pg-vr .sdv .dr { color: var(--pf-blue); }
 main.pf-page.pf-unified.pg-vr .obj-statement .os-text { color: var(--pf-soft); }
