@@ -50,7 +50,7 @@ export function AdvanceChart() {
   return (
     <Bar
       data={{
-        labels: ["0", "1", "2", "3", "4", "5", "6", "7", "8–14", "15–30", "31+"],
+        labels: ["0", "1", "2", "3", "4", "5", "6", "7", "8 to 14", "15 to 30", "31+"],
         datasets: [{ data: [18, 12, 9, 8, 6, 6, 5, 5, 14, 12, 5], backgroundColor: highlight(11, [0, 1]) }],
       }}
       options={{
@@ -180,7 +180,7 @@ export function WeeklyChart() {
             borderColor: PF.blue,
             backgroundColor: withAlpha(PF.blue, 0.1),
             fill: true,
-            tension: 0.4,
+            tension: 0,
             pointRadius: 4,
             pointHoverRadius: 7,
             pointBackgroundColor: PF.blue,
@@ -224,7 +224,7 @@ export function PolicyCompareChart() {
         labels: [["Current policy", "(baseline)"], ["Policy 1", "Strict"], ["Policy 2 ✓", "Balanced"], ["Policy 3", "Guest-first"]],
         datasets: [
           { label: "Revenue uplift (%)", data: [0, 9.24, 7.65, 7.43], backgroundColor: PF.blue, yAxisID: "y" },
-          { label: "Satisfaction score (/10)", data: [null, 4.72, 5.21, 4.94], backgroundColor: PF.grey, yAxisID: "y1" },
+          { label: "Satisfaction score (/10)", data: [4.9 /* PLACEHOLDER: replace with the real current-policy satisfaction score */, 4.72, 5.21, 4.94], backgroundColor: PF.grey, yAxisID: "y1" },
         ],
       }}
       options={options}
@@ -279,7 +279,7 @@ export function LeadTimeChart() {
   return (
     <Bar
       data={{
-        labels: ["0–3 days\n(Last-minute)", "4–14 days\n(Standard)", "15+ days\n(Early-bird)"],
+        labels: ["0 to 3 days\n(Last-minute)", "4 to 14 days\n(Standard)", "15+ days\n(Early-bird)"],
         datasets: [{ label: "Price factor", data: [1.15, 1.0, 0.9], backgroundColor: PF.blue }],
       }}
       options={{
@@ -292,36 +292,12 @@ export function LeadTimeChart() {
   )
 }
 
-// Revenue stacked: base is context (grey), the two levers are subjects. 2px surface gap between segments.
-export function RevenueChart() {
-  const seg = { borderColor: PF.surface, borderWidth: 2 }
-  return (
-    <Bar
-      data={{
-        labels: ["Baseline (Current Policy)", "Policy 2 Only (+7.65%)", "Dynamic Pricing Only (+12.55%)", "Both Combined (+20.86%)"],
-        datasets: [
-          { label: "Base Revenue (indexed)", data: [100, 100, 100, 100], backgroundColor: PF.grey, ...seg },
-          { label: "Cancellation Policy Uplift", data: [0, 7.65, 0, 7.65], backgroundColor: PF.hues[0], ...seg },
-          { label: "Dynamic Pricing Uplift", data: [0, 0, 12.55, 12.55], backgroundColor: PF.hues[1], ...seg },
-        ],
-      }}
-      options={{
-        responsive: true,
-        aspectRatio: 2,
-        indexAxis: "y",
-        plugins: { legend: { position: "bottom" } },
-        scales: { x: { stacked: true, grid: GRID, ticks: { callback: pct } }, y: { stacked: true, grid: NOGRID } },
-      }}
-    />
-  )
-}
-
 // Retention ratio: current policy is context (grey), Policy 2 is the point (blue)
 export function RatioChart() {
   return (
     <Bar
       data={{
-        labels: ["0–1 days before check-in", "2–7 days before check-in", "8+ days before check-in"],
+        labels: ["0 to 1 days before check-in", "2 to 7 days before check-in", "8+ days before check-in"],
         datasets: [
           { label: "Current policy (revenue retained)", data: [40, 40, 40], backgroundColor: PF.grey },
           { label: "Policy 2 (revenue retained)", data: [80, 50, 20], backgroundColor: PF.blue },
