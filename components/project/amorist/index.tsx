@@ -15,10 +15,6 @@ export function AmoristPage() {
         <div className="hero-ring" style={{ width: '280px', height: '280px', borderColor: 'rgba(30,78,156,0.12)', bottom: '-60px', left: '8%' }}></div>
         <div className="hero-ring" style={{ width: '160px', height: '160px', borderColor: 'rgba(110,140,192,0.08)', top: '30%', right: '20%' }}></div>
         <div className="hero-inner">
-          <div className="hero-eyebrow">
-            <div className="hero-eyebrow-dot"></div>
-            IIT Kharagpur · General Championship Case Study 2026 · Meghnad Saha Hall of Residence
-          </div>
           <h1>
             Scaling Desire:
             <br />
@@ -33,36 +29,13 @@ export function AmoristPage() {
             durable brand equity, defensible pricing, and LTV-compounding retention in India&apos;s
             fastest-growing mid-premium fragrance segment.
           </p>
-          <div className="hero-meta-row">
-            <div className="hero-meta-chip">
-              <svg width={14} height={14} viewBox="0 0 14 14" fill="none">
-                <path d="M7 1.5C4.5 1.5 2.5 3.5 2.5 6c0 3.5 4.5 6.5 4.5 6.5s4.5-3 4.5-6.5c0-2.5-2-4.5-4.5-4.5z" stroke="#4C73B3" strokeWidth={1.2} fill="none"></path>
-                <circle cx={7} cy={6} r={1.5} stroke="#4C73B3" strokeWidth={1.2}></circle>
-              </svg>
-              Amorist Perfumes · India D2C
-            </div>
-            <div className="hero-meta-chip">
-              <svg width={14} height={14} viewBox="0 0 14 14" fill="none">
-                <rect x={1.5} y={3} width={11} height={9} rx={1.5} stroke="#4C73B3" strokeWidth={1.2}></rect>
-                <path d="M4.5 3V2M9.5 3V2" stroke="#4C73B3" strokeWidth={1.2} strokeLinecap="round"></path>
-                <path d="M1.5 6h11" stroke="#4C73B3" strokeWidth={1.2}></path>
-              </svg>
-              3-Year Roadmap · 2026–2029
-            </div>
-            <div className="hero-meta-chip">
-              <svg width={14} height={14} viewBox="0 0 14 14" fill="none">
-                <path d="M2 10L5 7l3 3 4-5" stroke="#4C73B3" strokeWidth={1.2} strokeLinecap="round" strokeLinejoin="round"></path>
-              </svg>
-              Mid-Premium Segment · 18–20% CAGR
-            </div>
-          </div>
           <div className="hero-kpi-grid">
             <div className="hero-kpi">
               <div className="hero-kpi-val">$1.25B</div>
               <div className="hero-kpi-lbl">India Perfume Market 2025</div>
             </div>
             <div className="hero-kpi">
-              <div className="hero-kpi-val">18–20%</div>
+              <div className="hero-kpi-val">18-20%</div>
               <div className="hero-kpi-lbl">Mid-Premium CAGR</div>
             </div>
             <div className="hero-kpi">
@@ -78,13 +51,9 @@ export function AmoristPage() {
       </div>
       <div id="problem" className="section">
         <div className="sec-header">
-          <div className="sec-eyebrow">
-            <div className="sec-eyebrow-line"></div>
-            Problem Statement
-          </div>
           <h2 className="sec-title">The Strategic Brief: Scaling Desire</h2>
           <p className="sec-subtitle">
-            Designing a Profitable and Defensible D2C Fragrance Brand in India — IIT Kharagpur General
+            Designing a Profitable and Defensible D2C Fragrance Brand in India: IIT Kharagpur General
             Championship Case Study 2026
           </p>
         </div>
@@ -92,18 +61,17 @@ export function AmoristPage() {
           <div style={{ position: 'absolute', top: '-40px', right: '-40px', width: '180px', height: '180px', borderRadius: '50%', background: 'rgba(30,78,156,0.12)', pointerEvents: 'none' }}></div>
           <div style={{ position: 'absolute', bottom: '-30px', left: '20%', width: '120px', height: '120px', borderRadius: '50%', background: 'rgba(30,78,156,0.08)', pointerEvents: 'none' }}></div>
           <div style={{ position: 'relative', zIndex: '1' }}>
-            <div style={{ fontSize: '10px', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '.12em', color: 'var(--p3)', marginBottom: '.75rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <div style={{ width: '20px', height: '1px', background: 'var(--p3)' }}></div>
+            <div style={{ fontSize: '18px', fontWeight: '600', lineHeight: '1.3', color: 'var(--p3)', marginBottom: '.75rem' }}>
               Case Background
             </div>
-            <p style={{ fontSize: '14px', color: '#B9C8E3', lineHeight: '1.8', maxWidth: '820px' }}>
+            <p style={{ fontSize: '16px', color: '#B9C8E3', lineHeight: '1.8', maxWidth: '820px' }}>
               India’s beauty and personal care market is evolving rapidly, and fragrance is emerging as one
               of its most aspiration-driven categories. For a growing base of young, digital-first
               consumers, perfume is not merely a product but an
               {" "}
               <strong style={{ color: '#D6E0F2' }}>extension of identity, self-expression, and lifestyle.</strong>
             </p>
-            <p style={{ fontSize: '14px', color: '#4C73B3', lineHeight: '1.8', maxWidth: '820px', marginTop: '.75rem' }}>
+            <p style={{ fontSize: '16px', color: '#4C73B3', lineHeight: '1.8', maxWidth: '820px', marginTop: '.75rem' }}>
               This shift has enabled the rise of digital-first fragrance brands operating through D2C
               channels, leveraging performance marketing, influencer-led storytelling, and promotional
               mechanics to drive rapid growth. However, fragrance remains structurally complex: sensory,
@@ -116,15 +84,15 @@ export function AmoristPage() {
             </p>
           </div>
         </div>
-        <div className="card" style={{ borderLeft: '4px solid var(--p1)', marginBottom: '1.5rem' }}>
-          <div style={{ fontSize: '10px', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '.12em', color: 'var(--p1)', marginBottom: '.75rem' }}>The Central Strategic Question</div>
-          <p style={{ fontSize: '16px', fontFamily: '\'Source Serif 4\', Georgia, serif', color: 'var(--text)', lineHeight: '1.65', fontStyle: 'italic' }}>
+        <div className="card" style={{ marginBottom: '1.5rem' }}>
+          <div style={{ fontSize: '12px', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '.12em', color: 'var(--p1)', marginBottom: '.75rem' }}>The Central Strategic Question</div>
+          <p style={{ fontSize: '18px', fontFamily: '\'Source Serif 4\', Georgia, serif', color: 'var(--text)', lineHeight: '1.65', fontStyle: 'italic' }}>
             “Can Amorist scale into a profitable, differentiated, and high-retention fragrance brand without
             becoming structurally dependent on discounting and short-term acquisition tactics?”
           </p>
-          <div style={{ marginTop: '1rem', fontSize: '12px', color: 'var(--muted)', lineHeight: '1.6' }}>
+          <div style={{ marginTop: '1rem', fontSize: '14px', color: 'var(--muted)', lineHeight: '1.6' }}>
             This case is not about maximizing short-term sales. It is about designing a fragrance brand that
-            customers return to repeatedly — one that balances aspiration, pricing power, and retention.
+            customers return to repeatedly, one that balances aspiration, pricing power, and retention.
             Amorist’s challenge is to transition from high-conversion momentum to durable brand equity and
             profitable scale.
           </div>
@@ -156,7 +124,7 @@ export function AmoristPage() {
                 </span>
               </div>
             </div>
-            <div className="hbox hbox-purple" style={{ marginTop: '.75rem', fontSize: '11px' }}>
+            <div className="hbox hbox-purple" style={{ marginTop: '.75rem', fontSize: '13px' }}>
               Early traction and durable brand equity are not synonymous. The brand now stands at a
               strategic inflection point.
             </div>
@@ -233,7 +201,7 @@ export function AmoristPage() {
               </div>
             </div>
           </div>
-          <div className="hbox hbox-gold" style={{ marginTop: '1rem', fontSize: '11px' }}>
+          <div className="hbox hbox-gold" style={{ marginTop: '1rem', fontSize: '13px' }}>
             <strong>Evaluation Philosophy:</strong>
             {" "}
             Judges reward clear diagnosis before recommendation, ability to make explicit strategic
@@ -245,10 +213,6 @@ export function AmoristPage() {
       <hr className="divider" />
       <div id="market" className="section">
         <div className="sec-header">
-          <div className="sec-eyebrow">
-            <div className="sec-eyebrow-line"></div>
-            Market Research
-          </div>
           <h2 className="sec-title">The Indian BPC &amp; Fragrance Landscape</h2>
           <p className="sec-subtitle">
             A structural paradigm shift creating massive opportunity in the mid-premium fragrance vertical
@@ -261,7 +225,7 @@ export function AmoristPage() {
           </div>
           <div className="stat-card">
             <div className="stat-val">5.36%</div>
-            <div className="stat-lbl">CAGR 2026–2034</div>
+            <div className="stat-lbl">CAGR 2026-2034</div>
           </div>
           <div className="stat-card">
             <div className="stat-val">$1.99B</div>
@@ -293,28 +257,28 @@ export function AmoristPage() {
           <div className="card">
             <div className="card-title">Structural Growth Drivers</div>
             <div className="x-display-flex_flex-direction-column_gap-8px" >
-              <div className="driver" style={{ borderLeftColor: '#1E4E9C' }}>
+              <div className="driver">
                 <div className="driver-num" style={{ background: '#1E4E9C' }}>1</div>
                 <div>
                   <div className="driver-name">Rising Disposable Incomes</div>
                   <div className="driver-sub">Growing middle class with higher purchasing power</div>
                 </div>
               </div>
-              <div className="driver x-b-left-c-4c73b3" >
+              <div className="driver">
                 <div className="driver-num x-bg-4c73b3" >2</div>
                 <div>
                   <div className="driver-name">Aggressive Urbanization</div>
                   <div className="driver-sub">Rapid metro &amp; Tier-2 city expansion</div>
                 </div>
               </div>
-              <div className="driver x-b-left-c-4c73b3" >
+              <div className="driver">
                 <div className="driver-num x-bg-4c73b3" >3</div>
                 <div>
                   <div className="driver-name">Identity-Driven Consumption</div>
                   <div className="driver-sub">Fragrance as personal branding for Gen Z</div>
                 </div>
               </div>
-              <div className="driver" style={{ borderLeftColor: '#2E7D4F' }}>
+              <div className="driver">
                 <div className="driver-num" style={{ background: '#2E7D4F' }}>4</div>
                 <div>
                   <div className="driver-name">D2C Digital Shift</div>
@@ -325,7 +289,7 @@ export function AmoristPage() {
           </div>
         </div>
         <div className="card">
-          <div className="card-title">Market Positioning Map — Amorist’s Target Zone</div>
+          <div className="card-title">Market Positioning Map: Amorist’s Target Zone</div>
           <div className="pos-map">
             <div className="pos-axis-h"></div>
             <div className="pos-axis-v"></div>
@@ -345,16 +309,16 @@ export function AmoristPage() {
             </div>
             <div className="bubble" style={{ left: '60%', top: '38%', width: '116px', height: '116px', background: 'rgba(30,78,156,0.13)', border: '2.5px solid var(--p1)', color: 'var(--deep)' }}>
               <div>
-                <div style={{ fontSize: '10px', fontWeight: '700', letterSpacing: '.04em' }}>AMORIST</div>
-                <div style={{ fontSize: '9px', color: 'var(--green)', fontWeight: '700', margin: '2px 0' }}>18–20% CAGR</div>
-                <div style={{ fontSize: '8px', color: 'var(--muted)' }}>Underserved</div>
+                <div style={{ fontSize: '12px', fontWeight: '700', letterSpacing: '.04em' }}>AMORIST</div>
+                <div style={{ fontSize: '11px', color: 'var(--green)', fontWeight: '700', margin: '2px 0' }}>18-20% CAGR</div>
+                <div style={{ fontSize: '10px', color: 'var(--muted)' }}>Underserved</div>
               </div>
             </div>
           </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '.75rem', fontSize: '11px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '.75rem', fontSize: '13px' }}>
             <span className="x-c-muted" >Budget Sprays ←</span>
             <div style={{ flex: '1', borderTop: '1.5px solid var(--p1)' }}></div>
-            <span style={{ background: 'var(--deep)', color: '#B9C8E3', padding: '3px 14px', borderRadius: '20px', fontWeight: '600', fontSize: '11px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif' }}>AMORIST ₹1,000–₹2,500</span>
+            <span style={{ background: 'var(--deep)', color: '#B9C8E3', padding: '3px 14px', borderRadius: '20px', fontWeight: '600', fontSize: '13px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif' }}>AMORIST ₹1,000-₹2,500</span>
             <div style={{ flex: '1', borderTop: '1px dashed var(--border2)' }}></div>
             <span className="x-c-muted" >→ Designer Luxury</span>
           </div>
@@ -363,15 +327,11 @@ export function AmoristPage() {
       <hr className="divider" />
       <div id="diagnosis" className="section">
         <div className="sec-header">
-          <div className="sec-eyebrow">
-            <div className="sec-eyebrow-line"></div>
-            Problem Diagnosis
-          </div>
           <h2 className="sec-title">The Discount Death Spiral</h2>
           <p className="sec-subtitle">How continuous 50% markdowns actively damage long-term brand defensibility</p>
         </div>
         <div className="g2 x-mbottom-1-5rem" >
-          <div className="card" style={{ borderLeft: '4px solid #B3382C' }}>
+          <div className="card">
             <div className="card-title" style={{ color: '#DC2626' }}>The Spiral Mechanism</div>
             <div className="spiral-step">
               <div className="spiral-icon">↘</div>
@@ -444,7 +404,7 @@ export function AmoristPage() {
           </div>
         </div>
         <div className="card">
-          <div className="card-title">Transaction-Level P&amp;L Waterfall — Per Customer, Current State</div>
+          <div className="card-title">Transaction-Level P&amp;L Waterfall: Per Customer, Current State</div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', marginBottom: '1rem' }}>
             <div className="wf-row">
               <div className="wf-lbl">AOV</div>
@@ -479,13 +439,13 @@ export function AmoristPage() {
             <div className="wf-row">
               <div className="wf-lbl">CAC</div>
               <div className="wf-track">
-                <div className="wf-bar" style={{ width: '73%', background: '#B3382C' }}>−₹550</div>
+                <div className="wf-bar" style={{ width: '73%', background: '#B3382C' }}>(₹550)</div>
               </div>
             </div>
-            <div className="wf-row" style={{ borderTop: '2px solid #FEE2E2', paddingTop: '6px', marginTop: '2px' }}>
+            <div className="wf-row" style={{ borderTop: '1px solid var(--border)', paddingTop: '6px', marginTop: '2px' }}>
               <div className="wf-lbl" style={{ fontWeight: '700', color: '#DC2626' }}>Net P&amp;L</div>
               <div className="wf-track">
-                <div className="wf-bar" style={{ width: '42%', background: '#B91C1C' }}>−₹317.50 per order</div>
+                <div className="wf-bar" style={{ width: '42%', background: '#B91C1C' }}>(₹317.50) per order</div>
               </div>
             </div>
           </div>
@@ -504,10 +464,6 @@ export function AmoristPage() {
       <hr className="divider" />
       <div id="brand" className="section">
         <div className="sec-header">
-          <div className="sec-eyebrow">
-            <div className="sec-eyebrow-line"></div>
-            Brand Building
-          </div>
           <h2 className="sec-title">The 3-Year Strategic Roadmap</h2>
           <p className="sec-subtitle">
             Structured around Oliver&apos;s Four-Stage Loyalty Model: progressing from rational preference
@@ -515,35 +471,35 @@ export function AmoristPage() {
           </p>
         </div>
         <div className="oliver-strip">
-          <div className="oliver-title">Oliver&apos;s Loyalty Model (1999) — Academic Framework Applied</div>
+          <div className="oliver-title">Oliver&apos;s Loyalty Model (1999): Academic Framework Applied</div>
           <div className="oliver-stages">
             <div className="oliver-stage os-1">
-              <div className="os-phase-lbl">Stage 1 • Phase 1</div>
               <div className="os-loyalty-type">Cognitive Loyalty</div>
+              <div className="os-phase-lbl">Stage 1 • Phase 1</div>
               <div className="os-desc">
                 Rational, information-based preference. Consumer chooses Amorist because the value
                 proposition is objectively superior at the stated price.
               </div>
             </div>
             <div className="oliver-stage os-2">
-              <div className="os-phase-lbl">Stage 2 • Phase 2</div>
               <div className="os-loyalty-type">Affective Loyalty</div>
+              <div className="os-phase-lbl">Stage 2 • Phase 2</div>
               <div className="os-desc">
                 Emotional attachment to the brand. Gamified loyalty mechanics and community build a positive
                 feeling that drives repeat preference.
               </div>
             </div>
             <div className="oliver-stage os-3">
-              <div className="os-phase-lbl">Stage 3 • Phase 2</div>
               <div className="os-loyalty-type">Conative Loyalty</div>
+              <div className="os-phase-lbl">Stage 3 • Phase 2</div>
               <div className="os-desc">
                 Behavioural commitment and intent to repurchase. Predictive replenishment workflows convert
                 intent into automated re-order behaviour.
               </div>
             </div>
             <div className="oliver-stage os-4">
-              <div className="os-phase-lbl">Stage 4 • Phase 3</div>
               <div className="os-loyalty-type">Action Loyalty</div>
+              <div className="os-phase-lbl">Stage 4 • Phase 3</div>
               <div className="os-desc">
                 Inertia-driven habitual purchasing. Offline phygital kiosks cement sensory habit; the
                 consumer acts without deliberation.
@@ -551,18 +507,18 @@ export function AmoristPage() {
             </div>
           </div>
         </div>
-        <div style={{ background: 'var(--deep)', borderRadius: '12px', padding: '1rem 1.5rem', marginBottom: '1.5rem', borderLeft: '4px solid var(--p1)' }}>
-          <div style={{ fontSize: '10px', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '.1em', color: 'var(--p3)', marginBottom: '4px' }}>Brand Vision</div>
-          <div style={{ fontSize: '14px', color: '#D6E0F2', lineHeight: '1.6', fontStyle: 'italic' }}>
+        <div style={{ background: 'var(--deep)', borderRadius: '12px', padding: '1rem 1.5rem', marginBottom: '1.5rem' }}>
+          <div style={{ fontSize: '12px', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '.1em', color: 'var(--p3)', marginBottom: '4px' }}>Brand Vision</div>
+          <div style={{ fontSize: '16px', color: '#D6E0F2', lineHeight: '1.6', fontStyle: 'italic' }}>
             “A sophisticated, culturally attuned fragrance house that masterfully bridges traditional Indian
             botanical notes with modern, globally inspired aesthetic profiles”
           </div>
         </div>
         <div className="g3 x-mbottom-1-5rem" >
-          <div className="card" style={{ borderTop: '3px solid var(--p1)' }}>
-            <div className="badge badge-purple x-mbottom-6rem" >Phase 1 • Months 1–12</div>
-            <div className="framework-tag ft-oliver x-mbottom-6rem" >📚 Oliver Stage 1 — Cognitive Loyalty</div>
+          <div className="card">
             <div className="x-fs-15px_fw-700_mbottom-5rem" >Margin Repair &amp; Price Integrity</div>
+            <div className="badge badge-purple x-mbottom-6rem" >Phase 1 • Months 1-12</div>
+            <div className="framework-tag ft-oliver x-mbottom-6rem" >📚 Oliver Stage 1: Cognitive Loyalty</div>
             <div className="x-11" >
               Phase out flat site-wide discounts. Restructure 15ml into a structured funnel entry. Implement
               value-led merchandising to establish rational brand preference.
@@ -570,13 +526,13 @@ export function AmoristPage() {
             <div className="hbox hbox-purple x-fs-11px" >
               <strong className="x-c-p1" >Financial Goals:</strong>
               {" "}
-              Positive CM2 on first orders • Blended AOV → ₹1,500+ • RPR: 12% → 20–25%
+              Positive CM2 on first orders • Blended AOV → ₹1,500+ • RPR: 12% → 20-25%
             </div>
           </div>
-          <div className="card" style={{ borderTop: '3px solid var(--p2)' }}>
-            <div className="badge badge-purple x-mbottom-6rem" >Phase 2 • Months 13–24</div>
-            <div className="framework-tag ft-oliver x-mbottom-6rem" >📚 Oliver Stages 2&amp;3 — Affective + Conative</div>
+          <div className="card">
             <div className="x-fs-15px_fw-700_mbottom-5rem" >LTV Maximization</div>
+            <div className="badge badge-purple x-mbottom-6rem" >Phase 2 • Months 13-24</div>
+            <div className="framework-tag ft-oliver x-mbottom-6rem" >📚 Oliver Stages 2&amp;3: Affective + Conative</div>
             <div className="x-11" >
               Gamified tiered loyalty (Affective Loyalty). Predictive replenishment workflows (Conative
               Loyalty). Community mechanics build emotional switching costs.
@@ -584,13 +540,13 @@ export function AmoristPage() {
             <div className="hbox hbox-purple x-fs-11px" >
               <strong className="x-c-p1" >Financial Goals:</strong>
               {" "}
-              RPR → 20–25% • LTV:CAC ratio above 3:1 threshold
+              RPR → 20-25% • LTV:CAC ratio above 3:1 threshold
             </div>
           </div>
-          <div className="card" style={{ borderTop: '3px solid var(--p3)' }}>
-            <div className="badge badge-purple x-mbottom-6rem" >Phase 3 • Months 25–36</div>
-            <div className="framework-tag ft-oliver x-mbottom-6rem" >📚 Oliver Stage 4 — Action Loyalty</div>
+          <div className="card">
             <div className="x-fs-15px_fw-700_mbottom-5rem" >Omnichannel Scale</div>
+            <div className="badge badge-purple x-mbottom-6rem" >Phase 3 • Months 25-36</div>
+            <div className="framework-tag ft-oliver x-mbottom-6rem" >📚 Oliver Stage 4: Action Loyalty</div>
             <div className="x-11" >
               Experiential retail kiosks in premium malls drive Action Loyalty via sensory habit. Phygital
               discovery hubs bridge online intent with offline trial.
@@ -606,9 +562,9 @@ export function AmoristPage() {
           <div style={{ padding: '1rem 1.5rem', borderBottom: '1px solid var(--border)' }}>
             <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '12px', flexWrap: 'wrap' }}>
               <div>
-                <div className="card-title" style={{ marginBottom: '2px' }}>India-First Scent Portfolio — Climate-Specific 3×2 Seasonal Grid</div>
+                <div className="card-title" style={{ marginBottom: '2px' }}>India-First Scent Portfolio: Climate-Specific 3×2 Seasonal Grid</div>
                 <div className="x-fs-11px_c-muted" >
-                  Solving the Evaporation Paradox: EDP formulations + heat-stable fixatives at 18–20%
+                  Solving the Evaporation Paradox: EDP formulations + heat-stable fixatives at 18-20%
                   aromatic concentrate
                 </div>
               </div>
@@ -623,8 +579,8 @@ export function AmoristPage() {
             <thead>
               <tr>
                 <th>Season</th>
-                <th className="men-td" style={{ borderLeft: '3px solid var(--p1)' }}>Men’s Profile</th>
-                <th className="women-td" style={{ borderLeft: '3px solid var(--pink)' }}>Women’s Profile</th>
+                <th className="men-td">Men’s Profile</th>
+                <th className="women-td">Women’s Profile</th>
               </tr>
             </thead>
             <tbody>
@@ -635,7 +591,7 @@ export function AmoristPage() {
                 </td>
                 <td className="men-td">
                   <div className="x-display-flex_align-items-center_gap-12px" >
-                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Slate bottle — blue-grey gradient glass" >
+                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Slate bottle: blue-grey gradient glass" >
                       <defs>
                         <linearGradient id="slateG" x1={0} y1={0} x2={1} y2={1}>
                           <stop offset="0%" stopColor="#B8D4E8"></stop>
@@ -686,7 +642,7 @@ export function AmoristPage() {
                 </td>
                 <td className="women-td">
                   <div className="x-display-flex_align-items-center_gap-12px" >
-                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Breeze bottle — pale mint-white glass" >
+                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Breeze bottle: pale mint-white glass" >
                       <defs>
                         <linearGradient id="breezeG" x1={0} y1={0} x2={1} y2={1}>
                           <stop offset="0%" stopColor="#E8F5F0"></stop>
@@ -743,7 +699,7 @@ export function AmoristPage() {
                 </td>
                 <td className="men-td">
                   <div className="x-display-flex_align-items-center_gap-12px" >
-                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Moss bottle — deep forest green glass" >
+                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Moss bottle: deep forest green glass" >
                       <defs>
                         <linearGradient id="mossG" x1={0} y1={0} x2={1} y2={1}>
                           <stop offset="0%" stopColor="#2A4A2E"></stop>
@@ -798,7 +754,7 @@ export function AmoristPage() {
                 </td>
                 <td className="women-td">
                   <div className="x-display-flex_align-items-center_gap-12px" >
-                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Bloom bottle — rose pink rounded glass" >
+                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Bloom bottle: rose pink rounded glass" >
                       <defs>
                         <linearGradient id="bloomG" x1={0} y1={0} x2={1} y2={1}>
                           <stop offset="0%" stopColor="#F0C0C8"></stop>
@@ -860,7 +816,7 @@ export function AmoristPage() {
                 </td>
                 <td className="men-td">
                   <div className="x-display-flex_align-items-center_gap-12px" >
-                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Suede bottle — warm amber brown glass with gold cap" >
+                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Suede bottle: warm amber brown glass with gold cap" >
                       <defs>
                         <linearGradient id="suedeG" x1={0} y1={0} x2={1} y2={1}>
                           <stop offset="0%" stopColor="#C89050"></stop>
@@ -924,7 +880,7 @@ export function AmoristPage() {
                 </td>
                 <td className="women-td">
                   <div className="x-display-flex_align-items-center_gap-12px" >
-                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Velvet bottle — deep burgundy red glass with gold cap" >
+                    <svg className="x-flex-shrink-0" viewBox="0 0 60 110" width={46} height={82} aria-label="Velvet bottle: deep burgundy red glass with gold cap" >
                       <defs>
                         <linearGradient id="velvetG" x1={0} y1={0} x2={1} y2={1}>
                           <stop offset="0%" stopColor="#7A1828"></stop>
@@ -993,12 +949,12 @@ export function AmoristPage() {
           <strong>The Evaporation Paradox:</strong>
           {" "}
           Indian summer heat accelerates molecular motion → flash evaporation of top notes → light scents
-          disappear in under 1 hour. Import formulas fail. Solution: 18–20% aromatic concentrate as EDP +
+          disappear in under 1 hour. Import formulas fail. Solution: 18-20% aromatic concentrate as EDP +
           base note fixatives with high boiling points that bond to skin (Ambroxan, Dry Vetiver, White
           Musk).
           <br />
           <br />
-          <strong>Naming Strategy — Cross-Sensory Mapping (Synesthesia Principle):</strong>
+          <strong>Naming Strategy, Cross-Sensory Mapping (Synesthesia Principle):</strong>
           {" "}
           Names like
           {" "}
@@ -1017,10 +973,10 @@ export function AmoristPage() {
           , gamifying consumers’ desire to “collect the full wardrobe.”
         </div>
       </div>
-      <div style={{ maxWidth: '960px', margin: '0 auto', padding: '0 2.5rem 3rem' }}>
+      <div className="jr-wrap">
         <div className="card" style={{ padding: '1.5rem' }}>
-          <div className="card-title" style={{ textAlign: 'center', fontSize: '15px', letterSpacing: '.06em', textTransform: 'uppercase' }}>AMRST: The Dual-Function Essence Journey</div>
-          <div style={{ fontSize: '11px', color: 'var(--muted)', textAlign: 'center', marginBottom: '1.25rem' }}>9-step proprietary process from dawn selection to final seal</div>
+          <div className="card-title" style={{ textAlign: 'center', fontSize: '17px', letterSpacing: '.06em', textTransform: 'uppercase' }}>AMRST: The Dual-Function Essence Journey</div>
+          <div style={{ fontSize: '13px', color: 'var(--muted)', textAlign: 'center', marginBottom: '1.25rem' }}>9-step proprietary process from dawn selection to final seal</div>
           <svg viewBox="0 0 900 200" width="100%" aria-label="9-step winding essence journey from Dawn Selection to Final Seal" style={{ display: 'block' }}>
             <defs>
               <linearGradient id="roadGrad" x1={0} y1={0} x2={1} y2={0}>
@@ -1052,7 +1008,7 @@ export function AmoristPage() {
             {" "}
             <circle cx={48} cy={105} r={22} fill="#FDF8EE" stroke="#C4A870" strokeWidth={1.5}></circle>
             {" "}
-            <text cx={48} cy={96} x={48} y={96} textAnchor="middle" fontSize="7" fill="#8B6A3A" fontWeight="bold">1</text>
+            <text cx={48} cy={93} x={48} y={93} textAnchor="middle" fontSize="9" fill="#8B6A3A" fontWeight="bold">1</text>
             {" "}
             {" "}
             <path d="M42,106 Q44,100 48,98 Q52,100 54,106" fill="none" stroke="#8B6A3A" strokeWidth={1.2}></path>
@@ -1064,7 +1020,7 @@ export function AmoristPage() {
             {" "}
             <circle cx={148} cy={84} r={22} fill="#FDF8EE" stroke="#C4A870" strokeWidth={1.5}></circle>
             {" "}
-            <text x={148} y={72} textAnchor="middle" fontSize="7" fill="#8B6A3A" fontWeight="bold">2</text>
+            <text x={148} y={72} textAnchor="middle" fontSize="9" fill="#8B6A3A" fontWeight="bold">2</text>
             {" "}
             {" "}
             <path d="M139,84 Q139,79 148,79 Q157,79 157,84 L155,91 L141,91 Z" fill="none" stroke="#8B6A3A" strokeWidth={1.2}></path>
@@ -1078,7 +1034,7 @@ export function AmoristPage() {
             {" "}
             <circle cx={235} cy={49} r={22} fill="#FDF8EE" stroke="#C4A870" strokeWidth={1.5}></circle>
             {" "}
-            <text x={235} y={37} textAnchor="middle" fontSize="7" fill="#8B6A3A" fontWeight="bold">3</text>
+            <text x={235} y={37} textAnchor="middle" fontSize="9" fill="#8B6A3A" fontWeight="bold">3</text>
             {" "}
             {" "}
             <rect x={228} y={48} width={14} height={14} rx={2} fill="none" stroke="#8B6A3A" strokeWidth={1.2}></rect>
@@ -1093,7 +1049,7 @@ export function AmoristPage() {
             {" "}
             <circle cx={310} cy={49} r={22} fill="#FDF8EE" stroke="#C4A870" strokeWidth={1.5}></circle>
             {" "}
-            <text x={310} y={37} textAnchor="middle" fontSize="7" fill="#8B6A3A" fontWeight="bold">4</text>
+            <text x={310} y={37} textAnchor="middle" fontSize="9" fill="#8B6A3A" fontWeight="bold">4</text>
             {" "}
             {" "}
             <path d="M305,42 Q310,46 315,42 Q310,46 305,50 Q310,54 315,50" fill="none" stroke="#8B6A3A" strokeWidth={1.2}></path>
@@ -1105,7 +1061,7 @@ export function AmoristPage() {
             {" "}
             <circle cx={385} cy={49} r={22} fill="#FDF8EE" stroke="#C4A870" strokeWidth={1.5}></circle>
             {" "}
-            <text x={385} y={37} textAnchor="middle" fontSize="7" fill="#8B6A3A" fontWeight="bold">5</text>
+            <text x={385} y={37} textAnchor="middle" fontSize="9" fill="#8B6A3A" fontWeight="bold">5</text>
             {" "}
             {" "}
             <ellipse cx={385} cy={58} rx={8} ry={4} fill="none" stroke="#8B6A3A" strokeWidth={1}></ellipse>
@@ -1119,7 +1075,7 @@ export function AmoristPage() {
             {" "}
             <circle cx={460} cy={105} r={22} fill="#FDF8EE" stroke="#C4A870" strokeWidth={1.5}></circle>
             {" "}
-            <text x={460} y={93} textAnchor="middle" fontSize="7" fill="#8B6A3A" fontWeight="bold">6</text>
+            <text x={460} y={93} textAnchor="middle" fontSize="9" fill="#8B6A3A" fontWeight="bold">6</text>
             {" "}
             {" "}
             <path d="M453,97 L467,97 L461,105 L467,113 L453,113 L459,105 Z" fill="none" stroke="#8B6A3A" strokeWidth={1.2}></path>
@@ -1131,7 +1087,7 @@ export function AmoristPage() {
             {" "}
             <circle cx={595} cy={105} r={22} fill="#FDF8EE" stroke="#C4A870" strokeWidth={1.5}></circle>
             {" "}
-            <text x={595} y={93} textAnchor="middle" fontSize="7" fill="#8B6A3A" fontWeight="bold">7</text>
+            <text x={595} y={93} textAnchor="middle" fontSize="9" fill="#8B6A3A" fontWeight="bold">7</text>
             {" "}
             {" "}
             <path d="M585,100 L605,100" stroke="#8B6A3A" strokeWidth={1.2}></path>
@@ -1148,7 +1104,7 @@ export function AmoristPage() {
             {" "}
             <circle cx={730} cy={84} r={22} fill="#FDF8EE" stroke="#C4A870" strokeWidth={1.5}></circle>
             {" "}
-            <text x={730} y={72} textAnchor="middle" fontSize="7" fill="#8B6A3A" fontWeight="bold">8</text>
+            <text x={730} y={72} textAnchor="middle" fontSize="9" fill="#8B6A3A" fontWeight="bold">8</text>
             {" "}
             {" "}
             <rect x={722} y={80} width={12} height={16} rx={2} fill="none" stroke="#8B6A3A" strokeWidth={1.2}></rect>
@@ -1162,7 +1118,7 @@ export function AmoristPage() {
             {" "}
             <circle cx={852} cy={49} r={22} fill="#FDF8EE" stroke="#C4A870" strokeWidth={1.5}></circle>
             {" "}
-            <text x={852} y={37} textAnchor="middle" fontSize="7" fill="#8B6A3A" fontWeight="bold">9</text>
+            <text x={852} y={37} textAnchor="middle" fontSize="9" fill="#8B6A3A" fontWeight="bold">9</text>
             {" "}
             {" "}
             <circle cx={852} cy={52} r={9} fill="none" stroke="#C4A870" strokeWidth={1.5}></circle>
@@ -1175,79 +1131,79 @@ export function AmoristPage() {
             <path d="M843,40 Q847,42 852,40 Q857,42 861,40" fill="none" stroke="#8B6A3A" strokeWidth=".8"></path>
             {" "}
             {" "}
-            <text x={48} y={134} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Dawn</text>
+            <text x={48} y={134} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Dawn</text>
             {" "}
-            <text x={48} y={143} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Selection</text>
+            <text x={48} y={143} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Selection</text>
             {" "}
-            <text x={148} y={113} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Botanical</text>
+            <text x={148} y={113} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Botanical</text>
             {" "}
-            <text x={148} y={122} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Sorting</text>
+            <text x={148} y={122} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Sorting</text>
             {" "}
-            <text x={235} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Steam</text>
+            <text x={235} y={77} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Steam</text>
             {" "}
-            <text x={235} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Distillation</text>
+            <text x={235} y={86} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Distillation</text>
             {" "}
-            <text x={310} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Molecular</text>
+            <text x={310} y={77} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Molecular</text>
             {" "}
-            <text x={310} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Infusion</text>
+            <text x={310} y={86} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Infusion</text>
             {" "}
-            <text x={385} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Master&apos;s</text>
+            <text x={385} y={77} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Master&apos;s</text>
             {" "}
-            <text x={385} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Blend</text>
+            <text x={385} y={86} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Blend</text>
             {" "}
-            <text x={460} y={134} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Maceration</text>
+            <text x={460} y={134} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Maceration</text>
             {" "}
-            <text x={460} y={143} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">42 days</text>
+            <text x={460} y={143} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">42 days</text>
             {" "}
-            <text x={595} y={134} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Chill</text>
+            <text x={595} y={134} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Chill</text>
             {" "}
-            <text x={595} y={143} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Filtration</text>
+            <text x={595} y={143} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Filtration</text>
             {" "}
-            <text x={730} y={113} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Hand</text>
+            <text x={730} y={113} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Hand</text>
             {" "}
-            <text x={730} y={122} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Pour</text>
+            <text x={730} y={122} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Pour</text>
             {" "}
-            <text x={852} y={77} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Final</text>
+            <text x={852} y={77} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Final</text>
             {" "}
-            <text x={852} y={86} textAnchor="middle" fontSize="6.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Seal</text>
-            {" "}
-            {" "}
-            {" "}
-            <text x={48} y={155} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Peak purity at 4 AM</text>
-            {" "}
-            <text x={460} y={155} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Flawless complexity</text>
-            {" "}
-            <text x={595} y={155} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Crystal-clear clarity</text>
+            <text x={852} y={86} textAnchor="middle" fontSize="8.5" fill="#6B4A2A" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="600">Seal</text>
             {" "}
             {" "}
-            <text x={235} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Pure essence captured</text>
             {" "}
-            <text x={310} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Odor-Trap complex added</text>
+            <text x={48} y={155} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Peak purity at 4 AM</text>
             {" "}
-            <text x={385} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Notes perfectly balanced</text>
+            <text x={460} y={155} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Flawless complexity</text>
             {" "}
-            <text x={852} y={24} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Your invisible armour</text>
+            <text x={595} y={155} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Crystal-clear clarity</text>
             {" "}
-            <text x={148} y={100} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Finest blooms chosen</text>
             {" "}
-            <text x={730} y={100} textAnchor="middle" fontSize="5.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Bottled in luxury flacons</text>
+            <text x={235} y={15} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Pure essence</text>
+            <text x={235} y={23} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">captured</text>
+            {" "}
+            <text x={310} y={15} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Odor-Trap</text>
+            <text x={310} y={23} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">complex added</text>
+            {" "}
+            <text x={385} y={15} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Notes perfectly</text>
+            <text x={385} y={23} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">balanced</text>
+            {" "}
+            <text x={852} y={15} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Your invisible</text>
+            <text x={852} y={23} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">armour</text>
+            {" "}
+            <text x={148} y={132} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Finest blooms chosen</text>
+            {" "}
+            <text x={730} y={132} textAnchor="middle" fontSize="7.5" fill="#8B6A3A" fontFamily="'Source Serif 4', Georgia, serif">Bottled in luxury flacons</text>
           </svg>
         </div>
       </div>
       <hr className="divider" />
       <div id="portfolio" className="section">
         <div className="sec-header">
-          <div className="sec-eyebrow">
-            <div className="sec-eyebrow-line"></div>
-            Product Portfolio Architecture
-          </div>
           <h2 className="sec-title">‘Good, Better, Best’ Value Ladder</h2>
           <p className="sec-subtitle">
             Eliminating cannibalization and optimizing the value ladder through structured tier separation
           </p>
         </div>
         <div className="card" style={{ marginBottom: '1.5rem', padding: '1.5rem 1.5rem .75rem' }}>
-          <div className="card-title">Lavish Product Craftsmanship — Discovery Set Packaging</div>
+          <div className="card-title">Lavish Product Craftsmanship: Discovery Set Packaging</div>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 0.6fr', gap: '14px', alignItems: 'end', marginBottom: '.75rem' }}>
             <div className="x-text-align-center" >
               <svg viewBox="0 0 200 160" width="100%" aria-label="Tan kraft discovery box open with three vials">
@@ -1388,7 +1344,7 @@ export function AmoristPage() {
                 {" "}
                 <text x={100} y={72} textAnchor="middle" fontSize="9" fill="#1A3460" fontFamily="'Source Serif 4', Georgia, serif" fontWeight="bold">Discovery</text>
               </svg>
-              <div style={{ fontSize: '10px', fontWeight: '600', color: 'var(--p1)', marginTop: '4px' }}>Mughal Artisan — Signature Edition</div>
+              <div style={{ fontSize: '12px', fontWeight: '600', color: 'var(--p1)', marginTop: '4px' }}>Mughal Artisan: Signature Edition</div>
             </div>
             <div className="x-text-align-center" >
               <svg viewBox="0 0 200 160" width="100%" aria-label="Forest green discovery box open with three vials">
@@ -1508,7 +1464,7 @@ export function AmoristPage() {
             </div>
           </div>
           <div className="hbox hbox-purple x-fs-11px" >
-            Three discovery set variants — Heritage Tan, Mughal Artisan, and Forest Green — each housing
+            Three discovery set variants (Heritage Tan, Mughal Artisan, and Forest Green) each housing
             3×15ml vials with a handwritten note slot, botanical accents, and magnetic closure. The
             Botanical Seed Complement pouch ships with select Hero purchases as an unexpected delight.
           </div>
@@ -1686,7 +1642,7 @@ export function AmoristPage() {
           </div>
         </div>
         <div className="card x-mbottom-1-5rem" >
-          <div className="card-title">MRP Step-Down Price Normalization — 6-Month Transition</div>
+          <div className="card-title">MRP Step-Down Price Normalization: 6-Month Transition</div>
           <div style={{ position: 'relative', height: '200px' }}>
             <PriceChartChart />
           </div>
@@ -1706,12 +1662,12 @@ export function AmoristPage() {
             rather than training buyers to wait for markdowns.
           </div>
         </div>
-        <div className="card-title">Value-Led Merchandising — Gift With Purchase Tier Structure</div>
+        <div className="card-title">Value-Led Merchandising: Gift With Purchase Tier Structure</div>
         <div className="g3 mt1">
           <div className="gwp gwp-1">
-            <div className="badge badge-green">Tier 1 • Entry</div>
             <div className="gwp-name">Aromatic Refresh Wipes</div>
-            <div className="gwp-range">Cart ₹1,000–₹2,000</div>
+            <div className="badge badge-green">Tier 1 • Entry</div>
+            <div className="gwp-range">Cart ₹1,000-₹2,000</div>
             <div className="gwp-gift">10-piece scented wipe pack</div>
             <div className="gwp-desc">
               Very low COGS. Keeps Amorist scent in the consumer’s surroundings. Passive brand recall
@@ -1723,9 +1679,9 @@ export function AmoristPage() {
             </div>
           </div>
           <div className="gwp gwp-2">
-            <div className="badge" style={{ background: '#DBEAFE', color: '#1E40AF' }}>Tier 2 • Mid-Level</div>
             <div className="gwp-name">Essential Oil Candles</div>
-            <div className="gwp-range">Cart ₹2,000–₹3,000</div>
+            <div className="badge" style={{ background: '#DBEAFE', color: '#1E40AF' }}>Tier 2 • Mid-Level</div>
+            <div className="gwp-range">Cart ₹2,000-₹3,000</div>
             <div className="gwp-gift">4-piece candle set</div>
             <div className="gwp-desc">
               Low COGS. Keeps Amorist scent in the consumer’s daily home environment. High perceived value
@@ -1737,8 +1693,8 @@ export function AmoristPage() {
             </div>
           </div>
           <div className="gwp gwp-3">
-            <div className="badge badge-purple">Tier 3 • VIP</div>
             <div className="gwp-name">Vegan Leather Atomizer</div>
+            <div className="badge badge-purple">Tier 3 • VIP</div>
             <div className="gwp-range">Cart ₹3,000+</div>
             <div className="gwp-gift">Branded decant case</div>
             <div className="gwp-desc">
@@ -1752,17 +1708,13 @@ export function AmoristPage() {
           </div>
         </div>
         <div className="hbox hbox-green mt1 x-fs-11px" >
-          Manufacturing a premium cosmetic pouch costs far less than sacrificing 20–30% of top-line revenue
+          Manufacturing a premium cosmetic pouch costs far less than sacrificing 20-30% of top-line revenue
           through discounts, resulting in immediate margin protection and expansion.
         </div>
       </div>
       <hr className="divider" />
       <div id="retention" className="section">
         <div className="sec-header">
-          <div className="sec-eyebrow">
-            <div className="sec-eyebrow-line"></div>
-            Retention &amp; LTV
-          </div>
           <h2 className="sec-title">WhatsApp + Gamified Loyalty</h2>
           <p className="sec-subtitle">
             Deploying AI-driven retention loops via India’s most ubiquitous communication channel, turning
@@ -1778,41 +1730,41 @@ export function AmoristPage() {
                 <div className="stat-lbl">Active WA users in India</div>
               </div>
               <div className="stat-card">
-                <div className="stat-val x-fs-20px" >85–90%</div>
+                <div className="stat-val x-fs-20px" >85-90%</div>
                 <div className="stat-lbl">Message open rate</div>
               </div>
               <div className="stat-card">
-                <div className="stat-val x-fs-20px" >3–4×</div>
+                <div className="stat-val x-fs-20px" >3-4×</div>
                 <div className="stat-lbl">Higher CTR vs email</div>
               </div>
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '7px' }}>
               <div className="journey-step js-onboard">
-                <div className="js-when" style={{ color: '#15803D' }}>T+1 Day • Onboarding &amp; Excitement</div>
                 <div className="js-title">Personalized welcome + micro-video</div>
+                <div className="js-when" style={{ color: '#15803D' }}>T+1 Day • Onboarding &amp; Excitement</div>
                 <div className="js-detail">
                   Unboxing Zamac bottle + optimal application guide specifically for Indian weather and skin
                 </div>
               </div>
               <div className="journey-step js-edu">
-                <div className="js-when" style={{ color: '#1E40AF' }}>T+7 Days • Value-Add &amp; Education</div>
                 <div className="js-title">Scent stacking introduction</div>
+                <div className="js-when" style={{ color: '#1E40AF' }}>T+7 Days • Value-Add &amp; Education</div>
                 <div className="js-detail">
                   AI references purchased perfume and suggests a complementary 15ml note with one-click
                   purchase link
                 </div>
               </div>
               <div className="journey-step js-sentiment">
-                <div className="js-when" style={{ color: '#1E4E9C' }}>T+14 Days • Sentiment Analysis</div>
                 <div className="js-title">Interactive quick-reply poll</div>
+                <div className="js-when" style={{ color: '#1E4E9C' }}>T+14 Days • Sentiment Analysis</div>
                 <div className="js-detail">
                   Positive → review request + referral code. Negative → instant human agent routing for
                   service recovery
                 </div>
               </div>
               <div className="journey-step js-refill">
-                <div className="js-when" style={{ color: '#92400E' }}>T+30–45 Days • Predictive Replenishment</div>
                 <div className="js-title">Consumption modelling trigger</div>
+                <div className="js-when" style={{ color: '#92400E' }}>T+30-45 Days • Predictive Replenishment</div>
                 <div className="js-detail">
                   AI predicts when bottle is nearing empty. Automated nudge with one-tap checkout for
                   immediate repurchase
@@ -1825,7 +1777,7 @@ export function AmoristPage() {
             <div style={{ position: 'relative', height: '200px', marginBottom: '1rem' }}>
               <ChannelChartChart />
             </div>
-            <div style={{ display: 'flex', gap: '16px', fontSize: '10px', color: 'var(--muted)', marginBottom: '1rem' }}>
+            <div style={{ display: 'flex', gap: '16px', fontSize: '12px', color: 'var(--muted)', marginBottom: '1rem' }}>
               <span className="x-display-flex_align-items-center_gap-5px" >
                 <span className="x-8" ></span>
                 Open Rate
@@ -1836,40 +1788,40 @@ export function AmoristPage() {
                 Click-Through Rate
               </span>
             </div>
-            <div style={{ fontSize: '11px', background: 'var(--p5)', border: '1px solid var(--border2)', borderRadius: '8px', padding: '10px 12px' }}>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '4px', fontSize: '10px', fontWeight: '600', color: 'var(--p1)', marginBottom: '4px' }}>
+            <div style={{ fontSize: '13px', background: 'var(--p5)', border: '1px solid var(--border2)', borderRadius: '8px', padding: '10px 12px' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '4px', fontSize: '12px', fontWeight: '600', color: 'var(--p1)', marginBottom: '4px' }}>
                 <span>Channel</span>
                 <span>Open</span>
                 <span>CTR</span>
                 <span>Conversion</span>
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '4px', fontSize: '10px', color: 'var(--muted)', padding: '4px 0', borderBottom: '1px solid var(--border)' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '4px', fontSize: '12px', color: 'var(--muted)', padding: '4px 0', borderBottom: '1px solid var(--border)' }}>
                 <span className="x-fw-600_c-text" >WhatsApp</span>
-                <span>85–90%</span>
-                <span>25–35%</span>
-                <span>8–12%</span>
+                <span>85-90%</span>
+                <span>25-35%</span>
+                <span>8-12%</span>
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '4px', fontSize: '10px', color: 'var(--muted)', padding: '4px 0', borderBottom: '1px solid var(--border)' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '4px', fontSize: '12px', color: 'var(--muted)', padding: '4px 0', borderBottom: '1px solid var(--border)' }}>
                 <span className="x-fw-600_c-text" >Email</span>
-                <span>18–22%</span>
-                <span>2–4%</span>
-                <span>1–3%</span>
+                <span>18-22%</span>
+                <span>2-4%</span>
+                <span>1-3%</span>
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '4px', fontSize: '10px', color: 'var(--muted)', padding: '4px 0' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '4px', fontSize: '12px', color: 'var(--muted)', padding: '4px 0' }}>
                 <span className="x-fw-600_c-text" >Paid Ads</span>
                 <span>N/A</span>
-                <span>1–2%</span>
-                <span>2–4%</span>
+                <span>1-2%</span>
+                <span>2-4%</span>
               </div>
             </div>
           </div>
         </div>
         <div className="card">
           <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '12px', marginBottom: '.75rem', flexWrap: 'wrap' }}>
-            <div className="card-title x-mbottom-0" >Gamified Loyalty — “The Amorist Inner Sanctum”</div>
+            <div className="card-title x-mbottom-0" >Gamified Loyalty: “The Amorist Inner Sanctum”</div>
             <div className="framework-tag ft-bps">📚 Behavioural Psychology: Variable Reward Theory</div>
           </div>
-          <div style={{ background: 'var(--p5)', border: '1px solid var(--border2)', borderRadius: '8px', padding: '10px 14px', marginBottom: '1rem', fontSize: '12px', lineHeight: '1.6' }}>
+          <div style={{ background: 'var(--p5)', border: '1px solid var(--border2)', borderRadius: '8px', padding: '10px 14px', marginBottom: '1rem', fontSize: '14px', lineHeight: '1.6' }}>
             <strong className="x-c-p1" >67%</strong>
             {" "}
             of Gen Z feel lonely and crave connection (McKinsey, 2023). A purpose-driven community loyalty
@@ -1889,7 +1841,7 @@ export function AmoristPage() {
           <div className="g3 x-mbottom-1rem" >
             <div className="loyalty-tier lt-explorer">
               <div className="lt-tier-name">Explorer</div>
-              <div className="lt-tier-sub">Entry • 0–2,999 pts • ₹1 = 1pt</div>
+              <div className="lt-tier-sub">Entry • 0-2,999 pts • ₹1 = 1pt</div>
               <ul className="lt-perks">
                 <li className="lt-perk">Welcome bonus points on sign-up</li>
                 <li className="lt-perk">Points on every purchase</li>
@@ -1898,7 +1850,7 @@ export function AmoristPage() {
             </div>
             <div className="loyalty-tier lt-collector">
               <div className="lt-tier-name">Collector</div>
-              <div className="lt-tier-sub">Mid • 3,000–5,000 pts • ₹1 = 1pt</div>
+              <div className="lt-tier-sub">Mid • 3,000-5,000 pts • ₹1 = 1pt</div>
               <ul className="lt-perks">
                 <li className="lt-perk">Free shipping on all orders</li>
                 <li className="lt-perk">VIP customer service line</li>
@@ -1916,7 +1868,7 @@ export function AmoristPage() {
             </div>
           </div>
           <div style={{ background: 'var(--p5)', borderRadius: '8px', overflow: 'hidden', border: '1px solid var(--border2)' }}>
-            <div style={{ background: 'var(--deep)', padding: '8px 14px', display: 'grid', gridTemplateColumns: '130px 1fr 140px 160px', fontSize: '10px', fontWeight: '600', color: 'rgba(139,163,204,0.9)', letterSpacing: '.04em', gap: '8px' }}>
+            <div style={{ background: 'var(--deep)', padding: '8px 14px', display: 'grid', gridTemplateColumns: '130px 1fr 140px 160px', fontSize: '12px', fontWeight: '600', color: 'rgba(139,163,204,0.9)', letterSpacing: '.04em', gap: '8px' }}>
               <span>MECHANIC</span>
               <span>TRIGGER</span>
               <span>REWARD</span>
@@ -1934,7 +1886,7 @@ export function AmoristPage() {
               <span className="x-c-text" >300 bonus points</span>
               <span className="x-c-muted" >Social identity + status signaling</span>
             </div>
-            <div style={{ padding: '8px 14px', display: 'grid', gridTemplateColumns: '130px 1fr 140px 160px', fontSize: '11px', gap: '8px', alignItems: 'start' }}>
+            <div style={{ padding: '8px 14px', display: 'grid', gridTemplateColumns: '130px 1fr 140px 160px', fontSize: '13px', gap: '8px', alignItems: 'start' }}>
               <span className="x-fw-600_c-p1" >Referral Unlock</span>
               <span className="x-c-muted" >Friend makes their first purchase</span>
               <span className="x-c-text" >500 pts + 10% off</span>
@@ -1946,25 +1898,20 @@ export function AmoristPage() {
       <hr className="divider" />
       <div id="channels" className="section">
         <div className="sec-header">
-          <div className="sec-eyebrow">
-            <div className="sec-eyebrow-line"></div>
-            Channel Strategy
-          </div>
           <h2 className="sec-title">Phased Channel Expansion Roadmap</h2>
           <p className="sec-subtitle">Disciplined multi-channel approach avoiding margin dilution and inter-channel conflict</p>
         </div>
         <div className="g3 x-mbottom-1-5rem" >
-          <div className="phase" style={{ borderLeftColor: 'var(--p1)' }}>
-            <div className="phase-num x-c-p1" >Phase 1</div>
+          <div className="phase">
             <div className="phase-title">D2C &amp; Marketplace Selectivity</div>
-            <div className="phase-months">Months 1–12</div>
+            <div className="phase-months">Phase 1 • Months 1-12</div>
             <div className="phase-item">
               <span className="phase-item-arrow">→</span>
               D2C Storefront as margin anchor at ~65% gross margin
             </div>
             <div className="phase-item">
               <span className="phase-item-arrow">→</span>
-              Nykaa, Amazon, Flipkart for Tier 2–3 acquisition
+              Nykaa, Amazon, Flipkart for Tier 2-3 acquisition
             </div>
             <div className="phase-item">
               <span className="phase-item-arrow">→</span>
@@ -1974,10 +1921,9 @@ export function AmoristPage() {
               <span className="badge badge-purple">Primary focus</span>
             </div>
           </div>
-          <div className="phase" style={{ borderLeftColor: 'var(--p2)' }}>
-            <div className="phase-num" style={{ color: 'var(--p2)' }}>Phase 2</div>
+          <div className="phase">
             <div className="phase-title">Q-Commerce Integration</div>
-            <div className="phase-months">Months 13–24</div>
+            <div className="phase-months">Phase 2 • Months 13-24</div>
             <div className="phase-item">
               <span className="phase-item-arrow">→</span>
               Blinkit, Zepto, Swiggy Instamart for impulse &amp; gifting
@@ -1988,23 +1934,22 @@ export function AmoristPage() {
             </div>
             <div className="phase-item">
               <span className="phase-item-arrow">→</span>
-              Delhi-NCR, Mumbai, Bengaluru — first 3 metros
+              Delhi-NCR, Mumbai, Bengaluru: first 3 metros
             </div>
             <div className="x-mtop-75rem" >
-              <span className="badge" style={{ background: '#E8EEF9', color: '#6D28D9' }}>10–25% urban revenue</span>
+              <span className="badge" style={{ background: '#E8EEF9', color: '#6D28D9' }}>10-25% urban revenue</span>
             </div>
           </div>
-          <div className="phase" style={{ borderLeftColor: 'var(--p3)' }}>
-            <div className="phase-num" style={{ color: 'var(--p3)' }}>Phase 3</div>
+          <div className="phase">
             <div className="phase-title">Offline Phygital Discovery</div>
-            <div className="phase-months">Months 25–36</div>
+            <div className="phase-months">Phase 3 • Months 25-36</div>
             <div className="phase-item">
               <span className="phase-item-arrow">→</span>
               DLF Mall of India, Phoenix Marketcity, Select Citywalk
             </div>
             <div className="phase-item">
               <span className="phase-item-arrow">→</span>
-              ₹5–10L setup CAPEX vs traditional store costs
+              ₹5-10L setup CAPEX vs traditional store costs
             </div>
             <div className="phase-item">
               <span className="phase-item-arrow">→</span>
@@ -2026,21 +1971,21 @@ export function AmoristPage() {
                 <div className="x-display-flex_align-items-center_gap-10px" >
                   <div style={{ width: '12px', height: '12px', background: '#1E4E9C', borderRadius: '2px', flexShrink: '0' }}></div>
                   <div>
-                    <div className="x-fs-13px_fw-600" >D2C Direct — 50%</div>
+                    <div className="x-fs-13px_fw-600" >D2C Direct: 50%</div>
                     <div className="x-fs-11px_c-muted" >Highest margin • full loyalty data • GWP tiers</div>
                   </div>
                 </div>
                 <div className="x-display-flex_align-items-center_gap-10px" >
                   <div style={{ width: '12px', height: '12px', background: '#C4521F', borderRadius: '2px', flexShrink: '0' }}></div>
                   <div>
-                    <div className="x-fs-13px_fw-600" >Marketplace / Q-Commerce — 30%</div>
-                    <div className="x-fs-11px_c-muted" >Acquisition funnel • Tier 2–3 reach • impulse gifting</div>
+                    <div className="x-fs-13px_fw-600" >Marketplace / Q-Commerce: 30%</div>
+                    <div className="x-fs-11px_c-muted" >Acquisition funnel • Tier 2-3 reach • impulse gifting</div>
                   </div>
                 </div>
                 <div className="x-display-flex_align-items-center_gap-10px" >
                   <div style={{ width: '12px', height: '12px', background: '#14958A', borderRadius: '2px', flexShrink: '0' }}></div>
                   <div>
-                    <div className="x-fs-13px_fw-600" >Offline Retail — 20%</div>
+                    <div className="x-fs-13px_fw-600" >Offline Retail: 20%</div>
                     <div className="x-fs-11px_c-muted" >Premium kiosks • sensory trial • trust signal</div>
                   </div>
                 </div>
@@ -2057,7 +2002,7 @@ export function AmoristPage() {
               <div className="x-p10px_bg-p5_b-radius-8px" >
                 <div className="x-fs-11px_fw-700_c-p1" >Marketplace Role</div>
                 <div className="x-fs-11px_c-muted_mtop-2px" >
-                  Top-of-funnel acquisition • Tier 2–3 geographic reach • Trust-based conversion •
+                  Top-of-funnel acquisition • Tier 2-3 geographic reach • Trust-based conversion •
                   Differentiated catalog (no exclusive bundles)
                 </div>
               </div>
@@ -2071,7 +2016,7 @@ export function AmoristPage() {
               <div className="x-p10px_bg-p5_b-radius-8px" >
                 <div className="x-fs-11px_fw-700_c-p1" >Kiosk Strategy</div>
                 <div className="x-fs-11px_c-muted_mtop-2px" >
-                  80–150 sq.ft. • ₹40K–2.5L monthly rent • Highest conversion channel • Bridge to digital
+                  80-150 sq.ft. • ₹40K-2.5L monthly rent • Highest conversion channel • Bridge to digital
                   loyalty via QR
                 </div>
               </div>
@@ -2082,10 +2027,6 @@ export function AmoristPage() {
       <hr className="divider" />
       <div id="financials" className="section">
         <div className="sec-header">
-          <div className="sec-eyebrow">
-            <div className="sec-eyebrow-line"></div>
-            Financial Projections
-          </div>
           <h2 className="sec-title">Current State vs. Year 3 Target</h2>
           <p className="sec-subtitle">Systemic transformation from structural vulnerability to robust profitability</p>
         </div>
@@ -2138,9 +2079,9 @@ export function AmoristPage() {
                 <td className="fin-driver">Multi-year refill + scent wardrobe journey</td>
               </tr>
               <tr>
-                <td className="fin-metric" style={{ color: 'var(--dark)', fontSize: '13px' }}>LTV:CAC Ratio</td>
-                <td className="fin-current" style={{ fontSize: '16px', fontWeight: '700' }}>1.49:1</td>
-                <td className="fin-target" style={{ fontSize: '16px' }}>3.85:1</td>
+                <td className="fin-metric" style={{ color: 'var(--dark)', fontSize: '15px' }}>LTV:CAC Ratio</td>
+                <td className="fin-current" style={{ fontSize: '18px', fontWeight: '700' }}>1.49:1</td>
+                <td className="fin-target" style={{ fontSize: '18px' }}>3.85:1</td>
                 <td className="fin-driver">Compounding retention + efficient acquisition</td>
               </tr>
             </tbody>
@@ -2149,7 +2090,7 @@ export function AmoristPage() {
         </div>
         <div className="g2">
           <div className="card">
-            <div className="card-title">Key Financial Metrics — Current vs. Year 3</div>
+            <div className="card-title">Key Financial Metrics: Current vs. Year 3</div>
             <div style={{ position: 'relative', height: '250px' }}>
               <FinChartChart />
             </div>
@@ -2205,10 +2146,6 @@ export function AmoristPage() {
       <hr className="divider" />
       <div id="gtm" className="section">
         <div className="sec-header">
-          <div className="sec-eyebrow">
-            <div className="sec-eyebrow-line"></div>
-            Go-To-Market Strategy
-          </div>
           <h2 className="sec-title">Phased Activation Roadmap</h2>
           <p className="sec-subtitle">
             Experiential + digital activation, transitioning from online-only to omnichannel brand over 36
@@ -2217,8 +2154,8 @@ export function AmoristPage() {
         </div>
         <div className="g2 x-mbottom-1-5rem" >
           <div className="card">
-            <div className="badge badge-purple x-mbottom-75rem" >Pillar 1 • Experiential Activation</div>
             <div className="x-fs-15px_fw-700_mbottom-75rem" >Aura Music Festival Activation</div>
+            <div className="badge badge-purple x-mbottom-75rem" >Pillar 1 • Experiential Activation</div>
             <div className="x-13" >
               <div className="x-display-flex_gap-8px" >
                 <span className="x-c-p1_flex-shrink-0" >♫</span>
@@ -2233,14 +2170,14 @@ export function AmoristPage() {
             <div className="x-b-top-1px-solid-b_mtop-75rem_ptop-75rem" >
               <div className="x-fs-12px_fw-600_c-text_mbottom-4rem" >Tiered GWP at Events</div>
               <div className="x-fs-11px_c-muted_line-height-1-6" >
-                ₹1,000–2,000: Refresh Wipes • ₹2,000–3,000: Essential Oil Candles • ₹3,000+: Vegan Leather
+                ₹1,000-2,000: Refresh Wipes • ₹2,000-3,000: Essential Oil Candles • ₹3,000+: Vegan Leather
                 Atomiser Case
               </div>
             </div>
           </div>
           <div className="card">
-            <div className="badge badge-purple x-mbottom-75rem" >Pillar 2 • Digital &amp; Content</div>
             <div className="x-fs-15px_fw-700_mbottom-75rem" >4-Part Mini-Documentary Series</div>
+            <div className="badge badge-purple x-mbottom-75rem" >Pillar 2 • Digital &amp; Content</div>
             <div className="x-13" >
               <div className="x-display-flex_gap-8px" >
                 <span className="x-c-p1_flex-shrink-0" >▶</span>
@@ -2249,7 +2186,7 @@ export function AmoristPage() {
               </div>
               <div className="x-display-flex_gap-8px" >
                 <span className="x-c-p1_flex-shrink-0" >◆</span>
-                Distribution: YouTube + Facebook + Instagram. WhatsApp lifecycle automation at 85–90% open
+                Distribution: YouTube + Facebook + Instagram. WhatsApp lifecycle automation at 85-90% open
                 rate.
               </div>
             </div>
@@ -2258,7 +2195,7 @@ export function AmoristPage() {
               <div className="x-fs-11px_c-muted_line-height-1-6" >
                 <strong>Metro Scent Pods:</strong>
                 {" "}
-                Branded aroma-diffusion pods at Delhi/Mumbai stations. ₹2–3/spray via QR. 4M daily commuters
+                Branded aroma-diffusion pods at Delhi/Mumbai stations. ₹2-3/spray via QR. 4M daily commuters
                 as trial prospects.
                 <br />
                 <strong>Brand Ambassador × Character Edition:</strong>
@@ -2269,61 +2206,56 @@ export function AmoristPage() {
           </div>
         </div>
         <div className="card">
-          <div className="card-title">Milestone Timeline — 36-Month North Star Progression</div>
+          <div className="card-title">Milestone Timeline: 36-Month North Star Progression</div>
           <div className="tl mt1">
             <div className="tl-item">
-              <div className="tl-dot"></div>
-              <div>
-                <div className="tl-when">Month 6</div>
-                <div className="tl-what">CM2 turns positive for the first time</div>
-                <div className="tl-detail">
-                  Contribution Margin 2 goes positive. The business stops burning cash on every first order.
-                  Discount death spiral officially broken.
+              <div className="tl-rail"><div className="tl-dot"></div></div>
+              <div className="tl-body">
+                <div className="tl-head">
+                  <span className="tl-when">Month 6</span>
+                  <span className="tl-what">CM2 turns positive for the first time</span>
                 </div>
+                <div className="tl-detail">Contribution Margin 2 goes positive. The business stops burning cash on every first order. Discount death spiral officially broken.</div>
               </div>
             </div>
             <div className="tl-item">
-              <div className="tl-dot"></div>
-              <div>
-                <div className="tl-when">Month 12</div>
-                <div className="tl-what">AOV crosses ₹1,500 • First kiosk location selected</div>
-                <div className="tl-detail">
-                  Average order value milestone achieved. First premium mall kiosk location finalized and
-                  lease signed for Phase 3 expansion.
+              <div className="tl-rail"><div className="tl-dot"></div></div>
+              <div className="tl-body">
+                <div className="tl-head">
+                  <span className="tl-when">Month 12</span>
+                  <span className="tl-what">AOV crosses ₹1,500 • First kiosk location selected</span>
                 </div>
+                <div className="tl-detail">Average order value milestone achieved. First premium mall kiosk location finalized and lease signed for Phase 3 expansion.</div>
               </div>
             </div>
             <div className="tl-item">
-              <div className="tl-dot"></div>
-              <div>
-                <div className="tl-when">Month 18</div>
-                <div className="tl-what">RPR crosses 30% • New loyalty perks live</div>
-                <div className="tl-detail">
-                  Repeat purchase rate crosses 30%. Collector and Curator tier perks fully launched. Inner
-                  Sanctum active and growing.
+              <div className="tl-rail"><div className="tl-dot"></div></div>
+              <div className="tl-body">
+                <div className="tl-head">
+                  <span className="tl-when">Month 18</span>
+                  <span className="tl-what">RPR crosses 30% • New loyalty perks live</span>
                 </div>
+                <div className="tl-detail">Repeat purchase rate crosses 30%. Collector and Curator tier perks fully launched. Inner Sanctum active and growing.</div>
               </div>
             </div>
             <div className="tl-item">
-              <div className="tl-dot"></div>
-              <div>
-                <div className="tl-when">Month 24</div>
-                <div className="tl-what">LTV:CAC crosses 2:1 • First kiosk open • Q-commerce live</div>
-                <div className="tl-detail">
-                  First physical retail kiosk operational in premium mall. Q-commerce channels fully
-                  activated across Delhi-NCR, Mumbai, Bengaluru.
+              <div className="tl-rail"><div className="tl-dot"></div></div>
+              <div className="tl-body">
+                <div className="tl-head">
+                  <span className="tl-when">Month 24</span>
+                  <span className="tl-what">LTV:CAC crosses 2:1 • First kiosk open • Q-commerce live</span>
                 </div>
+                <div className="tl-detail">First physical retail kiosk operational in premium mall. Q-commerce channels fully activated across Delhi-NCR, Mumbai, Bengaluru.</div>
               </div>
             </div>
-            <div className="tl-item x-mbottom-0" >
-              <div className="tl-dot tl-dot-final"></div>
-              <div>
-                <div className="tl-when" style={{ color: 'var(--green)' }}>Month 36</div>
-                <div className="tl-what">LTV:CAC = 3.5:1 • Net profitable • 4+ kiosks live</div>
-                <div className="tl-detail">
-                  ₹4,500+ LTV achieved. 4+ kiosks nationwide. Net profitable business. International
-                  licensing actively explored.
+            <div className="tl-item tl-final">
+              <div className="tl-rail"><div className="tl-dot"></div></div>
+              <div className="tl-body">
+                <div className="tl-head">
+                  <span className="tl-when">Month 36</span>
+                  <span className="tl-what">LTV:CAC = 3.5:1 • Net profitable • 4+ kiosks live</span>
                 </div>
+                <div className="tl-detail">₹4,500+ LTV achieved. 4+ kiosks nationwide. Net profitable business. International licensing actively explored.</div>
               </div>
             </div>
           </div>
@@ -2332,10 +2264,6 @@ export function AmoristPage() {
       <hr className="divider" />
       <div id="risks" className="section">
         <div className="sec-header">
-          <div className="sec-eyebrow">
-            <div className="sec-eyebrow-line"></div>
-            Risk &amp; Mitigation
-          </div>
           <h2 className="sec-title">Navigating the Pivot</h2>
           <p className="sec-subtitle">
             Safeguarding brand equity and retention during the transition to a value-led model through
@@ -2350,7 +2278,6 @@ export function AmoristPage() {
           </div>
           <div className="risk-panel-body">
             <div className="rpb-risk">
-              <div className="risk-num">Risk 01</div>
               <div className="risk-heading">High Entry Price Barrier</div>
               <div className="risk-detail">
                 Transitioning from an accessible ₹249 standalone 15ml to an ₹899 Discovery Set creates a
@@ -2361,7 +2288,6 @@ export function AmoristPage() {
             </div>
             <div className="rpb-mid">→</div>
             <div className="rpb-mit">
-              <div className="risk-num">Strategy 01</div>
               <div className="risk-heading">AI Chatbot + Tier 1 GWP Code</div>
               <div className="risk-detail">
                 Drive traffic to an AI chatbot that recommends fragrance profiles based on user lifestyle.
@@ -2380,7 +2306,6 @@ export function AmoristPage() {
           </div>
           <div className="risk-panel-body">
             <div className="rpb-risk">
-              <div className="risk-num">Risk 02</div>
               <div className="risk-heading">Sales Decline from Discount Removal</div>
               <div className="risk-detail">
                 Removing perpetual 50% markdowns may alienate price-sensitive cohorts who formed the primary
@@ -2391,7 +2316,6 @@ export function AmoristPage() {
             </div>
             <div className="rpb-mid">→</div>
             <div className="rpb-mit">
-              <div className="risk-num">Strategy 02</div>
               <div className="risk-heading">Calculated Trade-Off: This is the Point</div>
               <div className="risk-detail">
                 The short-term sales decline is intentional. Eliminating the Discount Death Spiral means
@@ -2411,7 +2335,6 @@ export function AmoristPage() {
           </div>
           <div className="risk-panel-body">
             <div className="rpb-risk">
-              <div className="risk-num">Risk 03</div>
               <div className="risk-heading">Format Cannibalization</div>
               <div className="risk-detail">
                 Consumers may perpetually repurchase the ₹849 50ml bridge format instead of upgrading to the
@@ -2422,7 +2345,6 @@ export function AmoristPage() {
             </div>
             <div className="rpb-mid">→</div>
             <div className="rpb-mit">
-              <div className="risk-num">Strategy 03</div>
               <div className="risk-heading">Scent Collector Bonus via Inner Sanctum</div>
               <div className="risk-detail">
                 The Inner Sanctum loyalty program rewards portfolio depth. A “Scent Collector” mechanic
@@ -2435,30 +2357,6 @@ export function AmoristPage() {
           </div>
         </div>
       </div>
-      <footer>
-        <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '.75rem' }}>
-          <svg width={40} height={40} viewBox="0 0 40 40">
-            <circle cx={20} cy={20} r={18} fill="none" stroke="#4C73B3" strokeWidth={1.5}></circle>
-            {" "}
-            <path d="M20 10 Q26 15 20 20 Q14 25 20 30" stroke="#4C73B3" strokeWidth={2} fill="none" strokeLinecap="round"></path>
-          </svg>
-        </div>
-        <div className="footer-brand">Amorist Perfumes</div>
-        <div className="footer-sub">
-          <strong className="x-c-b9c8e3" >IIT Kharagpur General Championship Case Study 2026</strong>
-          {" "}
-          <span className="footer-sep">·</span>
-          {" "}
-          Meghnad Saha Hall of Residence
-          {" "}
-          <span className="footer-sep">·</span>
-          {" "}
-          3-Year Strategic Roadmap
-          <br />
-          Market Research → Problem Diagnosis → Brand Building → Portfolio → Retention → Channels →
-          Financials → GTM → Risk &amp; Mitigation
-        </div>
-      </footer>
     </ProjectPage>
   )
 }
