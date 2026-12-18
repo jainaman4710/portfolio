@@ -236,3 +236,59 @@
 .pf-page.pg-amorist .phase-num { color: #4C73B3 !important; }
 .pf-page.pg-amorist .hero-ring { display: none; }
 .pf-page.pg-amorist [style*="gap:4px"] { flex-wrap: wrap; }
+
+/* Styles that used to repeat inline in index.tsx */
+.pf-page.pg-amorist .x-c-b9c8e3 { color: #B9C8E3; }
+.pf-page.pg-amorist .x-mbottom-1-5rem { margin-bottom: 1.5rem; }
+.pf-page.pg-amorist .x-1 { display: flex; flex-direction: column; gap: 8px; font-size: 12px; }
+.pf-page.pg-amorist .x-2 { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; background: var(--p5); border-radius: 8px; }
+.pf-page.pg-amorist .x-3 { width: 6px; height: 6px; border-radius: 50%; background: var(--p1); margin-top: 5px; flex-shrink: 0; }
+.pf-page.pg-amorist .x-c-text { color: var(--text); }
+.pf-page.pg-amorist .x-4 { padding: 8px 12px; background: #FFF5F5; border-radius: 8px; border-left: 3px solid #B3382C; }
+.pf-page.pg-amorist .x-fw-600_c-dc2626 { font-weight: 600; color: #DC2626; }
+.pf-page.pg-amorist .x-c-muted { color: var(--muted); }
+.pf-page.pg-amorist .x-5 { padding: 12px 14px; border-radius: 10px; background: var(--p5); border: 1px solid var(--border2); }
+.pf-page.pg-amorist .x-6 { font-size: 10px; font-weight: 700; color: var(--p1); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 4px; }
+.pf-page.pg-amorist .x-fs-11px_c-muted_line-height-1-5 { font-size: 11px; color: var(--muted); line-height: 1.5; }
+.pf-page.pg-amorist .x-7 { display: flex; gap: 16px; margin-top: 8px; font-size: 10px; color: var(--muted); }
+.pf-page.pg-amorist .x-display-flex_align-items-center_gap-5px { display: flex; align-items: center; gap: 5px; }
+.pf-page.pg-amorist .x-8 { width: 10px; height: 10px; background: #1E4E9C; border-radius: 2px; display: inline-block; }
+.pf-page.pg-amorist .x-9 { width: 10px; height: 10px; background: #8A90A0; border-radius: 2px; display: inline-block; }
+.pf-page.pg-amorist .x-display-flex_flex-direction-column_gap-8px { display: flex; flex-direction: column; gap: 8px; }
+.pf-page.pg-amorist .x-b-left-c-4c73b3 { border-left-color: #4C73B3; }
+.pf-page.pg-amorist .x-bg-4c73b3 { background: #4C73B3; }
+.pf-page.pg-amorist .x-10 { padding: 10px 12px; background: #FFF5F5; border-radius: 8px; border-left: 3px solid #B3382C; }
+.pf-page.pg-amorist .x-fs-12px_fw-700_c-dc2626 { font-size: 12px; font-weight: 700; color: #DC2626; }
+.pf-page.pg-amorist .x-fs-11px_c-muted_mtop-2px_line-height-1-5 { font-size: 11px; color: var(--muted); margin-top: 2px; line-height: 1.5; }
+.pf-page.pg-amorist .x-mbottom-6rem { margin-bottom: .6rem; }
+.pf-page.pg-amorist .x-fs-15px_fw-700_mbottom-5rem { font-size: 15px; font-weight: 700; margin-bottom: .5rem; }
+.pf-page.pg-amorist .x-11 { font-size: 12px; color: var(--muted); line-height: 1.6; margin-bottom: .75rem; }
+.pf-page.pg-amorist .x-fs-11px { font-size: 11px; }
+.pf-page.pg-amorist .x-c-p1 { color: var(--p1); }
+.pf-page.pg-amorist .x-fs-11px_c-muted { font-size: 11px; color: var(--muted); }
+.pf-page.pg-amorist .x-overflow-x-auto { overflow-x: auto; }
+.pf-page.pg-amorist .x-fs-10px_c-muted { font-size: 10px; color: var(--muted); }
+.pf-page.pg-amorist .x-display-flex_align-items-center_gap-12px { display: flex; align-items: center; gap: 12px; }
+.pf-page.pg-amorist .x-flex-shrink-0 { flex-shrink: 0; }
+.pf-page.pg-amorist .x-text-align-center { text-align: center; }
+.pf-page.pg-amorist .x-fs-10px_fw-600_c-muted_mtop-4px { font-size: 10px; font-weight: 600; color: var(--muted); margin-top: 4px; }
+.pf-page.pg-amorist .x-mbottom-1rem { margin-bottom: 1rem; }
+.pf-page.pg-amorist .x-fs-20px { font-size: 20px; }
+.pf-page.pg-amorist .x-fw-600_c-text { font-weight: 600; color: var(--text); }
+.pf-page.pg-amorist .x-mbottom-0 { margin-bottom: 0; }
+.pf-page.pg-amorist .x-12 { padding: 8px 14px; display: grid; grid-template-columns: 130px 1fr 140px 160px; font-size: 11px; gap: 8px; border-bottom: 1px solid var(--border); align-items: start; }
+.pf-page.pg-amorist .x-fw-600_c-p1 { font-weight: 600; color: var(--p1); }
+.pf-page.pg-amorist .x-mtop-75rem { margin-top: .75rem; }
+.pf-page.pg-amorist .x-display-flex_align-items-center_gap-10px { display: flex; align-items: center; gap: 10px; }
+.pf-page.pg-amorist .x-fs-13px_fw-600 { font-size: 13px; font-weight: 600; }
+.pf-page.pg-amorist .x-p10px_bg-p5_b-radius-8px { padding: 10px; background: var(--p5); border-radius: 8px; }
+.pf-page.pg-amorist .x-fs-11px_fw-700_c-p1 { font-size: 11px; font-weight: 700; color: var(--p1); }
+.pf-page.pg-amorist .x-fs-11px_c-muted_mtop-2px { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.pf-page.pg-amorist .x-mbottom-75rem { margin-bottom: .75rem; }
+.pf-page.pg-amorist .x-fs-15px_fw-700_mbottom-75rem { font-size: 15px; font-weight: 700; margin-bottom: .75rem; }
+.pf-page.pg-amorist .x-13 { display: flex; flex-direction: column; gap: 7px; font-size: 12px; color: var(--muted); }
+.pf-page.pg-amorist .x-display-flex_gap-8px { display: flex; gap: 8px; }
+.pf-page.pg-amorist .x-c-p1_flex-shrink-0 { color: var(--p1); flex-shrink: 0; }
+.pf-page.pg-amorist .x-b-top-1px-solid-b_mtop-75rem_ptop-75rem { border-top: 1px solid var(--border); margin-top: .75rem; padding-top: .75rem; }
+.pf-page.pg-amorist .x-fs-12px_fw-600_c-text_mbottom-4rem { font-size: 12px; font-weight: 600; color: var(--text); margin-bottom: .4rem; }
+.pf-page.pg-amorist .x-fs-11px_c-muted_line-height-1-6 { font-size: 11px; color: var(--muted); line-height: 1.6; }

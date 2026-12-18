@@ -47,7 +47,7 @@ export function LinguaflyPage() {
             <circle cx={150} cy={750} r={180} fill="none" stroke="#2E7D4F" strokeWidth=".8" opacity=".12"></circle>
           </svg>
         </div>
-        <div style={{ position: 'relative', zIndex: '1' }}>
+        <div className="x-position-relative_z-index-1" >
           <div className="hero-eyebrow"></div>
           <div style={{ marginBottom: '2rem' }}>
             <svg viewBox="0 0 280 64" fill="none" style={{ height: '52px', width: 'auto' }}>
@@ -79,7 +79,7 @@ export function LinguaflyPage() {
             <a href="#roadmap" className="btn-g">Jump to Roadmap</a>
           </div>
         </div>
-        <div style={{ position: 'relative', zIndex: '1' }}>
+        <div className="x-position-relative_z-index-1" >
           <div className="hsc reveal rd1">
             <div className="hsc-hd">At a Glance</div>
             <div className="hsc-bd">
@@ -88,7 +88,7 @@ export function LinguaflyPage() {
                   <div className="sl">Languages at launch</div>
                   <div className="ss">English and Arabic · more planned for Q4</div>
                 </div>
-                <div style={{ textAlign: 'right' }}>
+                <div className="x-text-align-right" >
                   <div className="sv ac" data-d="2">0</div>
                 </div>
               </div>
@@ -97,7 +97,7 @@ export function LinguaflyPage() {
                   <div className="sl">Competitors analyzed in depth</div>
                   <div className="ss">Duolingo, Babbel, Cake, ELSA · full BMC</div>
                 </div>
-                <div style={{ textAlign: 'right' }}>
+                <div className="x-text-align-right" >
                   <div className="sv gr" data-d="4">0</div>
                 </div>
               </div>
@@ -106,7 +106,7 @@ export function LinguaflyPage() {
                   <div className="sl">User personas researched</div>
                   <div className="ss">Outbound student · domestic upskiller</div>
                 </div>
-                <div style={{ textAlign: 'right' }}>
+                <div className="x-text-align-right" >
                   <div className="sv ac" data-d="2">0</div>
                 </div>
               </div>
@@ -115,7 +115,7 @@ export function LinguaflyPage() {
                   <div className="sl">Features planned for MVP</div>
                   <div className="ss">Across all work streams</div>
                 </div>
-                <div style={{ textAlign: 'right' }}>
+                <div className="x-text-align-right" >
                   <div className="sv" data-d="22">0</div>
                 </div>
               </div>
@@ -124,7 +124,7 @@ export function LinguaflyPage() {
                   <div className="sl">Days to MVP public launch</div>
                   <div className="ss">From project kickoff</div>
                 </div>
-                <div style={{ textAlign: 'right' }}>
+                <div className="x-text-align-right" >
                   <div className="sv" data-d="91">0</div>
                 </div>
               </div>
@@ -203,7 +203,7 @@ export function LinguaflyPage() {
             </p>
           </div>
         </div>
-        <div style={{ marginTop: '3rem' }} className="reveal rd2">
+        <div  className="reveal rd2 x-mtop-3rem">
           <div className="chart-ttl">Top Destinations for Indian Students Abroad (MEA Data, 2022)</div>
           <div className="hbl" id="bar-chart">
             <div className="hbr">
@@ -937,7 +937,7 @@ export function LinguaflyPage() {
           </div>
         </div>
         <div className="reveal" style={{ marginTop: '2.5rem' }}>
-          <div style={{ overflowX: "auto" }}>
+          <div className="x-overflow-x-auto" >
             <table className="cm">
             <thead>
               <tr>
@@ -1168,8 +1168,8 @@ export function LinguaflyPage() {
             </div>
           </div>
         </div>
-        <div style={{ marginTop: '3rem' }} className="reveal">
-          <div className="ey" style={{ marginBottom: '.9rem' }}>
+        <div  className="reveal x-mtop-3rem">
+          <div className="ey x-mbottom-9rem" >
             <span className="num"></span>
             {" "}
             Interactive Onboarding Flow
@@ -1222,7 +1222,7 @@ export function LinguaflyPage() {
                 </div>
                 <div className="flow-nav">
                   <div className="flow-breadcrumb" id="bc2"></div>
-                  <div style={{ display: 'flex', gap: '.5rem' }}>
+                  <div className="x-display-flex_gap-5rem" >
                     <button className="flow-nav-btn back" data-action="back">← Back</button>
                     <button className="flow-nav-btn next" data-action="next">Continue →</button>
                   </div>
@@ -1247,7 +1247,7 @@ export function LinguaflyPage() {
                 </div>
                 <div className="flow-nav">
                   <div></div>
-                  <div style={{ display: 'flex', gap: '.5rem' }}>
+                  <div className="x-display-flex_gap-5rem" >
                     <button className="flow-nav-btn back" data-action="back">← Back</button>
                     <button className="flow-nav-btn next" data-action="next">Continue →</button>
                   </div>
@@ -1275,7 +1275,7 @@ export function LinguaflyPage() {
                 </div>
                 <div className="flow-nav">
                   <div></div>
-                  <div style={{ display: 'flex', gap: '.5rem' }}>
+                  <div className="x-display-flex_gap-5rem" >
                     <button className="flow-nav-btn back" data-action="back">← Back</button>
                     <button className="flow-nav-btn next" data-action="next">Continue →</button>
                   </div>
@@ -1300,7 +1300,7 @@ export function LinguaflyPage() {
                 </div>
                 <div className="flow-nav">
                   <div></div>
-                  <div style={{ display: 'flex', gap: '.5rem' }}>
+                  <div className="x-display-flex_gap-5rem" >
                     <button className="flow-nav-btn back" data-action="back">← Back</button>
                     <button className="flow-nav-btn next" data-action="next">Continue →</button>
                   </div>
@@ -1324,7 +1324,7 @@ export function LinguaflyPage() {
                 </div>
                 <div className="flow-nav">
                   <div></div>
-                  <div style={{ display: 'flex', gap: '.5rem' }}>
+                  <div className="x-display-flex_gap-5rem" >
                     <button className="flow-nav-btn back" data-action="back">← Back</button>
                     <button className="flow-nav-btn next" data-action="next">Continue →</button>
                   </div>
@@ -1351,7 +1351,7 @@ export function LinguaflyPage() {
                 </div>
                 <div className="flow-nav">
                   <div></div>
-                  <div style={{ display: 'flex', gap: '.5rem' }}>
+                  <div className="x-display-flex_gap-5rem" >
                     <button className="flow-nav-btn back" data-action="back">← Back</button>
                     <button className="flow-nav-btn next" data-action="finish">Start Learning →</button>
                   </div>
@@ -1391,7 +1391,7 @@ export function LinguaflyPage() {
           Features were ideated from user research, competitor gap analysis, and original thinking.
           Prioritized using Kano model, MoSCoW framework, and RICE scoring for the must-have set.
         </p>
-        <div className="ey" style={{ marginBottom: '.9rem' }}>
+        <div className="ey x-mbottom-9rem" >
           <span className="num"></span>
           {" "}
           Original Features · Beyond Competitor Consolidation
@@ -1452,7 +1452,7 @@ export function LinguaflyPage() {
             </p>
           </div>
         </div>
-        <div className="ey" style={{ marginBottom: '.9rem' }}>
+        <div className="ey x-mbottom-9rem" >
           <span className="num"></span>
           {" "}
           MoSCoW Prioritization
@@ -1517,7 +1517,7 @@ export function LinguaflyPage() {
             </div>
           </div>
         </div>
-        <div className="ey" style={{ marginBottom: '.9rem' }}>
+        <div className="ey x-mbottom-9rem" >
           <span className="num"></span>
           {" "}
           RICE Prioritization of Must-Have Features
@@ -1527,7 +1527,7 @@ export function LinguaflyPage() {
           Impact is user value (1–3), Confidence is certainty % (0–100), Effort is person-weeks.
         </p>
         <div className="rice-table-wrap reveal">
-          <div style={{ overflowX: "auto" }}>
+          <div className="x-overflow-x-auto" >
             <table className="rice-table">
             <thead>
               <tr>
@@ -1549,7 +1549,7 @@ export function LinguaflyPage() {
                 <td className="ct3">95%</td>
                 <td className="ct3">3</td>
                 <td className="ct3">
-                  <span className="rice-score" style={{ color: 'var(--accent2)' }}>95.0</span>
+                  <span className="rice-score x-c-accent2" >95.0</span>
                   <div className="rice-bar">
                     <div className="rice-bar-fill" style={{ width: '100%' }}></div>
                   </div>
@@ -1557,7 +1557,7 @@ export function LinguaflyPage() {
                 <td className="ct3">
                   <span className="rice-badge p1">P1</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Core product · every user touches this daily; lowest effort, highest certainty</td>
+                <td className="x-fs-76rem_c-muted" >Core product · every user touches this daily; lowest effort, highest certainty</td>
               </tr>
               <tr>
                 <td className="feat">Customisation + Level Test</td>
@@ -1566,7 +1566,7 @@ export function LinguaflyPage() {
                 <td className="ct3">90%</td>
                 <td className="ct3">4</td>
                 <td className="ct3">
-                  <span className="rice-score" style={{ color: 'var(--accent2)' }}>67.5</span>
+                  <span className="rice-score x-c-accent2" >67.5</span>
                   <div className="rice-bar">
                     <div className="rice-bar-fill" style={{ width: '71%' }}></div>
                   </div>
@@ -1574,7 +1574,7 @@ export function LinguaflyPage() {
                 <td className="ct3">
                   <span className="rice-badge p1">P1</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Directly addresses pain point #2 (wrong starting point); affects 100% of new users</td>
+                <td className="x-fs-76rem_c-muted" >Directly addresses pain point #2 (wrong starting point); affects 100% of new users</td>
               </tr>
               <tr>
                 <td className="feat">Learning Progress Bar</td>
@@ -1583,7 +1583,7 @@ export function LinguaflyPage() {
                 <td className="ct3">90%</td>
                 <td className="ct3">2</td>
                 <td className="ct3">
-                  <span className="rice-score" style={{ color: 'var(--accent2)' }}>90.0</span>
+                  <span className="rice-score x-c-accent2" >90.0</span>
                   <div className="rice-bar">
                     <div className="rice-bar-fill" style={{ width: '95%' }}></div>
                   </div>
@@ -1591,7 +1591,7 @@ export function LinguaflyPage() {
                 <td className="ct3">
                   <span className="rice-badge p1">P1</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Directly solves milestone transparency gap; low effort, high reach</td>
+                <td className="x-fs-76rem_c-muted" >Directly solves milestone transparency gap; low effort, high reach</td>
               </tr>
               <tr>
                 <td className="feat">Streak System</td>
@@ -1600,7 +1600,7 @@ export function LinguaflyPage() {
                 <td className="ct3">85%</td>
                 <td className="ct3">2</td>
                 <td className="ct3">
-                  <span className="rice-score" style={{ color: 'var(--accent3)' }}>76.5</span>
+                  <span className="rice-score x-c-accent3" >76.5</span>
                   <div className="rice-bar">
                     <div className="rice-bar-fill" style={{ width: '80%' }}></div>
                   </div>
@@ -1608,7 +1608,7 @@ export function LinguaflyPage() {
                 <td className="ct3">
                   <span className="rice-badge p1">P1</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Proven retention mechanic across all language apps; validated by competitor success</td>
+                <td className="x-fs-76rem_c-muted" >Proven retention mechanic across all language apps; validated by competitor success</td>
               </tr>
               <tr>
                 <td className="feat">Daily Missions</td>
@@ -1617,7 +1617,7 @@ export function LinguaflyPage() {
                 <td className="ct3">85%</td>
                 <td className="ct3">3</td>
                 <td className="ct3">
-                  <span className="rice-score" style={{ color: 'var(--accent3)' }}>51.0</span>
+                  <span className="rice-score x-c-accent3" >51.0</span>
                   <div className="rice-bar">
                     <div className="rice-bar-fill" style={{ width: '54%' }}></div>
                   </div>
@@ -1625,7 +1625,7 @@ export function LinguaflyPage() {
                 <td className="ct3">
                   <span className="rice-badge p2">P2</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Drives daily habit; slightly higher effort due to mission logic variation per user level</td>
+                <td className="x-fs-76rem_c-muted" >Drives daily habit; slightly higher effort due to mission logic variation per user level</td>
               </tr>
               <tr>
                 <td className="feat">Profile and Stat System</td>
@@ -1634,7 +1634,7 @@ export function LinguaflyPage() {
                 <td className="ct3">80%</td>
                 <td className="ct3">3</td>
                 <td className="ct3">
-                  <span className="rice-score" style={{ color: 'var(--accent3)' }}>42.7</span>
+                  <span className="rice-score x-c-accent3" >42.7</span>
                   <div className="rice-bar">
                     <div className="rice-bar-fill" style={{ width: '45%' }}></div>
                   </div>
@@ -1642,7 +1642,7 @@ export function LinguaflyPage() {
                 <td className="ct3">
                   <span className="rice-badge p2">P2</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Supports personalization and gamification; backend complexity adds to effort</td>
+                <td className="x-fs-76rem_c-muted" >Supports personalization and gamification; backend complexity adds to effort</td>
               </tr>
               <tr>
                 <td className="feat">Basic Notifications</td>
@@ -1651,7 +1651,7 @@ export function LinguaflyPage() {
                 <td className="ct3">75%</td>
                 <td className="ct3">2</td>
                 <td className="ct3">
-                  <span className="rice-score" style={{ color: 'var(--accent3)' }}>60.0</span>
+                  <span className="rice-score x-c-accent3" >60.0</span>
                   <div className="rice-bar">
                     <div className="rice-bar-fill" style={{ width: '63%' }}></div>
                   </div>
@@ -1659,7 +1659,7 @@ export function LinguaflyPage() {
                 <td className="ct3">
                   <span className="rice-badge p2">P2</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Low effort implementation; confidence slightly lower due to timing sensitivity pain point</td>
+                <td className="x-fs-76rem_c-muted" >Low effort implementation; confidence slightly lower due to timing sensitivity pain point</td>
               </tr>
             </tbody>
             </table>
@@ -1675,13 +1675,13 @@ export function LinguaflyPage() {
             established.
           </p>
         </div>
-        <div className="ey" style={{ marginBottom: '1.1rem' }}>
+        <div className="ey x-mbottom-1-1rem" >
           <span className="num"></span>
           {" "}
           MVP Free vs Post-MVP Premium
         </div>
         <div className="fp-wrap reveal">
-          <div style={{ overflowX: "auto" }}>
+          <div className="x-overflow-x-auto" >
             <table className="fp-t">
             <thead>
               <tr>
@@ -1703,7 +1703,7 @@ export function LinguaflyPage() {
                   <span className="yes">✓</span>
                   <span className="pn2">+ Skill analytics</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Premium adds skill-level breakdown</td>
+                <td className="x-fs-76rem_c-muted" >Premium adds skill-level breakdown</td>
               </tr>
               <tr>
                 <td className="ft">Daily Missions</td>
@@ -1713,7 +1713,7 @@ export function LinguaflyPage() {
                 <td className="ptd">
                   <span className="yes">✓</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Core · always free</td>
+                <td className="x-fs-76rem_c-muted" >Core · always free</td>
               </tr>
               <tr>
                 <td className="ft">Customisation + Level Test</td>
@@ -1723,7 +1723,7 @@ export function LinguaflyPage() {
                 <td className="ptd">
                   <span className="yes">✓</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>All users get personalised start</td>
+                <td className="x-fs-76rem_c-muted" >All users get personalised start</td>
               </tr>
               <tr>
                 <td className="ft">Small Lessons</td>
@@ -1733,7 +1733,7 @@ export function LinguaflyPage() {
                 <td className="ptd">
                   <span className="yes">✓</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Core content · always free</td>
+                <td className="x-fs-76rem_c-muted" >Core content · always free</td>
               </tr>
               <tr>
                 <td className="ft">Learning Progress Bar</td>
@@ -1744,7 +1744,7 @@ export function LinguaflyPage() {
                   <span className="yes">✓</span>
                   <span className="pn2">+ Milestone detail</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Premium shows time-anchored milestones</td>
+                <td className="x-fs-76rem_c-muted" >Premium shows time-anchored milestones</td>
               </tr>
               <tr>
                 <td className="ft">Streak System</td>
@@ -1757,7 +1757,7 @@ export function LinguaflyPage() {
                   <span className="yes">✓</span>
                   <span className="pn2">+ Streak insurance</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Premium gets extra cheat days</td>
+                <td className="x-fs-76rem_c-muted" >Premium gets extra cheat days</td>
               </tr>
               <tr>
                 <td className="ft">Basic Notifications</td>
@@ -1768,7 +1768,7 @@ export function LinguaflyPage() {
                   <span className="yes">✓</span>
                   <span className="pn2">+ AI pattern-based</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Premium learns your schedule</td>
+                <td className="x-fs-76rem_c-muted" >Premium learns your schedule</td>
               </tr>
               <tr>
                 <td className="ft">Weekly Bonus Tests</td>
@@ -1778,7 +1778,7 @@ export function LinguaflyPage() {
                 <td className="ptd">
                   <span className="yes">✓</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Post-MVP upsell driver</td>
+                <td className="x-fs-76rem_c-muted" >Post-MVP upsell driver</td>
               </tr>
               <tr>
                 <td className="ft">Monthly Ranking Test</td>
@@ -1788,7 +1788,7 @@ export function LinguaflyPage() {
                 <td className="ptd">
                   <span className="yes">✓</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Competitive leaderboard</td>
+                <td className="x-fs-76rem_c-muted" >Competitive leaderboard</td>
               </tr>
               <tr>
                 <td className="ft">Video-Based Learning</td>
@@ -1798,7 +1798,7 @@ export function LinguaflyPage() {
                 <td className="ptd">
                   <span className="yes">✓</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Richer media library</td>
+                <td className="x-fs-76rem_c-muted" >Richer media library</td>
               </tr>
               <tr>
                 <td className="ft">Downloadable Lessons</td>
@@ -1808,7 +1808,7 @@ export function LinguaflyPage() {
                 <td className="ptd">
                   <span className="yes">✓</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Offline access for travel</td>
+                <td className="x-fs-76rem_c-muted" >Offline access for travel</td>
               </tr>
               <tr>
                 <td className="ft">AI Conversation Partner</td>
@@ -1818,7 +1818,7 @@ export function LinguaflyPage() {
                 <td className="ptd">
                   <span className="yes">✓</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Key differentiator feature</td>
+                <td className="x-fs-76rem_c-muted" >Key differentiator feature</td>
               </tr>
               <tr>
                 <td className="ft">Social Leaderboards</td>
@@ -1828,7 +1828,7 @@ export function LinguaflyPage() {
                 <td className="ptd">
                   <span className="yes">✓</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Social engagement driver</td>
+                <td className="x-fs-76rem_c-muted" >Social engagement driver</td>
               </tr>
               <tr>
                 <td className="ft">Pronunciation AI</td>
@@ -1838,7 +1838,7 @@ export function LinguaflyPage() {
                 <td className="ptd">
                   <span className="yes">✓</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Speech recognition scoring</td>
+                <td className="x-fs-76rem_c-muted" >Speech recognition scoring</td>
               </tr>
               <tr>
                 <td className="ft">Certification Tests</td>
@@ -1848,7 +1848,7 @@ export function LinguaflyPage() {
                 <td className="ptd">
                   <span className="yes">✓</span>
                 </td>
-                <td style={{ fontSize: '.76rem', color: 'var(--muted)' }}>Future high-value revenue stream</td>
+                <td className="x-fs-76rem_c-muted" >Future high-value revenue stream</td>
               </tr>
             </tbody>
             </table>
@@ -1868,7 +1868,7 @@ export function LinguaflyPage() {
           the stakeholder review. The sequence and dependencies are fixed; the exact durations are
           placeholders to be validated.
         </p>
-        <div className="insight info reveal" style={{ marginBottom: '2.5rem' }}>
+        <div className="insight info reveal x-mbottom-2-5rem" >
           <h4>Note on Timeline</h4>
           <p>
             Dates in this roadmap are placeholders based on estimated effort. They will be revised during
@@ -2163,7 +2163,7 @@ export function LinguaflyPage() {
           <div className="dep-section-block">
             <div className="dep-group-label">Critical Path to Beta Release</div>
             <div className="dep-chain-visual">
-              <div className="dv-node critical" style={{ position: 'relative' }}>
+              <div className="dv-node critical x-position-relative" >
                 Base API
                 <div className="dv-label">Day 1</div>
               </div>
@@ -2172,7 +2172,7 @@ export function LinguaflyPage() {
                   <path d="M0 6 L14 6 M10 2 L14 6 L10 10" stroke="currentColor" strokeWidth={1.5} fill="none"></path>
                 </svg>
               </div>
-              <div className="dv-node" style={{ position: 'relative' }}>
+              <div className="dv-node x-position-relative" >
                 Base UI
                 <div className="dv-label">After API</div>
               </div>
@@ -2181,7 +2181,7 @@ export function LinguaflyPage() {
                   <path d="M0 6 L14 6 M10 2 L14 6 L10 10" stroke="currentColor" strokeWidth={1.5} fill="none"></path>
                 </svg>
               </div>
-              <div className="dv-node" style={{ position: 'relative' }}>
+              <div className="dv-node x-position-relative" >
                 English Module
                 <div className="dv-label">After Base UI</div>
               </div>
@@ -2190,7 +2190,7 @@ export function LinguaflyPage() {
                   <path d="M0 6 L14 6 M10 2 L14 6 L10 10" stroke="currentColor" strokeWidth={1.5} fill="none"></path>
                 </svg>
               </div>
-              <div className="dv-node" style={{ position: 'relative' }}>
+              <div className="dv-node x-position-relative" >
                 Arabic Module
                 <div className="dv-label">Parallel</div>
               </div>
@@ -2218,7 +2218,7 @@ export function LinguaflyPage() {
                 </svg>
               </div>
               <div className="dv-node">Base UI Implementation</div>
-              <div className="dv-arr" style={{ padding: '0 .5rem', fontSize: '.8rem', color: 'var(--accent3)' }}>+</div>
+              <div className="dv-arr x-p0-5rem_fs-8rem_c-accent3" >+</div>
               <div className="dv-node">Mascot Design</div>
               <div className="dv-arr">
                 <svg viewBox="0 0 20 12">
@@ -2238,11 +2238,11 @@ export function LinguaflyPage() {
                 </svg>
               </div>
               <div className="dv-node">Bug Fixing Sprint</div>
-              <div className="dv-arr" style={{ padding: '0 .5rem', fontSize: '.8rem', color: 'var(--accent3)' }}>+</div>
+              <div className="dv-arr x-p0-5rem_fs-8rem_c-accent3" >+</div>
               <div className="dv-node">Stat System</div>
-              <div className="dv-arr" style={{ padding: '0 .5rem', fontSize: '.8rem', color: 'var(--accent3)' }}>+</div>
+              <div className="dv-arr x-p0-5rem_fs-8rem_c-accent3" >+</div>
               <div className="dv-node">Customisation</div>
-              <div className="dv-arr" style={{ padding: '0 .5rem', fontSize: '.8rem', color: 'var(--accent3)' }}>+</div>
+              <div className="dv-arr x-p0-5rem_fs-8rem_c-accent3" >+</div>
               <div className="dv-node">Downloadable Lessons</div>
               <div className="dv-arr">
                 <svg viewBox="0 0 20 12">
@@ -2410,7 +2410,7 @@ export function LinguaflyPage() {
             </div>
           </div>
         </div>
-        <div className="ey" style={{ marginBottom: '1.1rem' }}>
+        <div className="ey x-mbottom-1-1rem" >
           <span className="num"></span>
           {" "}
           Risk Register
@@ -2502,7 +2502,7 @@ export function LinguaflyPage() {
           feedback session validates the PM&apos;s pre-existing analysis. A living document protocol ensures
           the roadmap evolves responsibly and transparently.
         </p>
-        <div className="insight warn reveal" style={{ marginBottom: '2.5rem' }}>
+        <div className="insight warn reveal x-mbottom-2-5rem" >
           <h4>PM Approach · Validation, Not Discovery</h4>
           <p>
             Coming to a stakeholder review without pre-identified risks and dependencies signals poor
@@ -2548,7 +2548,7 @@ export function LinguaflyPage() {
           </div>
         </div>
         <div style={{ marginTop: '1.5rem' }} className="reveal">
-          <div style={{ overflowX: "auto" }}>
+          <div className="x-overflow-x-auto" >
             <table className="sht">
             <thead>
               <tr>
@@ -2619,8 +2619,8 @@ export function LinguaflyPage() {
             </table>
           </div>
         </div>
-        <div style={{ marginTop: '3rem' }}>
-          <div className="ey" style={{ marginBottom: '.9rem' }}>
+        <div className="x-mtop-3rem" >
+          <div className="ey x-mbottom-9rem" >
             <span className="num"></span>
             {" "}
             Living Document Protocol

@@ -396,3 +396,18 @@
 .pf-page.pg-linguafly .reveal { opacity: 1 !important; transform: none !important; }
 .pf-page.pg-linguafly .num, .pf-page.pg-linguafly .lc-n { color: #D9BDC4; }
 .pf-page.pg-linguafly .cx, .pf-page.pg-linguafly .no { color: #8A90A0; }
+
+/* Styles that used to repeat inline in index.tsx */
+.pf-page.pg-linguafly .x-position-relative_z-index-1 { position: relative; z-index: 1; }
+.pf-page.pg-linguafly .x-text-align-right { text-align: right; }
+.pf-page.pg-linguafly .x-mtop-3rem { margin-top: 3rem; }
+.pf-page.pg-linguafly .x-overflow-x-auto { overflow-x: auto; }
+.pf-page.pg-linguafly .x-mbottom-9rem { margin-bottom: .9rem; }
+.pf-page.pg-linguafly .x-display-flex_gap-5rem { display: flex; gap: .5rem; }
+.pf-page.pg-linguafly .x-c-accent2 { color: var(--accent2); }
+.pf-page.pg-linguafly .x-fs-76rem_c-muted { font-size: .76rem; color: var(--muted); }
+.pf-page.pg-linguafly .x-c-accent3 { color: var(--accent3); }
+.pf-page.pg-linguafly .x-mbottom-1-1rem { margin-bottom: 1.1rem; }
+.pf-page.pg-linguafly .x-mbottom-2-5rem { margin-bottom: 2.5rem; }
+.pf-page.pg-linguafly .x-position-relative { position: relative; }
+.pf-page.pg-linguafly .x-p0-5rem_fs-8rem_c-accent3 { padding: 0 .5rem; font-size: .8rem; color: var(--accent3); }

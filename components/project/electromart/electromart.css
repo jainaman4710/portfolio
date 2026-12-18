@@ -165,3 +165,32 @@
 
 
 .pf-page.pg-electromart .bar-fill.bg-muted span { color: #232A3B; }
+
+/* Styles that used to repeat inline in index.tsx */
+.pf-page.pg-electromart .x-c-gold { color: var(--gold); }
+.pf-page.pg-electromart .x-c-red { color: var(--red); }
+.pf-page.pg-electromart .x-mbottom-1-4rem { margin-bottom: 1.4rem; }
+.pf-page.pg-electromart .x-fs-1-1rem { font-size: 1.1rem; }
+.pf-page.pg-electromart .x-width-100 { width: 100%; }
+.pf-page.pg-electromart .x-width-21 { width: 21%; }
+.pf-page.pg-electromart .x-width-16 { width: 16%; }
+.pf-page.pg-electromart .x-overflow-x-auto { overflow-x: auto; }
+.pf-page.pg-electromart .x-fs-78rem_c-muted_mbottom-9rem { font-size: .78rem; color: var(--muted); margin-bottom: .9rem; }
+.pf-page.pg-electromart .x-display-flex_flex-direction-column_gap-1rem { display: flex; flex-direction: column; gap: 1rem; }
+.pf-page.pg-electromart .x-1 { font-size: .74rem; color: var(--muted); margin-bottom: .9rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
+.pf-page.pg-electromart .x-width-68 { width: 68%; }
+.pf-page.pg-electromart .x-mtop-5rem { margin-top: .5rem; }
+.pf-page.pg-electromart .x-fs-72rem_c-muted { font-size: .72rem; color: var(--muted); }
+.pf-page.pg-electromart .x-width-94 { width: 94%; }
+.pf-page.pg-electromart .x-width-1 { width: 1%; }
+.pf-page.pg-electromart .x-width-54 { width: 54%; }
+.pf-page.pg-electromart .x-text-align-right { text-align: right; }
+.pf-page.pg-electromart .x-mtop-4rem { margin-top: .4rem; }
+.pf-page.pg-electromart .x-mtop-1rem { margin-top: 1rem; }
+.pf-page.pg-electromart .x-width-5 { width: 5%; }
+.pf-page.pg-electromart .x-c-cyan { color: var(--cyan); }
+.pf-page.pg-electromart .x-c-muted { color: var(--muted); }
+.pf-page.pg-electromart .x-bg-cyan { background: var(--cyan); }
+.pf-page.pg-electromart .x-bg-purple { background: var(--purple); }
+.pf-page.pg-electromart .x-bg-green { background: var(--green); }
+.pf-page.pg-electromart .x-bg-blue { background: var(--blue); }

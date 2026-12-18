@@ -24,7 +24,7 @@ export function ElectromartPage() {
           exploratory analysis of 1.65M order records, KPI architecture, Ridge Regression modelling with
           hypothesis testing, and gradient-ascent budget optimisation across 9 marketing channels. Awarded
           {" "}
-          <strong style={{ color: 'var(--gold)' }}>Gold Medal</strong>
+          <strong className="x-c-gold" >Gold Medal</strong>
           {" "}
           at IIT KGP General Championship Data Analytics 2025.
         </p>
@@ -63,7 +63,7 @@ export function ElectromartPage() {
           marketing while generating only ₹4.04B in revenue, meaning spend outpaced revenue by more than 2×.
           Only
           {" "}
-          <strong style={{ color: 'var(--red)' }}>1 of 12 months</strong>
+          <strong className="x-c-red" >1 of 12 months</strong>
           {" "}
           saw revenue exceed that month&apos;s marketing spend. The question was whether to cut the budget,
           or prove that smarter allocation of the same budget could turn this around.
@@ -77,7 +77,7 @@ export function ElectromartPage() {
               Billion Day analogues) and invest heavily in multi-channel advertising: TV, digital, SEM,
               sponsorship, affiliates, and more. Canada&apos;s e-commerce market is on track to exceed
               {" "}
-              <strong style={{ color: 'var(--gold)' }}>$130B by 2027</strong>
+              <strong className="x-c-gold" >$130B by 2027</strong>
               , making smart allocation critical.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.5rem', marginTop: '1rem' }}>
@@ -139,10 +139,10 @@ export function ElectromartPage() {
           All datasets were provided as part of the problem statement and integrated into a unified
           analytical frame covering July 2023 – June 2024. Total processed order records:
           {" "}
-          <strong style={{ color: 'var(--gold)' }}>1,648,824</strong>
+          <strong className="x-c-gold" >1,648,824</strong>
           .
         </p>
-        <div className="grid-3" style={{ marginBottom: '1.4rem' }}>
+        <div className="grid-3 x-mbottom-1-4rem" >
           <div className="card c-cyan">
             <p className="card-label">Customer Orders</p>
             <p className="card-val">1.65M</p>
@@ -169,7 +169,7 @@ export function ElectromartPage() {
           </div>
           <div className="card">
             <p className="card-label">Sale Calendar</p>
-            <p className="card-val" style={{ fontSize: '1.1rem' }}>Special Dates</p>
+            <p className="card-val x-fs-1-1rem" >Special Dates</p>
             <p className="card-sub">
               Big-ticket promotional event flags, used to engineer binary
               {" "}
@@ -184,7 +184,7 @@ export function ElectromartPage() {
           </div>
           <div className="card">
             <p className="card-label">Weather, Ontario</p>
-            <p className="card-val" style={{ fontSize: '1.1rem' }}>2023–2024</p>
+            <p className="card-val x-fs-1-1rem" >2023–2024</p>
             <p className="card-sub">
               Daily max/min/mean temperature, precipitation, snow cover. Missing values filled with 3-day
               rolling average (temporal imputation)
@@ -192,7 +192,7 @@ export function ElectromartPage() {
           </div>
           <div className="card">
             <p className="card-label">SKU + Holidays</p>
-            <p className="card-val" style={{ fontSize: '1.1rem' }}>15 holidays</p>
+            <p className="card-val x-fs-1-1rem" >15 holidays</p>
             <p className="card-sub">
               5-level product hierarchy (Super Cat → Cat → Sub-Cat → Vertical → Product). 15 Canadian
               holidays flagged, 45,449 holiday orders identified
@@ -294,7 +294,7 @@ export function ElectromartPage() {
           product-level decomposition, payment-type behaviour, weather correlations, and customer
           segmentation.
         </p>
-        <div className="grid-2" style={{ marginBottom: '1.4rem' }}>
+        <div className="grid-2 x-mbottom-1-4rem" >
           <div className="chart-wrap">
             <p className="chart-title">Monthly GMV (₹ Crore), Jul 2023 to Jun 2024</p>
             <GmvChartChart height={200} />
@@ -309,7 +309,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">DSLR</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-gold" data-w="100" style={{ width: '100%' }}>
+                  <div className="bar-fill bg-gold x-width-100" data-w="100" >
                     <span>35.4%</span>
                   </div>
                 </div>
@@ -325,7 +325,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Point &amp; Shoot</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-purple" data-w="21" style={{ width: '21%' }}>
+                  <div className="bar-fill bg-purple x-width-21" data-w="21" >
                     <span>7.3%</span>
                   </div>
                 </div>
@@ -333,7 +333,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Laptop Speaker</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-blue" data-w="16" style={{ width: '16%' }}>
+                  <div className="bar-fill bg-blue x-width-16" data-w="16" >
                     <span>5.5%</span>
                   </div>
                 </div>
@@ -341,7 +341,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Home Audio</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-green" data-w="16" style={{ width: '16%' }}>
+                  <div className="bar-fill bg-green x-width-16" data-w="16" >
                     <span>5.5%</span>
                   </div>
                 </div>
@@ -357,10 +357,10 @@ export function ElectromartPage() {
             </div>
           </div>
         </div>
-        <div className="grid-2" style={{ marginBottom: '1.4rem' }}>
+        <div className="grid-2 x-mbottom-1-4rem" >
           <div className="card">
             <p className="card-label">Category-wise Total GMV (Jul 2023–Jun 2024)</p>
-            <div style={{ overflowX: "auto" }}>
+            <div className="x-overflow-x-auto" >
               <table className="dtable" style={{ marginTop: '.6rem' }}>
                 <tbody>
                 <tr>
@@ -439,7 +439,7 @@ export function ElectromartPage() {
             </div>
           </div>
         </div>
-        <div className="grid-5" style={{ marginBottom: '1.4rem' }}>
+        <div className="grid-5 x-mbottom-1-4rem" >
           <div className="card c-gold">
             <p className="card-label">Order Fulfilment Rate</p>
             <p className="card-val">81.6%</p>
@@ -494,7 +494,7 @@ export function ElectromartPage() {
         <div className="grid-2">
           <div className="card">
             <p className="card-label">Marketing Channel Correlation with Revenue (Pearson)</p>
-            <p style={{ fontSize: '.78rem', color: 'var(--muted)', marginBottom: '.9rem' }}>
+            <p className="x-fs-78rem_c-muted_mbottom-9rem" >
               Higher correlations indicate stronger linear relationship. Sponsorship, Online Mktg, and
               Affiliates are top linear drivers; Digital shows a negative relationship.
             </p>
@@ -502,7 +502,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Total Investment</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-gold" data-w="100" style={{ width: '100%' }}>
+                  <div className="bar-fill bg-gold x-width-100" data-w="100" >
                     <span>1.00</span>
                   </div>
                 </div>
@@ -573,18 +573,18 @@ export function ElectromartPage() {
               </div>
             </div>
           </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+          <div className="x-display-flex_flex-direction-column_gap-1rem" >
             <div className="acard">
               <h3>🌡️ Weather Impact Discovery</h3>
               <p>
                 A threshold effect was identified: delivery delays spike sharply above
                 {" "}
-                <strong style={{ color: 'var(--gold)' }}>3.5°C</strong>
+                <strong className="x-c-gold" >3.5°C</strong>
                 , not during extreme cold. This counterintuitive finding reflects order volume surges in
                 warm months outpacing logistics capacity, rather than weather directly disrupting shipping.
                 <br />
                 <br />
-                <strong style={{ color: 'var(--gold)' }}>Implication:</strong>
+                <strong className="x-c-gold" >Implication:</strong>
                 {" "}
                 Pre-scale logistics before warm season. The 3.5°C threshold provides a data-driven trigger
                 for activating contingency logistics plans.
@@ -596,7 +596,7 @@ export function ElectromartPage() {
                 <li>
                   Peak sales:
                   {" "}
-                  <strong style={{ color: 'var(--gold)' }}>10am–2pm</strong>
+                  <strong className="x-c-gold" >10am–2pm</strong>
                   {" "}
                   consistent across all months
                 </li>
@@ -622,14 +622,14 @@ export function ElectromartPage() {
           Environmental Factors. Distance correlation (dCor) was used to rank importance, capturing both
           linear and non-linear dependencies with GMV.
         </p>
-        <div className="grid-2" style={{ marginBottom: '1.4rem' }}>
+        <div className="grid-2 x-mbottom-1-4rem" >
           <div>
-            <p style={{ fontSize: '.74rem', color: 'var(--muted)', marginBottom: '.9rem', fontWeight: '600', textTransform: 'uppercase', letterSpacing: '.08em' }}>KPI Importance for Revenue, Distance Correlation (dCor)</p>
+            <p className="x-1" >KPI Importance for Revenue, Distance Correlation (dCor)</p>
             <div className="bar-chart" id="kpiBars">
               <div className="bar-row">
                 <span className="bar-lbl">Total GMV</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-gold" data-w="100" style={{ width: '100%' }}></div>
+                  <div className="bar-fill bg-gold x-width-100" data-w="100" ></div>
                 </div>
               </div>
               <div className="bar-row">
@@ -665,7 +665,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Weekend Sales</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-blue" data-w="68" style={{ width: '68%' }}></div>
+                  <div className="bar-fill bg-blue x-width-68" data-w="68" ></div>
                 </div>
               </div>
               <div className="bar-row">
@@ -700,7 +700,7 @@ export function ElectromartPage() {
               </div>
             </div>
           </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+          <div className="x-display-flex_flex-direction-column_gap-1rem" >
             <div className="ibox">
               <h4>Why Distance Correlation (dCor)?</h4>
               <ul className="ilist">
@@ -719,7 +719,7 @@ export function ElectromartPage() {
                 <li>
                   Key finding:
                   {" "}
-                  <strong style={{ color: 'var(--gold)' }}>NPS emerged as a stronger revenue driver</strong>
+                  <strong className="x-c-gold" >NPS emerged as a stronger revenue driver</strong>
                   {" "}
                   than Pearson suggested, because satisfaction has compounding, lagged future revenue
                   effects that linear measures miss
@@ -758,8 +758,8 @@ export function ElectromartPage() {
         <div className="grid-3">
           <div className="card">
             <p className="card-label">Sales &amp; Revenue KPIs</p>
-            <div style={{ overflowX: "auto" }}>
-              <table className="dtable" style={{ marginTop: '.5rem' }}>
+            <div className="x-overflow-x-auto" >
+              <table className="dtable x-mtop-5rem" >
                 <tbody>
                 <tr>
                   <td>Delivery Timeliness</td>
@@ -795,8 +795,8 @@ export function ElectromartPage() {
           </div>
           <div className="card">
             <p className="card-label">Risk Indicators (KRIs)</p>
-            <div style={{ overflowX: "auto" }}>
-              <table className="dtable" style={{ marginTop: '.5rem' }}>
+            <div className="x-overflow-x-auto" >
+              <table className="dtable x-mtop-5rem" >
                 <tbody>
                 <tr>
                   <td>High Churn Risk</td>
@@ -832,8 +832,8 @@ export function ElectromartPage() {
           </div>
           <div className="card">
             <p className="card-label">Environmental &amp; Seasonal KPIs</p>
-            <div style={{ overflowX: "auto" }}>
-              <table className="dtable" style={{ marginTop: '.5rem' }}>
+            <div className="x-overflow-x-auto" >
+              <table className="dtable x-mtop-5rem" >
                 <tbody>
                 <tr>
                   <td>Weekend GMV vs Weekday</td>
@@ -878,16 +878,16 @@ export function ElectromartPage() {
           multicollinearity between highly correlated channels (SEM and Digital: r=0.97; Online and
           Affiliates: r=0.99).
         </p>
-        <div className="grid-2" style={{ marginBottom: '1.4rem' }}>
+        <div className="grid-2 x-mbottom-1-4rem" >
           <div>
             <div className="eq">
               <div className="eq-lbl">Per-Channel Revenue Model (Log-Linear)</div>
               R_i = a_i + b_i · log(S_i)
               <br />
-              <div className="eq-lbl" style={{ marginTop: '.5rem' }}>Aggregate Revenue (9 channels)</div>
+              <div className="eq-lbl x-mtop-5rem" >Aggregate Revenue (9 channels)</div>
               R_total = Σ(i=1→9) [a_i + b_i · log(S_i)]
               <br />
-              <div className="eq-lbl" style={{ marginTop: '.5rem' }}>Where</div>
+              <div className="eq-lbl x-mtop-5rem" >Where</div>
               R_i = revenue from channel i | S_i = spend on channel i
               <br />
               a_i, b_i = Ridge regression coefficients (α = 0.14)
@@ -898,31 +898,31 @@ export function ElectromartPage() {
               <br />
               Cov(w) = H⁻¹  →  σ² = diag(H⁻¹)
               <br />
-              <div className="eq-lbl" style={{ marginTop: '.5rem' }}>F-Statistic</div>
+              <div className="eq-lbl x-mtop-5rem" >F-Statistic</div>
               F = Explained Variance / Unexplained Variance
               <br />
               F_computed = 6.70 | F_critical (5%) = 19.38
             </div>
           </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+          <div className="x-display-flex_flex-direction-column_gap-1rem" >
             <div className="card c-gold">
               <p className="card-label">Model Performance, Final Ridge (α=0.14)</p>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginTop: '.5rem' }}>
                 <div>
                   <p style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.55rem', color: 'var(--gold)' }}>0.968</p>
-                  <p style={{ fontSize: '.72rem', color: 'var(--muted)' }}>R² Score</p>
+                  <p className="x-fs-72rem_c-muted" >R² Score</p>
                 </div>
                 <div>
                   <p style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.55rem', color: 'var(--cyan)' }}>₹13M</p>
-                  <p style={{ fontSize: '.72rem', color: 'var(--muted)' }}>Mean Abs. Error</p>
+                  <p className="x-fs-72rem_c-muted" >Mean Abs. Error</p>
                 </div>
                 <div>
                   <p style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.3rem', color: 'var(--purple)' }}>α=0.14</p>
-                  <p style={{ fontSize: '.72rem', color: 'var(--muted)' }}>Ridge Alpha (GridSearchCV)</p>
+                  <p className="x-fs-72rem_c-muted" >Ridge Alpha (GridSearchCV)</p>
                 </div>
                 <div>
                   <p style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '1.3rem', color: 'var(--green)' }}>3-fold CV</p>
-                  <p style={{ fontSize: '.72rem', color: 'var(--muted)' }}>Cross-validation strategy</p>
+                  <p className="x-fs-72rem_c-muted" >Cross-validation strategy</p>
                 </div>
               </div>
             </div>
@@ -932,18 +932,18 @@ export function ElectromartPage() {
                 <li>
                   SEM: t =
                   {" "}
-                  <strong style={{ color: 'var(--gold)' }}>10,080</strong>
+                  <strong className="x-c-gold" >10,080</strong>
                   , most precisely estimated coefficient
                 </li>
                 <li>
                   Content Marketing: t =
                   {" "}
-                  <strong style={{ color: 'var(--gold)' }}>9,800</strong>
+                  <strong className="x-c-gold" >9,800</strong>
                 </li>
                 <li>
                   Sponsorship: t =
                   {" "}
-                  <strong style={{ color: 'var(--gold)' }}>9,775</strong>
+                  <strong className="x-c-gold" >9,775</strong>
                 </li>
                 <li>Online Marketing: t = 8,307 | TV: t = 7,807 | Affiliates: t = 7,900</li>
                 <li>Radio: t = 4,577 | Other: t = 4,050 | Digital: t = 260 (weakest)</li>
@@ -952,10 +952,10 @@ export function ElectromartPage() {
             </div>
           </div>
         </div>
-        <div className="grid-2" style={{ marginBottom: '1.4rem' }}>
+        <div className="grid-2 x-mbottom-1-4rem" >
           <div className="card">
             <p className="card-label">Ridge Coefficients (b_i), Revenue Elasticity per Channel</p>
-            <p style={{ fontSize: '.78rem', color: 'var(--muted)', marginBottom: '.9rem' }}>
+            <p className="x-fs-78rem_c-muted_mbottom-9rem" >
               Higher coefficient = 1% increase in log-spend drives more GMV. Represents the marginal revenue
               elasticity after regularisation.
             </p>
@@ -963,7 +963,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">SEM</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-gold" data-w="100" style={{ width: '100%' }}>
+                  <div className="bar-fill bg-gold x-width-100" data-w="100" >
                     <span>101.6M</span>
                   </div>
                 </div>
@@ -971,7 +971,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Content Mktg</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-gold" data-w="94" style={{ width: '94%' }}>
+                  <div className="bar-fill bg-gold x-width-94" data-w="94" >
                     <span>96.0M</span>
                   </div>
                 </div>
@@ -979,7 +979,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Sponsorship</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-cyan" data-w="94" style={{ width: '94%' }}>
+                  <div className="bar-fill bg-cyan x-width-94" data-w="94" >
                     <span>95.6M</span>
                   </div>
                 </div>
@@ -987,7 +987,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Online Mktg</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-cyan" data-w="68" style={{ width: '68%' }}>
+                  <div className="bar-fill bg-cyan x-width-68" data-w="68" >
                     <span>69.0M</span>
                   </div>
                 </div>
@@ -1011,7 +1011,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Radio</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-muted" data-w="21" style={{ width: '21%' }}>
+                  <div className="bar-fill bg-muted x-width-21" data-w="21" >
                     <span>21.0M</span>
                   </div>
                 </div>
@@ -1019,7 +1019,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Other</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-muted" data-w="16" style={{ width: '16%' }}>
+                  <div className="bar-fill bg-muted x-width-16" data-w="16" >
                     <span>16.4M</span>
                   </div>
                 </div>
@@ -1027,14 +1027,14 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Digital</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-red" data-w="1" style={{ width: '1%' }}>
+                  <div className="bar-fill bg-red x-width-1" data-w="1" >
                     <span>~0.07M</span>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+          <div className="x-display-flex_flex-direction-column_gap-1rem" >
             <div className="ibox">
               <h4>Why Log Transformation?</h4>
               <ul className="ilist">
@@ -1065,10 +1065,10 @@ export function ElectromartPage() {
                 <li>
                   SEM and Digital correlation:
                   {" "}
-                  <strong style={{ color: 'var(--gold)' }}>r = 0.97</strong>
+                  <strong className="x-c-gold" >r = 0.97</strong>
                   ; Online and Affiliates:
                   {" "}
-                  <strong style={{ color: 'var(--gold)' }}>r = 0.99</strong>
+                  <strong className="x-c-gold" >r = 0.99</strong>
                   . This level of multicollinearity makes OLS coefficients unstable and unreliable
                 </li>
                 <li>
@@ -1124,10 +1124,10 @@ export function ElectromartPage() {
             </div>
           </div>
         </div>
-        <div className="grid-2" style={{ marginBottom: '1.4rem' }}>
+        <div className="grid-2 x-mbottom-1-4rem" >
           <div className="card">
             <p className="card-label">Optimal Budget Allocation (% of ₹8.46B total)</p>
-            <p style={{ fontSize: '.78rem', color: 'var(--muted)', marginBottom: '.9rem' }}>
+            <p className="x-fs-78rem_c-muted_mbottom-9rem" >
               Gradient ascent iteratively adjusts weights proportional to marginal revenue gain.
               High-elasticity channels (SEM, Content Mktg, Sponsorship) receive the most allocation.
             </p>
@@ -1135,7 +1135,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Content Mktg</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-gold" data-w="100" style={{ width: '100%' }}>
+                  <div className="bar-fill bg-gold x-width-100" data-w="100" >
                     <span>19.7%</span>
                   </div>
                 </div>
@@ -1175,7 +1175,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">TV</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-blue" data-w="54" style={{ width: '54%' }}>
+                  <div className="bar-fill bg-blue x-width-54" data-w="54" >
                     <span>10.7%</span>
                   </div>
                 </div>
@@ -1199,14 +1199,14 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Digital</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-red" data-w="1" style={{ width: '1%' }}>
+                  <div className="bar-fill bg-red x-width-1" data-w="1" >
                     <span>~0%</span>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+          <div className="x-display-flex_flex-direction-column_gap-1rem" >
             <div className="eq">
               <div className="eq-lbl">Optimisation Objective</div>
               Maximise: Σ(i=1→9) [a_i + b_i · log(S_i)]
@@ -1215,14 +1215,14 @@ export function ElectromartPage() {
               <br />
               S_min ≤ S_i ≤ S_max for all i
               <br />
-              <div className="eq-lbl" style={{ marginTop: '.5rem' }}>Method: Gradient Ascent (100 restarts)</div>
+              <div className="eq-lbl x-mtop-5rem" >Method: Gradient Ascent (100 restarts)</div>
               w ← w + η · ∇_w R(w), normalise Σw=1
             </div>
             <div className="ibox">
               <h4>Optimisation Design Choices</h4>
               <ul className="ilist">
                 <li>
-                  <strong style={{ color: 'var(--gold)' }}>Gradient ascent</strong>
+                  <strong className="x-c-gold" >Gradient ascent</strong>
                   {" "}
                   chosen over scipy minimize for speed and transparency, with rapid convergence well-suited
                   to marketing planning timelines
@@ -1238,7 +1238,7 @@ export function ElectromartPage() {
                 </li>
                 <li>Sensitivity analysis confirmed model robustness across ±20% budget variation scenarios</li>
                 <li>
-                  <strong style={{ color: 'var(--red)' }}>Digital receives near-zero allocation</strong>
+                  <strong className="x-c-red" >Digital receives near-zero allocation</strong>
                   , consistent with its near-zero ridge coefficient (0.07M) and negative Pearson correlation
                   with revenue (-0.55)
                 </li>
@@ -1246,12 +1246,12 @@ export function ElectromartPage() {
             </div>
           </div>
         </div>
-        <div className="card" style={{ marginBottom: '1.4rem' }}>
+        <div className="card x-mbottom-1-4rem" >
           <p className="card-label" style={{ marginBottom: '1rem' }}>Before vs. After: Channel-Level Budget Comparison</p>
           <div className="comp-row">
             <div>Channel</div>
             <div style={{ textAlign: 'center' }}>Historical Budget (₹Cr)</div>
-            <div style={{ textAlign: 'right' }}>Optimised Budget (₹Cr)</div>
+            <div className="x-text-align-right" >Optimised Budget (₹Cr)</div>
           </div>
           <div className="comp-row">
             <div className="c1">TV</div>
@@ -1334,28 +1334,28 @@ export function ElectromartPage() {
           objective combining procurement SLA efficiency and actual sales contribution percentage. Gradient
           descent converged in just
           {" "}
-          <strong style={{ color: 'var(--gold)' }}>3 iterations</strong>
+          <strong className="x-c-gold" >3 iterations</strong>
           .
         </p>
-        <div className="grid-2" style={{ marginBottom: '1.4rem' }}>
+        <div className="grid-2 x-mbottom-1-4rem" >
           <div>
             <div className="eq">
               <div className="eq-lbl">Inventory Objective Function</div>
               Maximise: Σ(i=1→14) [SLA_i × Sale%_i × Units_i]
               <br />
-              <div className="eq-lbl" style={{ marginTop: '.4rem' }}>Where:</div>
+              <div className="eq-lbl x-mtop-4rem" >Where:</div>
               SLA_i = weighted avg procurement SLA for sub-cat i
               <br />
               Sale%_i = sub-category % contribution to total GMV
               <br />
               Units_i = warehouse units allocated
               <br />
-              <div className="eq-lbl" style={{ marginTop: '.4rem' }}>Gradient Descent Update</div>
+              <div className="eq-lbl x-mtop-4rem" >Gradient Descent Update</div>
               y ← y + α · ∇f(y), α = 0.001
               <br />
               Converged in 3 iterations | Optimal value: ₹5.70B
             </div>
-            <div className="ibox" style={{ marginTop: '1rem' }}>
+            <div className="ibox x-mtop-1rem" >
               <h4>Design Rationale</h4>
               <ul className="ilist">
                 <li>
@@ -1379,12 +1379,12 @@ export function ElectromartPage() {
             </div>
           </div>
           <div>
-            <p style={{ fontSize: '.74rem', color: 'var(--muted)', marginBottom: '.9rem', fontWeight: '600', textTransform: 'uppercase', letterSpacing: '.08em' }}>Optimal Warehouse Allocation (% of total units)</p>
+            <p className="x-1" >Optimal Warehouse Allocation (% of total units)</p>
             <div className="bar-chart" id="invBars">
               <div className="bar-row">
                 <span className="bar-lbl">Game</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-gold" data-w="100" style={{ width: '100%' }}>
+                  <div className="bar-fill bg-gold x-width-100" data-w="100" >
                     <span>46.1%</span>
                   </div>
                 </div>
@@ -1392,7 +1392,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">Camera</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-cyan" data-w="54" style={{ width: '54%' }}>
+                  <div className="bar-fill bg-cyan x-width-54" data-w="54" >
                     <span>24.7%</span>
                   </div>
                 </div>
@@ -1424,7 +1424,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">TVVideoSmall</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-green" data-w="5" style={{ width: '5%' }}>
+                  <div className="bar-fill bg-green x-width-5" data-w="5" >
                     <span>2.4%</span>
                   </div>
                 </div>
@@ -1448,7 +1448,7 @@ export function ElectromartPage() {
               <div className="bar-row">
                 <span className="bar-lbl">GamingAccessory</span>
                 <div className="bar-track">
-                  <div className="bar-fill bg-muted" data-w="5" style={{ width: '5%' }}>
+                  <div className="bar-fill bg-muted x-width-5" data-w="5" >
                     <span>2.2%</span>
                   </div>
                 </div>
@@ -1462,21 +1462,21 @@ export function ElectromartPage() {
                 </div>
               </div>
             </div>
-            <div className="card" style={{ marginTop: '1rem' }}>
+            <div className="card x-mtop-1rem" >
               <p className="card-label">Allocation Rationale</p>
               <p style={{ fontSize: '.82rem', color: 'var(--label)', lineHeight: '1.7' }}>
-                <strong style={{ color: 'var(--gold)' }}>Games (46.1%):</strong>
+                <strong className="x-c-gold" >Games (46.1%):</strong>
                 {" "}
                 Highest combined SLA-weighted sales value. Fast-moving, strong margin, wide SKU range.
                 <br />
                 <br />
-                <strong style={{ color: 'var(--cyan)' }}>Camera (24.7%):</strong>
+                <strong className="x-c-cyan" >Camera (24.7%):</strong>
                 {" "}
                 DSLR accounts for 35.4% of GMV, but its high procurement SLA requires large buffer stock to
                 maintain fulfilment rates.
                 <br />
                 <br />
-                <strong style={{ color: 'var(--red)' }}>GameMembershipCards (~0%):</strong>
+                <strong className="x-c-red" >GameMembershipCards (~0%):</strong>
                 {" "}
                 Digital fulfilment product; physical warehouse allocation is counterproductive.
               </p>
@@ -1491,23 +1491,23 @@ export function ElectromartPage() {
           Data-driven recommendations across marketing strategy, product targeting, channel selection, and
           operations, directly derived from model outputs and EDA findings.
         </p>
-        <div className="grid-2" style={{ marginBottom: '1.4rem' }}>
+        <div className="grid-2 x-mbottom-1-4rem" >
           <div className="acard">
             <h3>🎯 Products to Target in Campaigns</h3>
             <p>
-              <strong style={{ color: 'var(--gold)' }}>Primary targets:</strong>
+              <strong className="x-c-gold" >Primary targets:</strong>
               {" "}
               DSLR cameras (35.4% GMV), Speakers (9.9%), Point &amp; Shoot cameras (7.3%). Highest absolute
               revenue contribution, campaigns here generate proportionate returns.
               <br />
               <br />
-              <strong style={{ color: 'var(--cyan)' }}>Growth targets:</strong>
+              <strong className="x-c-cyan" >Growth targets:</strong>
               {" "}
               Gaming Consoles and TVVideoSmall, data shows strong sub-category growth trajectory; ideal for
               next-quarter campaign expansion before competition intensifies.
               <br />
               <br />
-              <strong style={{ color: 'var(--muted)' }}>De-prioritise:</strong>
+              <strong className="x-c-muted" >De-prioritise:</strong>
               {" "}
               GameMembershipCards (digital) and AmplifierReceiver. Both show minimal sales contribution
               relative to campaign cost, and their low SLA-weighted inventory scores reinforce this.
@@ -1516,19 +1516,19 @@ export function ElectromartPage() {
           <div className="acard">
             <h3>📡 Channel Strategy by Product Category</h3>
             <p>
-              <strong style={{ color: 'var(--gold)' }}>SEM + Content Marketing for Camera/DSLR:</strong>
+              <strong className="x-c-gold" >SEM + Content Marketing for Camera/DSLR:</strong>
               {" "}
               High-intent search traffic converts well for premium, considered-purchase electronics. How-to
               content and review-driven pieces support informed buyer journeys.
               <br />
               <br />
-              <strong style={{ color: 'var(--cyan)' }}>Sponsorship + Online Mktg → Speakers &amp; Gaming:</strong>
+              <strong className="x-c-cyan" >Sponsorship + Online Mktg → Speakers &amp; Gaming:</strong>
               {" "}
               Brand awareness and influencer/affiliate campaigns align with the younger demographic and
               discovery-driven purchasing behaviour of gaming and audio products.
               <br />
               <br />
-              <strong style={{ color: 'var(--muted)' }}>TV + Radio for seasonal peaks only (Nov–Dec):</strong>
+              <strong className="x-c-muted" >TV + Radio for seasonal peaks only (Nov–Dec):</strong>
               {" "}
               High reach but lowest elasticity year-round. Best reserved for broad awareness during major
               promotional events such as Black Friday and Boxing Day, when audience saturation temporarily
@@ -1624,7 +1624,7 @@ export function ElectromartPage() {
                 </div>
               </div>
               <div className="tl-item">
-                <div className="tl-dot" style={{ background: 'var(--cyan)' }}></div>
+                <div className="tl-dot x-bg-cyan" ></div>
                 <div>
                   <h4>Scikit-learn</h4>
                   <p>
@@ -1634,7 +1634,7 @@ export function ElectromartPage() {
                 </div>
               </div>
               <div className="tl-item">
-                <div className="tl-dot" style={{ background: 'var(--purple)' }}></div>
+                <div className="tl-dot x-bg-purple" ></div>
                 <div>
                   <h4>SciPy + Autograd</h4>
                   <p>
@@ -1644,7 +1644,7 @@ export function ElectromartPage() {
                 </div>
               </div>
               <div className="tl-item">
-                <div className="tl-dot" style={{ background: 'var(--green)' }}></div>
+                <div className="tl-dot x-bg-green" ></div>
                 <div>
                   <h4>CVXPY</h4>
                   <p>
@@ -1654,7 +1654,7 @@ export function ElectromartPage() {
                 </div>
               </div>
               <div className="tl-item">
-                <div className="tl-dot" style={{ background: 'var(--blue)' }}></div>
+                <div className="tl-dot x-bg-blue" ></div>
                 <div>
                   <h4>SHAP</h4>
                   <p>SHapley Additive exPlanations for model-agnostic feature importance validation</p>
@@ -1676,7 +1676,7 @@ export function ElectromartPage() {
                 </div>
               </div>
               <div className="tl-item">
-                <div className="tl-dot" style={{ background: 'var(--cyan)' }}></div>
+                <div className="tl-dot x-bg-cyan" ></div>
                 <div>
                   <h4>Tableau</h4>
                   <p>
@@ -1711,7 +1711,7 @@ export function ElectromartPage() {
                 </div>
               </div>
               <div className="tl-item">
-                <div className="tl-dot" style={{ background: 'var(--cyan)' }}></div>
+                <div className="tl-dot x-bg-cyan" ></div>
                 <div>
                   <h4>F-test &amp; t-test</h4>
                   <p>
@@ -1721,7 +1721,7 @@ export function ElectromartPage() {
                 </div>
               </div>
               <div className="tl-item">
-                <div className="tl-dot" style={{ background: 'var(--purple)' }}></div>
+                <div className="tl-dot x-bg-purple" ></div>
                 <div>
                   <h4>Rolling-Average Imputation</h4>
                   <p>
@@ -1731,7 +1731,7 @@ export function ElectromartPage() {
                 </div>
               </div>
               <div className="tl-item">
-                <div className="tl-dot" style={{ background: 'var(--green)' }}></div>
+                <div className="tl-dot x-bg-green" ></div>
                 <div>
                   <h4>IQR + Pairwise t-Tests</h4>
                   <p>
@@ -1741,7 +1741,7 @@ export function ElectromartPage() {
                 </div>
               </div>
               <div className="tl-item">
-                <div className="tl-dot" style={{ background: 'var(--blue)' }}></div>
+                <div className="tl-dot x-bg-blue" ></div>
                 <div>
                   <h4>Granger Causality</h4>
                   <p>Time-series analysis on GMV vs. total media investment to test for lagged causal effects</p>
@@ -1756,7 +1756,7 @@ export function ElectromartPage() {
           <p style={{ fontSize: '.88rem', fontWeight: '600', color: 'var(--text)', marginBottom: '.3rem' }}>🥇 Gold Medal, IIT KGP General Championship Data Analytics 2025</p>
           <p>Data Analytics Case Study, AnalytiXLabs x IIT Kharagpur</p>
         </div>
-        <div style={{ textAlign: 'right' }}>
+        <div className="x-text-align-right" >
           <p>Python · Scikit-learn · CVXPY · SciPy · SHAP · Tableau</p>
         </div>
       </footer>

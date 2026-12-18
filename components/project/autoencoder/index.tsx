@@ -29,13 +29,13 @@ export function AutoencoderPage() {
               iterative FEM simulation.
             </p>
             <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-              <span className="badge badge-blue" style={{ fontSize: '11px', padding: '5px 14px' }}>Supervised Autoencoder</span>
+              <span className="badge badge-blue x-fs-11px_p5px-14px" >Supervised Autoencoder</span>
               {" "}
-              <span className="badge badge-teal" style={{ fontSize: '11px', padding: '5px 14px' }}>Encoder–Decoder · 5-ch Input</span>
+              <span className="badge badge-teal x-fs-11px_p5px-14px" >Encoder–Decoder · 5-ch Input</span>
               {" "}
-              <span className="badge badge-gold" style={{ fontSize: '11px', padding: '5px 14px' }}>74.1% Test Dice · 74.2% Avg Val</span>
+              <span className="badge badge-gold x-fs-11px_p5px-14px" >74.1% Test Dice · 74.2% Avg Val</span>
               {" "}
-              <span className="badge badge-purple" style={{ fontSize: '11px', padding: '5px 14px' }}>~30K Training Samples</span>
+              <span className="badge badge-purple x-fs-11px_p5px-14px" >~30K Training Samples</span>
             </div>
           </div>
         </section>
@@ -45,33 +45,33 @@ export function AutoencoderPage() {
           <p className="section-intro">A high-level summary of the project before diving into the technical details.</p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: '1rem', marginBottom: '2rem' }}>
             <div style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderRadius: '6px', padding: '1.25rem', borderTop: '3px solid var(--accent)' }}>
-              <div style={{ fontSize: '22px', marginBottom: '8px' }}>🎯</div>
+              <div className="x-fs-22px_mbottom-8px" >🎯</div>
               <div style={{ fontSize: '12px', fontWeight: '700', color: 'var(--text)', marginBottom: '6px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Goal</div>
-              <p style={{ fontSize: '13px', margin: '0' }}>
+              <p className="x-fs-13px_m0" >
                 Replace a slow physics-based TO solver with a neural network that predicts optimal
                 structures instantly.
               </p>
             </div>
             <div style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderRadius: '6px', padding: '1.25rem', borderTop: '3px solid var(--teal)' }}>
-              <div style={{ fontSize: '22px', marginBottom: '8px' }}>📦</div>
+              <div className="x-fs-22px_mbottom-8px" >📦</div>
               <div style={{ fontSize: '12px', fontWeight: '700', color: 'var(--text)', marginBottom: '6px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Data</div>
-              <p style={{ fontSize: '13px', margin: '0' }}>
+              <p className="x-fs-13px_m0" >
                 ~30,000 pre-solved 2D topology problems. Each sample is a 5-channel 64×64 input paired with
                 a binary topology image.
               </p>
             </div>
             <div style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderRadius: '6px', padding: '1.25rem', borderTop: '3px solid var(--gold)' }}>
-              <div style={{ fontSize: '22px', marginBottom: '8px' }}>🧠</div>
+              <div className="x-fs-22px_mbottom-8px" >🧠</div>
               <div style={{ fontSize: '12px', fontWeight: '700', color: 'var(--text)', marginBottom: '6px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Model</div>
-              <p style={{ fontSize: '13px', margin: '0' }}>
+              <p className="x-fs-13px_m0" >
                 Convolutional autoencoder: 3-stage encoder compresses to an 8×8×128 bottleneck; 3-stage
                 decoder reconstructs the topology.
               </p>
             </div>
             <div style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderRadius: '6px', padding: '1.25rem', borderTop: '3px solid var(--purple)' }}>
-              <div style={{ fontSize: '22px', marginBottom: '8px' }}>📊</div>
+              <div className="x-fs-22px_mbottom-8px" >📊</div>
               <div style={{ fontSize: '12px', fontWeight: '700', color: 'var(--text)', marginBottom: '6px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Result</div>
-              <p style={{ fontSize: '13px', margin: '0' }}>
+              <p className="x-fs-13px_m0" >
                 74.1% Dice coefficient on 3,000 held-out test samples. K-Fold CV (K=2), Dice loss, Adam
                 (lr=0.001) over 5 epochs. Average val Dice across folds: 74.2%.
               </p>
@@ -80,8 +80,8 @@ export function AutoencoderPage() {
           <div style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderRadius: '8px', padding: '1.75rem 2rem' }}>
             <div style={{ fontSize: '11px', color: 'var(--text3)', letterSpacing: '0.12em', textTransform: 'uppercase', marginBottom: '1.25rem' }}>End-to-End Workflow</div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0', overflowX: 'auto', paddingBottom: '4px' }}>
-              <div style={{ background: '#FFF9FA', border: '1px solid var(--border)', borderRadius: '6px', padding: '12px 16px', textAlign: 'center', flexShrink: '0', minWidth: '110px' }}>
-                <div style={{ fontSize: '18px', marginBottom: '4px' }}>🏗️</div>
+              <div className="x-1" >
+                <div className="x-fs-18px_mbottom-4px" >🏗️</div>
                 <div style={{ fontSize: '11px', fontWeight: '700', color: 'var(--text)' }}>Problem</div>
                 <div style={{ fontSize: '10px', color: 'var(--text3)', marginTop: '2px' }}>
                   Loads, supports
@@ -90,8 +90,8 @@ export function AutoencoderPage() {
                 </div>
               </div>
               <div style={{ color: 'var(--text3)', fontSize: '18px', padding: '0 10px', flexShrink: '0' }}>→</div>
-              <div style={{ background: '#FFF9FA', border: '1px solid var(--border)', borderRadius: '6px', padding: '12px 16px', textAlign: 'center', flexShrink: '0', minWidth: '110px' }}>
-                <div style={{ fontSize: '18px', marginBottom: '4px' }}>🔢</div>
+              <div className="x-1" >
+                <div className="x-fs-18px_mbottom-4px" >🔢</div>
                 <div style={{ fontSize: '11px', fontWeight: '700', color: 'var(--text)' }}>Encode</div>
                 <div style={{ fontSize: '10px', color: 'var(--text3)', marginTop: '2px' }}>
                   5-channel
@@ -101,7 +101,7 @@ export function AutoencoderPage() {
               </div>
               <div style={{ color: 'var(--text3)', fontSize: '18px', padding: '0 10px', flexShrink: '0' }}>→</div>
               <div style={{ background: 'rgba(30,78,156,0.06)', border: '1px solid rgba(30,78,156,0.25)', borderRadius: '6px', padding: '12px 16px', textAlign: 'center', flexShrink: '0', minWidth: '110px' }}>
-                <div style={{ fontSize: '18px', marginBottom: '4px' }}>⬇️</div>
+                <div className="x-fs-18px_mbottom-4px" >⬇️</div>
                 <div style={{ fontSize: '11px', fontWeight: '700', color: 'var(--accent2)' }}>Encoder</div>
                 <div style={{ fontSize: '10px', color: 'var(--text3)', marginTop: '2px' }}>
                   Compress to
@@ -111,7 +111,7 @@ export function AutoencoderPage() {
               </div>
               <div style={{ color: 'var(--text3)', fontSize: '18px', padding: '0 10px', flexShrink: '0' }}>→</div>
               <div style={{ background: 'rgba(138,109,18,0.07)', border: '1px solid rgba(138,109,18,0.3)', borderRadius: '6px', padding: '12px 16px', textAlign: 'center', flexShrink: '0', minWidth: '110px' }}>
-                <div style={{ fontSize: '18px', marginBottom: '4px' }}>◈</div>
+                <div className="x-fs-18px_mbottom-4px" >◈</div>
                 <div style={{ fontSize: '11px', fontWeight: '700', color: 'var(--gold)' }}>Bottleneck</div>
                 <div style={{ fontSize: '10px', color: 'var(--text3)', marginTop: '2px' }}>
                   8,192-dim
@@ -121,7 +121,7 @@ export function AutoencoderPage() {
               </div>
               <div style={{ color: 'var(--text3)', fontSize: '18px', padding: '0 10px', flexShrink: '0' }}>→</div>
               <div style={{ background: 'rgba(31,94,56,0.06)', border: '1px solid rgba(31,94,56,0.25)', borderRadius: '6px', padding: '12px 16px', textAlign: 'center', flexShrink: '0', minWidth: '110px' }}>
-                <div style={{ fontSize: '18px', marginBottom: '4px' }}>⬆️</div>
+                <div className="x-fs-18px_mbottom-4px" >⬆️</div>
                 <div style={{ fontSize: '11px', fontWeight: '700', color: 'var(--teal)' }}>Decoder</div>
                 <div style={{ fontSize: '10px', color: 'var(--text3)', marginTop: '2px' }}>
                   Upsample to
@@ -130,8 +130,8 @@ export function AutoencoderPage() {
                 </div>
               </div>
               <div style={{ color: 'var(--text3)', fontSize: '18px', padding: '0 10px', flexShrink: '0' }}>→</div>
-              <div style={{ background: '#FFF9FA', border: '1px solid var(--border)', borderRadius: '6px', padding: '12px 16px', textAlign: 'center', flexShrink: '0', minWidth: '110px' }}>
-                <div style={{ fontSize: '18px', marginBottom: '4px' }}>🗺️</div>
+              <div className="x-1" >
+                <div className="x-fs-18px_mbottom-4px" >🗺️</div>
                 <div style={{ fontSize: '11px', fontWeight: '700', color: 'var(--text)' }}>Topology</div>
                 <div style={{ fontSize: '10px', color: 'var(--text3)', marginTop: '2px' }}>
                   Solid/void
@@ -153,10 +153,10 @@ export function AutoencoderPage() {
           <div style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderRadius: '8px', padding: '2rem', marginBottom: '2rem' }}>
             <div style={{ fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', color: 'var(--accent)', letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '1.25rem' }}>The Core Idea (No Engineering Background Required)</div>
             <div className="card-grid-3" style={{ gap: '1rem' }}>
-              <div style={{ background: '#FFF9FA', border: '1px solid var(--border)', borderRadius: '6px', padding: '1.25rem' }}>
-                <div style={{ fontSize: '22px', marginBottom: '8px' }}>🏗️</div>
+              <div className="x-2" >
+                <div className="x-fs-22px_mbottom-8px" >🏗️</div>
                 <div style={{ fontSize: '13px', fontWeight: '600', color: 'var(--text)', marginBottom: '8px' }}>The everyday analogy</div>
-                <p style={{ fontSize: '13px', margin: '0' }}>
+                <p className="x-fs-13px_m0" >
                   Imagine you need to design a bridge. You have a fixed amount of steel (say, enough to fill
                   40% of the bridge&apos;s volume). The question is:
                   {" "}
@@ -165,10 +165,10 @@ export function AutoencoderPage() {
                   should you put that steel so the bridge is as strong as possible?
                 </p>
               </div>
-              <div style={{ background: '#FFF9FA', border: '1px solid var(--border)', borderRadius: '6px', padding: '1.25rem' }}>
-                <div style={{ fontSize: '22px', marginBottom: '8px' }}>⚙️</div>
+              <div className="x-2" >
+                <div className="x-fs-22px_mbottom-8px" >⚙️</div>
                 <div style={{ fontSize: '13px', fontWeight: '600', color: 'var(--text)', marginBottom: '8px' }}>What the classical solver does</div>
-                <p style={{ fontSize: '13px', margin: '0' }}>
+                <p className="x-fs-13px_m0" >
                   A physics engine (Finite Element Method solver) answers this by simulating thousands of
                   iterations, redistributing material, recomputing stresses, redistributing again, until it
                   finds the optimal shape. This takes
@@ -178,10 +178,10 @@ export function AutoencoderPage() {
                   per design.
                 </p>
               </div>
-              <div style={{ background: '#FFF9FA', border: '1px solid var(--border)', borderRadius: '6px', padding: '1.25rem' }}>
-                <div style={{ fontSize: '22px', marginBottom: '8px' }}>🧠</div>
+              <div className="x-2" >
+                <div className="x-fs-22px_mbottom-8px" >🧠</div>
                 <div style={{ fontSize: '13px', fontWeight: '600', color: 'var(--text)', marginBottom: '8px' }}>What our model does instead</div>
-                <p style={{ fontSize: '13px', margin: '0' }}>
+                <p className="x-fs-13px_m0" >
                   Instead of simulating, our neural network
                   {" "}
                   <em>learns the pattern</em>
@@ -207,7 +207,7 @@ export function AutoencoderPage() {
                 <div className="math-label">STANDARD TO FORMULATION</div>
                 <Tex block tex={String.raw`\min_{\rho} \; C(\rho) = \mathbf{U}^T \mathbf{K}(\rho)\, \mathbf{U}`} /> <Tex block tex={String.raw`\text{subject to: } \frac{1}{|\Omega|}\int_\Omega \rho(x)\, d\Omega \leq V_f, \quad 0 \leq \rho \leq 1`} />
               </div>
-              <p style={{ fontSize: '13px' }}>
+              <p className="x-fs-13px" >
                 where
                 {" "}
                 <Tex tex={String.raw`\mathbf{U}`} />
@@ -232,7 +232,7 @@ export function AutoencoderPage() {
                 <li>Apply filtering and projection to avoid checkerboard patterns</li>
                 <li>Update densities via optimality criteria or MMA</li>
               </ul>
-              <p style={{ fontSize: '13px' }}>
+              <p className="x-fs-13px" >
                 For a 64×64 mesh this requires solving a ~8,192-DOF linear system at every iteration,
                 typically converging in 50–200 iterations. Scaling to higher resolutions or 3D problems
                 multiplies cost dramatically.
@@ -542,7 +542,7 @@ export function AutoencoderPage() {
                       <div className="math-label">SPARSE OBJECTIVE</div>
                       <Tex block tex={String.raw`\mathcal{L}_\text{sparse} = \mathcal{L}_\text{recon} + \lambda \sum_j \text{KL}(\rho \| \hat{\rho}_j)`} />
                     </div>
-                    <p style={{ fontSize: '13px' }}>
+                    <p className="x-fs-13px" >
                       where <Tex tex={String.raw`\rho`} /> is the target mean activation and <Tex tex={String.raw`\hat{\rho}_j`} /> is the empirical mean of neuron <Tex tex={String.raw`j`} />.{" "}
                       Produces more interpretable features; each latent dimension tends to capture a
                       distinct structural mode.
@@ -558,7 +558,7 @@ export function AutoencoderPage() {
                       <div className="math-label">CONTRACTIVE OBJECTIVE</div>
                       <Tex block tex={String.raw`\mathcal{L}_\text{CAE} = \mathcal{L}_\text{recon} + \lambda \left\|\frac{\partial E_\phi(x)}{\partial x}\right\|_F^2`} />
                     </div>
-                    <p style={{ fontSize: '13px' }}>
+                    <p className="x-fs-13px" >
                       Produces representations invariant to local input variations, useful in FEA settings
                       where small mesh perturbations should not dramatically change the latent embedding.
                     </p>
@@ -586,7 +586,7 @@ export function AutoencoderPage() {
                   </div>
                   <div className="card">
                     <h3>CAE vs. U-Net</h3>
-                    <div style={{ marginBottom: '1rem' }}>
+                    <div className="x-mbottom-1rem" >
                       <div style={{ fontSize: '11px', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--accent2)', marginBottom: '6px' }}>Standard CAE (this project)</div>
                       <ul style={{ color: 'var(--text2)', lineHeight: '1.9', paddingLeft: '1.25rem', fontSize: '13px' }}>
                         <li>Information flows only through the bottleneck</li>
@@ -718,7 +718,7 @@ export function AutoencoderPage() {
           </p>
           <div className="card-grid-2">
             <div className="card">
-              <div className="badge badge-coral" style={{ marginBottom: '12px' }}>The Unusual Part</div>
+              <div className="badge badge-coral x-mbottom-12px" >The Unusual Part</div>
               <h3>Standard AE vs. This Project</h3>
               <p>
                 In a standard autoencoder, the input and output are
@@ -745,7 +745,7 @@ export function AutoencoderPage() {
               </div>
             </div>
             <div className="card">
-              <div className="badge badge-blue" style={{ marginBottom: '12px' }}>Research Framing</div>
+              <div className="badge badge-blue x-mbottom-12px" >Research Framing</div>
               <h3>What We Are Exploring</h3>
               <p>
                 This project is a capability exploration:
@@ -787,20 +787,20 @@ export function AutoencoderPage() {
           </p>
           <div className="card-grid-3">
             <div className="card">
-              <div className="badge badge-blue" style={{ marginBottom: '10px' }}>Input Ch. 0–1</div>
+              <div className="badge badge-blue x-mbottom-10px" >Input Ch. 0–1</div>
               <h3>Load Channels</h3>
               <p>
                 Two channels encoding the x- and y-components of applied nodal forces at each spatial
                 location. The load magnitude at pixel (i,j) is:
               </p>
-              <div className="math-block" style={{ fontSize: '13px' }}>
+              <div className="math-block x-fs-13px" >
                 <div className="math-label">LOAD MAGNITUDE</div>
                 <Tex block tex={String.raw`\|F\|_{ij} = \sqrt{F_x^2 + F_y^2}`} />
               </div>
-              <p style={{ fontSize: '13px' }}>Values <Tex tex={String.raw`\in [-1, 1]`} /> (normalized). Represents the mechanical excitation field.</p>
+              <p className="x-fs-13px" >Values <Tex tex={String.raw`\in [-1, 1]`} /> (normalized). Represents the mechanical excitation field.</p>
             </div>
             <div className="card">
-              <div className="badge badge-teal" style={{ marginBottom: '10px' }}>Input Ch. 2–4</div>
+              <div className="badge badge-teal x-mbottom-10px" >Input Ch. 2–4</div>
               <h3>Constraint Channels (PF)</h3>
               <p>
                 Three channels from the prescribed fraction array encoding spatial volume fraction
@@ -816,17 +816,17 @@ export function AutoencoderPage() {
               </p>
             </div>
             <div className="card">
-              <div className="badge badge-gold" style={{ marginBottom: '10px' }}>Output Ch. 0</div>
+              <div className="badge badge-gold x-mbottom-10px" >Output Ch. 0</div>
               <h3>Topology Target</h3>
               <p>
                 Single-channel 64×64 grayscale image where 0 = void (no material) and 1 = solid (material
                 present). Generated by FEM-based iterative TO solver (ground truth). Final sigmoid
                 activation in the decoder outputs <Tex tex={String.raw`\hat{y} \in [0,1]`} />.
               </p>
-              <p style={{ fontSize: '13px' }}>Domain: 64×64 = 4,096 pixels with binary interpretation after thresholding at 0.5.</p>
+              <p className="x-fs-13px" >Domain: 64×64 = 4,096 pixels with binary interpretation after thresholding at 0.5.</p>
             </div>
           </div>
-          <h3 style={{ marginTop: '2rem' }}>Data Loading and Processing Function</h3>
+          <h3 className="x-mtop-2rem" >Data Loading and Processing Function</h3>
           <div className="code-block">
             <span className="kw">def</span>
             {" "}
@@ -1016,8 +1016,8 @@ export function AutoencoderPage() {
               <line x1={446} y1={200} x2={820} y2={200} stroke="rgba(46,125,79,0.2)" strokeWidth={1}></line>
             </svg>
           </div>
-          <h3 style={{ marginTop: '2rem' }}>Architecture Summary Table</h3>
-          <div style={{ overflowX: "auto" }}>
+          <h3 className="x-mtop-2rem" >Architecture Summary Table</h3>
+          <div className="x-overflow-x-auto" >
             <table>
             <thead>
               <tr>
@@ -1153,7 +1153,7 @@ export function AutoencoderPage() {
             </tbody>
             </table>
           </div>
-          <div className="callout" style={{ marginTop: '1.5rem' }}>
+          <div className="callout x-mtop-1-5rem" >
             <p>
               <strong className="teal">Compression Ratio:</strong>
               {" "}
@@ -1311,7 +1311,7 @@ export function AutoencoderPage() {
           <div className="card-grid-2">
             <div className="card">
               <h3>Training Configuration</h3>
-              <div style={{ overflowX: "auto" }}>
+              <div className="x-overflow-x-auto" >
                 <table>
                 <tbody>
                   <tr>
@@ -1360,7 +1360,7 @@ export function AutoencoderPage() {
                 To improve generalization and prevent overfitting on structural symmetry, two independent
                 random flips are applied to each training sample:
               </p>
-              <div className="math-block" style={{ fontSize: '13px' }}>
+              <div className="math-block x-fs-13px" >
                 <div className="math-label">AUGMENTATION</div>
                 <Tex block tex={String.raw`\text{flip\_h}: x_{ij} \mapsto x_{i,W-j} \quad \text{with prob. } 0.5`} /> <Tex block tex={String.raw`\text{flip\_v}: x_{ij} \mapsto x_{H-i,j} \quad \text{with prob. } 0.5`} />
               </div>
@@ -1376,7 +1376,7 @@ export function AutoencoderPage() {
                   topology outputs must remain aligned after augmentation.
                 </p>
               </div>
-              <p style={{ fontSize: '13px' }}>
+              <p className="x-fs-13px" >
                 These augmentations are physically meaningful for 2D structural problems, which exhibit no
                 privileged orientation. A structure loaded from the right should generalize to a mirrored
                 version loaded from the left.
@@ -1390,13 +1390,13 @@ export function AutoencoderPage() {
               <div style={{ color: 'var(--text3)', fontWeight: '600', textTransform: 'uppercase', letterSpacing: '0.08em', fontSize: '11px' }}>Fold 1</div>
               <div style={{ color: 'var(--text3)', fontWeight: '600', textTransform: 'uppercase', letterSpacing: '0.08em', fontSize: '11px' }}>Fold 2</div>
               <div style={{ color: 'var(--text2)', padding: '8px 0', borderTop: '1px solid var(--border)' }}>Data split</div>
-              <div style={{ padding: '8px 0', borderTop: '1px solid var(--border)' }}>
+              <div className="x-p8px-0_b-top-1px-solid-b" >
                 <div style={{ display: 'flex', gap: '4px' }}>
                   <div style={{ background: 'rgba(30,78,156,0.2)', border: '1px solid rgba(30,78,156,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', color: 'var(--accent2)' }}>Train ~50%</div>
                   <div style={{ background: 'rgba(168,134,26,0.15)', border: '1px solid rgba(168,134,26,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', color: 'var(--gold)' }}>Val ~50%</div>
                 </div>
               </div>
-              <div style={{ padding: '8px 0', borderTop: '1px solid var(--border)' }}>
+              <div className="x-p8px-0_b-top-1px-solid-b" >
                 <div style={{ display: 'flex', gap: '4px' }}>
                   <div style={{ background: 'rgba(168,134,26,0.15)', border: '1px solid rgba(168,134,26,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', color: 'var(--gold)' }}>Val ~50%</div>
                   <div style={{ background: 'rgba(30,78,156,0.2)', border: '1px solid rgba(30,78,156,0.3)', borderRadius: '3px', padding: '4px 10px', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', color: 'var(--accent2)' }}>Train ~50%</div>
@@ -1433,7 +1433,7 @@ export function AutoencoderPage() {
             across both folds. Notably, convergence occurs almost entirely within the first epoch: the model
             jumps from ~0.70 to ~0.74 dice and plateaus, with no further improvement across epochs 2–5.
           </p>
-          <div className="card-grid-4" style={{ marginBottom: '2rem' }}>
+          <div className="card-grid-4 x-mbottom-2rem" >
             <div className="metric-card">
               <div className="mval gold">74.1%</div>
               <div className="mlbl">Test Dice</div>
@@ -1464,7 +1464,7 @@ export function AutoencoderPage() {
           <div className="card-grid-2">
             <div>
               <h3>Training &amp; Validation Loss Curves (Simulated)</h3>
-              <div className="chart-wrap" style={{ height: '240px' }}>
+              <div className="chart-wrap x-height-240px" >
                 <canvas id="lossChart" role="img" aria-label="Line chart showing training and validation dice loss decreasing over 5 epochs">
                   Dice loss decreases from ~0.6 to ~0.28 over 5 epochs for both training and validation
                   sets.
@@ -1473,14 +1473,14 @@ export function AutoencoderPage() {
             </div>
             <div>
               <h3>Dice Coefficient Progression</h3>
-              <div className="chart-wrap" style={{ height: '240px' }}>
+              <div className="chart-wrap x-height-240px" >
                 <canvas id="diceChart" role="img" aria-label="Line chart showing dice coefficient increasing over 5 epochs reaching 74.2%">Dice coefficient increases from ~0.4 to ~0.74 over 5 epochs.</canvas>
               </div>
             </div>
           </div>
-          <h3 style={{ marginTop: '2rem' }}>Per-Epoch Training Log, Both Folds (Actual)</h3>
+          <h3 className="x-mtop-2rem" >Per-Epoch Training Log, Both Folds (Actual)</h3>
           <div style={{ overflowX: 'auto', marginBottom: '1rem' }}>
-            <div style={{ overflowX: "auto" }}>
+            <div className="x-overflow-x-auto" >
               <table>
               <thead>
                 <tr>
@@ -1498,7 +1498,7 @@ export function AutoencoderPage() {
               </thead>
               <tbody>
                 <tr>
-                  <td className="mono" style={{ textAlign: 'center', fontWeight: '600' }}>1</td>
+                  <td className="mono x-text-align-center_fw-600" >1</td>
                   <td className="mono">0.7007</td>
                   <td className="mono">0.2993</td>
                   <td className="mono">0.7420</td>
@@ -1510,7 +1510,7 @@ export function AutoencoderPage() {
                   <td className="mono" style={{ color: 'var(--text3)' }}>0.0010</td>
                 </tr>
                 <tr>
-                  <td className="mono" style={{ textAlign: 'center', fontWeight: '600' }}>2</td>
+                  <td className="mono x-text-align-center_fw-600" >2</td>
                   <td className="mono">0.7415</td>
                   <td className="mono">0.2585</td>
                   <td className="mono">0.7420</td>
@@ -1522,7 +1522,7 @@ export function AutoencoderPage() {
                   <td className="mono" style={{ color: 'var(--text3)' }}>0.0010</td>
                 </tr>
                 <tr>
-                  <td className="mono" style={{ textAlign: 'center', fontWeight: '600' }}>3</td>
+                  <td className="mono x-text-align-center_fw-600" >3</td>
                   <td className="mono">0.7415</td>
                   <td className="mono">0.2585</td>
                   <td className="mono">0.7420</td>
@@ -1534,7 +1534,7 @@ export function AutoencoderPage() {
                   <td className="mono" style={{ color: 'var(--text3)' }}>0.0010</td>
                 </tr>
                 <tr>
-                  <td className="mono" style={{ textAlign: 'center', fontWeight: '600' }}>4</td>
+                  <td className="mono x-text-align-center_fw-600" >4</td>
                   <td className="mono">0.7415</td>
                   <td className="mono">0.2585</td>
                   <td className="mono">0.7420</td>
@@ -1545,7 +1545,7 @@ export function AutoencoderPage() {
                   <td className="mono">0.2586</td>
                   <td className="mono" style={{ color: 'var(--text3)' }}>0.0010</td>
                 </tr>
-                <tr style={{ background: 'rgba(31,94,56,0.05)', fontWeight: '600' }}>
+                <tr className="x-bg-rgba-31-94-56-0-05_fw-600" >
                   <td className="mono" style={{ textAlign: 'center', fontWeight: '700' }}>5</td>
                   <td className="mono" style={{ color: 'var(--teal)' }}>0.7415</td>
                   <td className="mono" style={{ color: 'var(--coral)' }}>0.2585</td>
@@ -1562,7 +1562,7 @@ export function AutoencoderPage() {
             </div>
           </div>
           <div style={{ overflowX: 'auto', marginBottom: '1.5rem' }}>
-            <div style={{ overflowX: "auto" }}>
+            <div className="x-overflow-x-auto" >
               <table>
               <thead>
                 <tr>
@@ -1596,7 +1596,7 @@ export function AutoencoderPage() {
                   <td className="mono">211/211</td>
                   <td className="mono" style={{ color: 'var(--text3)' }}>~303–320 s</td>
                 </tr>
-                <tr style={{ background: 'rgba(31,94,56,0.05)', fontWeight: '600' }}>
+                <tr className="x-bg-rgba-31-94-56-0-05_fw-600" >
                   <td className="mono">Average (K=2)</td>
                   <td className="mono teal">
                     0.74175
@@ -1645,7 +1645,7 @@ export function AutoencoderPage() {
               schedule never triggered a reduction (LR stayed at 0.001 throughout).
             </p>
           </div>
-          <h3 style={{ marginTop: '2rem' }}>Result Interpretation</h3>
+          <h3 className="x-mtop-2rem" >Result Interpretation</h3>
           <div className="card-grid-2">
             <div className="card">
               <p>
@@ -1666,7 +1666,7 @@ export function AutoencoderPage() {
             </div>
             <div className="card">
               <h3>Baseline Comparisons</h3>
-              <div style={{ overflowX: "auto" }}>
+              <div className="x-overflow-x-auto" >
                 <table>
                 <thead>
                   <tr>
@@ -1716,7 +1716,7 @@ export function AutoencoderPage() {
           </p>
           <div className="card-grid-3">
             <div className="card">
-              <div className="badge badge-blue" style={{ marginBottom: '12px' }}>Structural Mechanics</div>
+              <div className="badge badge-blue x-mbottom-12px" >Structural Mechanics</div>
               <h3>Topology Optimization &amp; Generative Design</h3>
               <p>
                 Convolutional AEs learn low-dimensional shape manifolds for topology optimization and shape
@@ -1731,7 +1731,7 @@ export function AutoencoderPage() {
               </p>
             </div>
             <div className="card">
-              <div className="badge badge-teal" style={{ marginBottom: '12px' }}>Fluid Mechanics</div>
+              <div className="badge badge-teal x-mbottom-12px" >Fluid Mechanics</div>
               <h3>Reduced-Order Models for Unsteady Flows</h3>
               <p>
                 CAEs combined with time-series models (LSTM, Transformers) produce compact reduced-order
@@ -1742,7 +1742,7 @@ export function AutoencoderPage() {
               <p style={{ fontSize: '13px', color: 'var(--text3)', marginBottom: '0' }}>Halder et al. (2024); Fu et al. (2023): CAE-based ROMs for unsteady flow. arXiv, PoF.</p>
             </div>
             <div className="card">
-              <div className="badge badge-coral" style={{ marginBottom: '12px' }}>Thermal Systems</div>
+              <div className="badge badge-coral x-mbottom-12px" >Thermal Systems</div>
               <h3>Anomaly Detection via Reconstruction Error</h3>
               <p>
                 An AE trained exclusively on normal operating data learns the manifold of healthy thermal
@@ -1757,7 +1757,7 @@ export function AutoencoderPage() {
               </p>
             </div>
           </div>
-          <h3 style={{ marginTop: '2rem' }}>Structural Health Monitoring: A Detailed Case</h3>
+          <h3 className="x-mtop-2rem" >Structural Health Monitoring: A Detailed Case</h3>
           <div className="card-grid-2">
             <div className="card">
               <p>
@@ -1766,7 +1766,7 @@ export function AutoencoderPage() {
                 reconstruction errors on test signals. This approach has demonstrated up to 35% improvement
                 in damage localization accuracy over conventional signal processing methods.
               </p>
-              <div className="math-block" style={{ fontSize: '13px' }}>
+              <div className="math-block x-fs-13px" >
                 <div className="math-label">ANOMALY SCORE</div>
                 <Tex block tex={String.raw`\text{score}(x) = \|x - D_\theta(E_\phi(x))\|^2`} /> <Tex block tex={String.raw`\text{anomaly}: \quad \text{score}(x) > \tau`} />
               </div>
@@ -1888,7 +1888,7 @@ export function AutoencoderPage() {
               </div>
             </div>
           </div>
-          <h3 style={{ marginTop: '2rem' }}>Computational Cost Analysis</h3>
+          <h3 className="x-mtop-2rem" >Computational Cost Analysis</h3>
           <div className="card-grid-4">
             <div className="metric-card">
               <div className="mval" style={{ color: 'var(--coral)', fontSize: '1.5rem' }}>~hours</div>
@@ -1924,63 +1924,63 @@ export function AutoencoderPage() {
           <div style={{ background: 'var(--bg3)', border: '1px solid var(--border)', borderRadius: '8px', padding: '1.5rem' }}>
             <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center' }}>
               <button className="arch-layer-btn" data-id="input" style={{ background: 'rgba(30,78,156,0.12)', border: '1px solid rgba(30,78,156,0.35)', borderRadius: '6px', padding: '10px 14px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
-                <div style={{ fontWeight: '600', marginBottom: '3px' }}>Input</div>
+                <div className="x-fw-600_mbottom-3px" >Input</div>
                 <div style={{ color: 'var(--text3)', fontSize: '10px' }}>64×64×5</div>
               </button>
               <div style={{ color: 'var(--text3)', fontSize: '14px' }}>→</div>
               <div style={{ border: '1px dashed rgba(30,78,156,0.25)', borderRadius: '8px', padding: '8px 10px', display: 'flex', gap: '6px', alignItems: 'center' }}>
                 <div style={{ fontSize: '10px', color: 'var(--accent)', textTransform: 'uppercase', letterSpacing: '0.1em', writingMode: 'vertical-rl', transform: 'rotate(180deg)', paddingRight: '4px' }}>Encoder</div>
                 <button className="arch-layer-btn" data-id="ec1" style={{ background: 'rgba(30,78,156,0.09)', border: '1px solid rgba(30,78,156,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
-                  <div style={{ fontWeight: '600', marginBottom: '2px' }}>Conv-1</div>
+                  <div className="x-fw-600_mbottom-2px" >Conv-1</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>64×64×32</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>↓</div>
                 <button className="arch-layer-btn" data-id="mp1" style={{ background: 'rgba(85,91,110,0.1)', border: '1px solid rgba(85,91,110,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--text2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
-                  <div style={{ fontWeight: '600', marginBottom: '2px' }}>Pool-1</div>
+                  <div className="x-fw-600_mbottom-2px" >Pool-1</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>32×32×32</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>→</div>
                 <button className="arch-layer-btn" data-id="ec2" style={{ background: 'rgba(30,78,156,0.09)', border: '1px solid rgba(30,78,156,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
-                  <div style={{ fontWeight: '600', marginBottom: '2px' }}>Conv-2</div>
+                  <div className="x-fw-600_mbottom-2px" >Conv-2</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>32×32×64</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>↓</div>
                 <button className="arch-layer-btn" data-id="mp2" style={{ background: 'rgba(85,91,110,0.1)', border: '1px solid rgba(85,91,110,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--text2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
-                  <div style={{ fontWeight: '600', marginBottom: '2px' }}>Pool-2</div>
+                  <div className="x-fw-600_mbottom-2px" >Pool-2</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>16×16×64</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>→</div>
                 <button className="arch-layer-btn" data-id="ec3" style={{ background: 'rgba(30,78,156,0.09)', border: '1px solid rgba(30,78,156,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--accent2)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
-                  <div style={{ fontWeight: '600', marginBottom: '2px' }}>Conv-3</div>
+                  <div className="x-fw-600_mbottom-2px" >Conv-3</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>16×16×128</div>
                 </button>
               </div>
               <div style={{ color: 'var(--text3)', fontSize: '14px' }}>→</div>
               <button className="arch-layer-btn" data-id="bn" style={{ background: 'rgba(168,134,26,0.12)', border: '2px solid rgba(168,134,26,0.5)', borderRadius: '6px', padding: '10px 14px', cursor: 'pointer', color: 'var(--gold)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
-                <div style={{ fontWeight: '600', marginBottom: '3px' }}>Bottleneck</div>
+                <div className="x-fw-600_mbottom-3px" >Bottleneck</div>
                 <div style={{ fontSize: '10px', color: 'rgba(168,134,26,0.6)' }}>8×8×128</div>
               </button>
               <div style={{ color: 'var(--text3)', fontSize: '14px' }}>→</div>
               <div style={{ border: '1px dashed rgba(46,125,79,0.25)', borderRadius: '8px', padding: '8px 10px', display: 'flex', gap: '6px', alignItems: 'center' }}>
                 <div style={{ fontSize: '10px', color: 'var(--teal)', textTransform: 'uppercase', letterSpacing: '0.1em', writingMode: 'vertical-rl', transform: 'rotate(180deg)', paddingRight: '4px' }}>Decoder</div>
                 <button className="arch-layer-btn" data-id="dc1" style={{ background: 'rgba(46,125,79,0.08)', border: '1px solid rgba(46,125,79,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--teal)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
-                  <div style={{ fontWeight: '600', marginBottom: '2px' }}>ConvT-1</div>
+                  <div className="x-fw-600_mbottom-2px" >ConvT-1</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>16×16×128</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>→</div>
                 <button className="arch-layer-btn" data-id="dc2" style={{ background: 'rgba(46,125,79,0.08)', border: '1px solid rgba(46,125,79,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--teal)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
-                  <div style={{ fontWeight: '600', marginBottom: '2px' }}>ConvT-2</div>
+                  <div className="x-fw-600_mbottom-2px" >ConvT-2</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>32×32×64</div>
                 </button>
                 <div style={{ color: 'var(--text3)', fontSize: '12px' }}>→</div>
                 <button className="arch-layer-btn" data-id="dc3" style={{ background: 'rgba(46,125,79,0.08)', border: '1px solid rgba(46,125,79,0.25)', borderRadius: '5px', padding: '8px 12px', cursor: 'pointer', color: 'var(--teal)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
-                  <div style={{ fontWeight: '600', marginBottom: '2px' }}>ConvT-3</div>
+                  <div className="x-fw-600_mbottom-2px" >ConvT-3</div>
                   <div style={{ color: 'var(--text3)', fontSize: '10px' }}>64×64×32</div>
                 </button>
               </div>
               <div style={{ color: 'var(--text3)', fontSize: '14px' }}>→</div>
               <button className="arch-layer-btn" data-id="output" style={{ background: 'rgba(179,56,44,0.1)', border: '1px solid rgba(179,56,44,0.35)', borderRadius: '6px', padding: '10px 14px', cursor: 'pointer', color: 'var(--coral)', fontFamily: '\'Hanken Grotesk\', system-ui, sans-serif', fontSize: '11px', transition: 'all 0.2s' }}>
-                <div style={{ fontWeight: '600', marginBottom: '3px' }}>Output</div>
+                <div className="x-fw-600_mbottom-3px" >Output</div>
                 <div style={{ fontSize: '10px', color: 'rgba(179,56,44,0.6)' }}>64×64×1</div>
               </button>
             </div>
@@ -2009,7 +2009,7 @@ export function AutoencoderPage() {
           was trained on. Each sample pairs a set of structural boundary conditions (loads and constraints)
           with the FEM-computed optimal topology.
         </p>
-        <div className="callout info" style={{ marginBottom: '2rem' }}>
+        <div className="callout info x-mbottom-2rem" >
           <p>
             <strong className="accent">Reading the plots:</strong>
             {" "}
@@ -2018,13 +2018,13 @@ export function AutoencoderPage() {
             the FEM solver. The topology (rightmost panel) is what the CAE network predicts.
           </p>
         </div>
-        <div style={{ marginBottom: '2.5rem' }}>
+        <div className="x-mbottom-2-5rem" >
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '10px' }}>
-            <span className="badge badge-blue" style={{ fontSize: '11px', padding: '4px 12px' }}>Sample ID 173</span>
+            <span className="badge badge-blue x-fs-11px_p4px-12px" >Sample ID 173</span>
             {" "}
             <span style={{ fontSize: '13px', color: 'var(--text2)' }}>64×64 domain  ·  load array shape: (64, 64, 2)  ·  topology shape: (64, 64)</span>
           </div>
-          <div style={{ border: '1.5px solid var(--border)', borderRadius: '8px', overflow: 'hidden', background: 'var(--bg3)' }}>
+          <div className="x-3" >
             <img src="/projects/images/autoencoder-37ae0b6d.webp" alt="Sample 173: load channels and optimal topology" style={{ width: '100%', display: 'block', borderRadius: '6px' }} />
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '0', marginTop: '6px' }}>
@@ -2034,13 +2034,13 @@ export function AutoencoderPage() {
             <div style={{ textAlign: 'center', fontSize: '11px', color: 'var(--teal)', fontWeight: '600', padding: '4px' }}>FEM Optimal Topology ← CAE predicts this</div>
           </div>
         </div>
-        <div style={{ marginBottom: '2.5rem' }}>
+        <div className="x-mbottom-2-5rem" >
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '10px' }}>
-            <span className="badge badge-teal" style={{ fontSize: '11px', padding: '4px 12px' }}>Sample ID 6050</span>
+            <span className="badge badge-teal x-fs-11px_p4px-12px" >Sample ID 6050</span>
             {" "}
             <span style={{ fontSize: '13px', color: 'var(--text2)' }}>Different load configuration (note the change in topology structure)</span>
           </div>
-          <div style={{ border: '1.5px solid var(--border)', borderRadius: '8px', overflow: 'hidden', background: 'var(--bg3)' }}>
+          <div className="x-3" >
             <img src="/projects/images/autoencoder-5c91b4da.webp" alt="Sample 6050: load channels and optimal topology" style={{ width: '100%', display: 'block', borderRadius: '6px' }} />
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '0', marginTop: '6px' }}>
@@ -2050,13 +2050,13 @@ export function AutoencoderPage() {
             <div style={{ textAlign: 'center', fontSize: '11px', color: 'var(--teal)', fontWeight: '600', padding: '4px' }}>FEM Optimal Topology ← CAE predicts this</div>
           </div>
         </div>
-        <div style={{ marginBottom: '1rem' }}>
+        <div className="x-mbottom-1rem" >
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '10px' }}>
-            <span className="badge badge-gold" style={{ fontSize: '11px', padding: '4px 12px' }}>Constraint Channels · Sample 6050</span>
+            <span className="badge badge-gold x-fs-11px_p4px-12px" >Constraint Channels · Sample 6050</span>
             {" "}
             <span style={{ fontSize: '13px', color: 'var(--text2)' }}>The 3-channel prescribed fraction (PF) array, with volume fraction confirmed at 44%</span>
           </div>
-          <div style={{ border: '1.5px solid var(--border)', borderRadius: '8px', overflow: 'hidden', background: 'var(--bg3)' }}>
+          <div className="x-3" >
             <img src="/projects/images/autoencoder-4e1096bb.webp" alt="PF constraint channels for sample 6050" style={{ width: '100%', display: 'block', borderRadius: '6px' }} />
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '0', marginTop: '6px' }}>
@@ -2065,7 +2065,7 @@ export function AutoencoderPage() {
             <div style={{ textAlign: 'center', fontSize: '11px', color: 'var(--text3)', padding: '4px' }}>Ch. 2: Physics constraint field</div>
           </div>
         </div>
-        <div className="callout" style={{ marginTop: '1.5rem' }}>
+        <div className="callout x-mtop-1-5rem" >
           <p>
             <strong className="teal">Why these examples matter:</strong>
             {" "}
@@ -2103,7 +2103,7 @@ export function AutoencoderPage() {
         <div className="chart-wrap" style={{ height: '260px' }}>
           <canvas id="hp-chart" role="img" aria-label="Bar chart showing hyperparameter sensitivity analysis">Hyperparameter sensitivity chart.</canvas>
         </div>
-        <div className="card-grid-3" style={{ marginTop: '1.5rem' }}>
+        <div className="card-grid-3 x-mtop-1-5rem" >
           <div className="card">
             <h3>Learning Rate</h3>
             <p>
@@ -2111,7 +2111,7 @@ export function AutoencoderPage() {
               5 epochs. Too high (1e-2) and the optimizer diverges. The chosen 5×10⁻⁴ sits at the sweet
               spot, typical for Adam on image-to-image tasks.
             </p>
-            <div className="math-block" style={{ fontSize: '13px' }}>
+            <div className="math-block x-fs-13px" >
               <div className="math-label">OPTIMAL RANGE</div>
               <Tex block tex={String.raw`\eta^\star \approx 5 \times 10^{-4}`} />
             </div>
@@ -2176,25 +2176,25 @@ export function AutoencoderPage() {
                 <span>Solid (VF=0.4)</span>
                 <span>40%</span>
               </div>
-              <div className="prog-bar" style={{ height: '12px' }}>
+              <div className="prog-bar x-height-12px" >
                 <div className="prog-fill" style={{ width: '40%', background: 'var(--gold)' }}></div>
               </div>
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '12px', color: 'var(--text3)', margin: '6px 0 4px' }}>
                 <span>Void</span>
                 <span>60%</span>
               </div>
-              <div className="prog-bar" style={{ height: '12px' }}>
+              <div className="prog-bar x-height-12px" >
                 <div className="prog-fill" style={{ width: '60%', background: 'var(--text3)' }}></div>
               </div>
             </div>
-            <p style={{ fontSize: '13px' }}>
+            <p className="x-fs-13px" >
               A naive model predicting &quot;all void&quot; achieves 60% pixel accuracy, a deceptive score.
               MSE would reward this. Dice loss would penalize it severely (DSC = 0).
             </p>
           </div>
           <div className="card">
             <h3>Loss Function Comparison</h3>
-            <div style={{ overflowX: "auto" }}>
+            <div className="x-overflow-x-auto" >
               <table>
               <thead>
                 <tr>
@@ -2208,21 +2208,21 @@ export function AutoencoderPage() {
                   <td>
                     <span className="badge badge-coral">MSE</span>
                   </td>
-                  <td className="mono" style={{ fontSize: '11px' }}><Tex tex={String.raw`\|y - \hat{y}\|^2 / N`} /></td>
+                  <td className="mono x-fs-11px" ><Tex tex={String.raw`\|y - \hat{y}\|^2 / N`} /></td>
                   <td className="coral">Poor: dominated by majority class</td>
                 </tr>
                 <tr>
                   <td>
                     <span className="badge badge-blue">BCE</span>
                   </td>
-                  <td className="mono" style={{ fontSize: '11px' }}><Tex tex={String.raw`-[\,y \log \hat{y} + (1-y) \log (1-\hat{y})\,]`} /></td>
+                  <td className="mono x-fs-11px" ><Tex tex={String.raw`-[\,y \log \hat{y} + (1-y) \log (1-\hat{y})\,]`} /></td>
                   <td style={{ color: 'var(--gold)' }}>Moderate: penalizes confident errors</td>
                 </tr>
                 <tr>
                   <td>
                     <span className="badge badge-teal">Dice</span>
                   </td>
-                  <td className="mono" style={{ fontSize: '11px' }}><Tex tex={String.raw`1 - 2|y \cap \hat{y}| \,/\, (|y| + |\hat{y}|)`} /></td>
+                  <td className="mono x-fs-11px" ><Tex tex={String.raw`1 - 2|y \cap \hat{y}| \,/\, (|y| + |\hat{y}|)`} /></td>
                   <td className="teal">Excellent: region-based overlap</td>
                 </tr>
               </tbody>
@@ -2230,7 +2230,7 @@ export function AutoencoderPage() {
             </div>
           </div>
         </div>
-        <h3 style={{ marginTop: '2rem' }}>Differentiability and Gradient Flow</h3>
+        <h3 className="x-mtop-2rem" >Differentiability and Gradient Flow</h3>
         <div className="card-grid-2">
           <div className="card">
             <p>
@@ -2242,7 +2242,7 @@ export function AutoencoderPage() {
               <div className="math-label">DICE GRADIENT (SOFT)</div>
               <Tex block tex={String.raw`\frac{\partial \mathcal{L}_\text{Dice}}{\partial \hat{y}_{ij}} = -2 \cdot \frac{y_{ij}(\sum \hat{y} + \sum y + \varepsilon) - \sum(y \cdot \hat{y})}{(\sum y + \sum \hat{y} + \varepsilon)^2}`} />
             </div>
-            <p style={{ fontSize: '13px' }}>
+            <p className="x-fs-13px" >
               This gradient is non-zero only when the prediction differs from the target, and larger for
               pixels that are in the ground-truth positive set, which is exactly the right inductive bias
               for structural topology.
@@ -2255,11 +2255,11 @@ export function AutoencoderPage() {
               are all-zero (empty topology). It also provides a regularization effect: without <Tex tex={String.raw`\varepsilon`} />, gradients
               can become very large when the denominator is small.
             </p>
-            <div className="math-block" style={{ fontSize: '13px' }}>
+            <div className="math-block x-fs-13px" >
               <div className="math-label">SMOOTH DICE (IMPLEMENTED)</div>
               <Tex block tex={String.raw`\text{DSC}_\varepsilon = \frac{2\sum|y \cdot \hat{y}| + \varepsilon}{\sum y + \sum \hat{y} + \varepsilon}, \quad \varepsilon = 1`} />
             </div>
-            <p style={{ fontSize: '13px' }}>
+            <p className="x-fs-13px" >
               Note the absolute value <Tex tex={String.raw`|y \cdot \hat{y}|`} /> in the implementation; this ensures stability when activations
               are continuous and not perfectly binary during training (before threshold application at
               inference).

@@ -71,22 +71,22 @@ export function GnnPage() {
             <div className="small">Final Model MAPE</div>
           </div>
         </div>
-        <div className="grid-2" style={{ marginBottom: '2rem' }}>
+        <div className="grid-2 x-mbottom-2rem" >
           <div className="card">
-            <h3 style={{ color: 'var(--blue)', marginBottom: '.9rem', fontSize: '1.02rem', fontWeight: '700' }}>The Core Problem</h3>
-            <p style={{ fontSize: '.9rem', color: 'var(--mid)', marginBottom: '.7rem' }}>
+            <h3 className="x-c-blue_mbottom-9rem_fs-1-02rem_fw-700" >The Core Problem</h3>
+            <p className="x-fs-9rem_c-mid_mbottom-7rem" >
               OSRM treats every trip as independent. It has no concept of whether a hub is a structural
               chokepoint, whether a corridor has historically run 3× over estimate, or whether Friday
               evenings are consistently worse than Tuesday mornings.
             </p>
-            <p style={{ fontSize: '.9rem', color: 'var(--mid)' }}>
+            <p className="x-fs-9rem_c-mid" >
               The result: systematic ETA underestimation, missed SLAs, and capacity planning failures that
               cascade across the entire network.
             </p>
           </div>
           <div className="card">
-            <h3 style={{ color: 'var(--blue)', marginBottom: '.9rem', fontSize: '1.02rem', fontWeight: '700' }}>The Graph Approach</h3>
-            <p style={{ fontSize: '.9rem', color: 'var(--mid)', marginBottom: '.7rem' }}>
+            <h3 className="x-c-blue_mbottom-9rem_fs-1-02rem_fw-700" >The Graph Approach</h3>
+            <p className="x-fs-9rem_c-mid_mbottom-7rem" >
               We model the logistics network as a directed graph
               {" "}
               <strong>G = (V, E)</strong>
@@ -94,7 +94,7 @@ export function GnnPage() {
               where nodes are facilities and edges are corridors. A Graph Attention Network learns which
               neighbours matter most for predicting delay at any given hub.
             </p>
-            <p style={{ fontSize: '.9rem', color: 'var(--mid)' }}>
+            <p className="x-fs-9rem_c-mid" >
               This spatial awareness: knowing
               {" "}
               <em>where</em>
@@ -148,7 +148,7 @@ export function GnnPage() {
           Before building any model, we need to understand where OSRM fails, what drives delay, and how the
           network is structured geographically and temporally.
         </div>
-        <div className="grid-2" style={{ marginBottom: '1.5rem' }}>
+        <div className="grid-2 x-mbottom-1-5rem" >
           <div className="chart-wrap">
             <div className="chart-title">Delivery Factor Distribution</div>
             <div className="chart-sub">
@@ -169,7 +169,7 @@ export function GnnPage() {
             <RouteFactorChartChart />
           </div>
         </div>
-        <div className="chart-wrap" style={{ marginBottom: '1.5rem' }}>
+        <div className="chart-wrap x-mbottom-1-5rem" >
           <div className="chart-title">OSRM vs Actual Time Distribution (Percentiles)</div>
           <div className="chart-sub">
             OSRM consistently underestimates actual delivery time across all percentiles. The gap widens
@@ -181,26 +181,26 @@ export function GnnPage() {
             </div>
             <div style={{ width: '310px', flexShrink: '0', display: 'flex', flexDirection: 'column', gap: '.6rem' }}>
               <div style={{ padding: '.8rem 1rem', background: '#F8E3E0', borderLeft: '4px solid #B3382C', borderRadius: '0 8px 8px 0' }}>
-                <div style={{ fontSize: '.8rem', fontWeight: '700', color: '#8E2A20', marginBottom: '.2rem' }}>P25: Bottom Quarter of Trips</div>
-                <p style={{ fontSize: '.77rem', color: '#3A4358', lineHeight: '1.5' }}>OSRM: 18 mins. Actual: 32 mins. Even the fastest quarter of trips run 78% over estimate.</p>
+                <div className="x-fs-8rem_fw-700_c-8e2a20_mbottom-2rem" >P25: Bottom Quarter of Trips</div>
+                <p className="x-fs-77rem_c-3a4358_line-height-1-5" >OSRM: 18 mins. Actual: 32 mins. Even the fastest quarter of trips run 78% over estimate.</p>
               </div>
               <div style={{ padding: '.8rem 1rem', background: '#FBEFE3', borderLeft: '4px solid #A85F0C', borderRadius: '0 8px 8px 0' }}>
                 <div style={{ fontSize: '.8rem', fontWeight: '700', color: '#8A6D12', marginBottom: '.2rem' }}>P50: The Median Trip</div>
-                <p style={{ fontSize: '.77rem', color: '#3A4358', lineHeight: '1.5' }}>
+                <p className="x-fs-77rem_c-3a4358_line-height-1-5" >
                   OSRM: 35 mins. Actual: 68 mins. A typical trip takes nearly twice the estimate, directly
                   causing SLA misses at scale.
                 </p>
               </div>
               <div style={{ padding: '.8rem 1rem', background: '#F8E3E0', borderLeft: '4px solid #8E2A20', borderRadius: '0 8px 8px 0' }}>
-                <div style={{ fontSize: '.8rem', fontWeight: '700', color: '#8E2A20', marginBottom: '.2rem' }}>P75 and P90: Slow Trips</div>
-                <p style={{ fontSize: '.77rem', color: '#3A4358', lineHeight: '1.5' }}>
+                <div className="x-fs-8rem_fw-700_c-8e2a20_mbottom-2rem" >P75 and P90: Slow Trips</div>
+                <p className="x-fs-77rem_c-3a4358_line-height-1-5" >
                   OSRM: 72 and 130 mins. Actual: 145 and 285 mins. Delays compound — late trips get far
                   later than OSRM accounts for.
                 </p>
               </div>
               <div style={{ padding: '.8rem 1rem', background: '#E8EEF9', borderLeft: '4px solid #1E4E9C', borderRadius: '0 8px 8px 0' }}>
                 <div style={{ fontSize: '.8rem', fontWeight: '700', color: '#163C7A', marginBottom: '.2rem' }}>Why the Model Is Necessary</div>
-                <p style={{ fontSize: '.77rem', color: '#3A4358', lineHeight: '1.5' }}>
+                <p className="x-fs-77rem_c-3a4358_line-height-1-5" >
                   When 50% of trips exceed OSRM by 2x, half your deliveries miss their SLA window.
                   Predicting the actual factor turns SLA accuracy from a guess into a calculation.
                 </p>
@@ -208,7 +208,7 @@ export function GnnPage() {
             </div>
           </div>
         </div>
-        <div className="chart-wrap" style={{ marginBottom: '1.5rem' }}>
+        <div className="chart-wrap x-mbottom-1-5rem" >
           <div className="chart-title">Delay Factor by Departure Hour</div>
           <div className="chart-sub">
             Night departures (10PM–5AM) show systematically higher delay factors. Early morning windows
@@ -216,7 +216,7 @@ export function GnnPage() {
           </div>
           <HourlyFactorChart height={220} />
         </div>
-        <div className="grid-2" style={{ marginBottom: '1.5rem' }}>
+        <div className="grid-2 x-mbottom-1-5rem" >
           <div className="chart-wrap">
             <div className="chart-title">Top States by Trip Volume</div>
             <div className="chart-sub">
@@ -239,24 +239,24 @@ export function GnnPage() {
           <h3 style={{ color: 'var(--blue)', marginBottom: '1rem', fontSize: '.95rem', fontWeight: '700' }}>Key EDA Findings</h3>
           <div className="grid-3">
             <div>
-              <div style={{ fontWeight: '700', color: 'var(--blue)', marginBottom: '.35rem', fontSize: '.88rem' }}>⚠️ Severe Right Skew in Factor</div>
-              <p style={{ fontSize: '.83rem', color: 'var(--mid)' }}>
+              <div className="x-fw-700_c-blue_mbottom-35rem_fs-88rem" >⚠️ Severe Right Skew in Factor</div>
+              <p className="x-fs-83rem_c-mid" >
                 Most trips cluster between 1.2–2.5×, but outliers extend beyond 30×. Extreme cases reflect
                 facility breakdowns, route closures, or OSRM miscalibration: not noise. Huber loss was
                 chosen specifically for robustness against these outliers.
               </p>
             </div>
             <div>
-              <div style={{ fontWeight: '700', color: 'var(--blue)', marginBottom: '.35rem', fontSize: '.88rem' }}>🕐 Real Temporal Signal</div>
-              <p style={{ fontSize: '.83rem', color: 'var(--mid)' }}>
+              <div className="x-fw-700_c-blue_mbottom-35rem_fs-88rem" >🕐 Real Temporal Signal</div>
+              <p className="x-fs-83rem_c-mid" >
                 Night departures show consistently higher delay. A simple integer hour encoding would fail
                 (23 and 0 appear maximally different when they&apos;re adjacent). This motivated the cyclic
                 sine/cosine encoding used in the final model.
               </p>
             </div>
             <div>
-              <div style={{ fontWeight: '700', color: 'var(--blue)', marginBottom: '.35rem', fontSize: '.88rem' }}>🗺️ Geographic Concentration Risk</div>
-              <p style={{ fontSize: '.83rem', color: 'var(--mid)' }}>
+              <div className="x-fw-700_c-blue_mbottom-35rem_fs-88rem" >🗺️ Geographic Concentration Risk</div>
+              <p className="x-fs-83rem_c-mid" >
                 Maharashtra, Karnataka, and Gujarat account for a disproportionate share of both volume and
                 delay incidents. This concentration means hub-level structural analysis: not just trip-level
                 features: is essential for meaningful SLA management.
@@ -273,47 +273,47 @@ export function GnnPage() {
           The logistics network is modelled as a directed weighted graph G = (V, E): facilities as nodes,
           corridors as edges: capturing spatial dependencies that tabular models completely ignore.
         </div>
-        <div className="grid-2" style={{ marginBottom: '1.5rem' }}>
+        <div className="grid-2 x-mbottom-1-5rem" >
           <div>
-            <div className="card" style={{ marginBottom: '1rem' }}>
-              <h3 style={{ color: 'var(--blue)', marginBottom: '.8rem', fontSize: '.92rem', fontWeight: '700' }}>📍 Node Features (per facility): dim: 4</h3>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '.45rem' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '.84rem', padding: '.4rem .6rem', background: 'var(--bg)', borderRadius: '6px' }}>
-                  <span style={{ color: 'var(--muted)' }}>Source Degree</span>
-                  <span style={{ fontWeight: '600', color: 'var(--dark)' }}>Distinct destinations served</span>
+            <div className="card x-mbottom-1rem" >
+              <h3 className="x-c-blue_mbottom-8rem_fs-92rem_fw-700" >📍 Node Features (per facility): dim: 4</h3>
+              <div className="x-display-flex_flex-direction-column_gap-45rem" >
+                <div className="x-1" >
+                  <span className="x-c-muted" >Source Degree</span>
+                  <span className="x-fw-600_c-dark" >Distinct destinations served</span>
                 </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '.84rem', padding: '.4rem .6rem', background: 'var(--bg)', borderRadius: '6px' }}>
-                  <span style={{ color: 'var(--muted)' }}>Destination Degree</span>
-                  <span style={{ fontWeight: '600', color: 'var(--dark)' }}>Distinct sources feeding in</span>
+                <div className="x-1" >
+                  <span className="x-c-muted" >Destination Degree</span>
+                  <span className="x-fw-600_c-dark" >Distinct sources feeding in</span>
                 </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '.84rem', padding: '.4rem .6rem', background: 'var(--bg)', borderRadius: '6px' }}>
-                  <span style={{ color: 'var(--muted)' }}>Mode Source Factor</span>
-                  <span style={{ fontWeight: '600', color: 'var(--dark)' }}>Modal outbound delay ratio</span>
+                <div className="x-1" >
+                  <span className="x-c-muted" >Mode Source Factor</span>
+                  <span className="x-fw-600_c-dark" >Modal outbound delay ratio</span>
                 </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '.84rem', padding: '.4rem .6rem', background: 'var(--bg)', borderRadius: '6px' }}>
-                  <span style={{ color: 'var(--muted)' }}>Mode Dest. Factor</span>
-                  <span style={{ fontWeight: '600', color: 'var(--dark)' }}>Modal inbound delay ratio</span>
+                <div className="x-1" >
+                  <span className="x-c-muted" >Mode Dest. Factor</span>
+                  <span className="x-fw-600_c-dark" >Modal inbound delay ratio</span>
                 </div>
               </div>
             </div>
             <div className="card">
-              <h3 style={{ color: 'var(--blue)', marginBottom: '.8rem', fontSize: '.92rem', fontWeight: '700' }}>🛤️ Edge Features (per corridor): dim: 4</h3>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '.45rem' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '.84rem', padding: '.4rem .6rem', background: 'var(--bg)', borderRadius: '6px' }}>
-                  <span style={{ color: 'var(--muted)' }}>Mode Distance Factor</span>
-                  <span style={{ fontWeight: '600', color: 'var(--dark)' }}>Actual vs OSRM distance ratio</span>
+              <h3 className="x-c-blue_mbottom-8rem_fs-92rem_fw-700" >🛤️ Edge Features (per corridor): dim: 4</h3>
+              <div className="x-display-flex_flex-direction-column_gap-45rem" >
+                <div className="x-1" >
+                  <span className="x-c-muted" >Mode Distance Factor</span>
+                  <span className="x-fw-600_c-dark" >Actual vs OSRM distance ratio</span>
                 </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '.84rem', padding: '.4rem .6rem', background: 'var(--bg)', borderRadius: '6px' }}>
-                  <span style={{ color: 'var(--muted)' }}>Mode Time Factor</span>
-                  <span style={{ fontWeight: '600', color: 'var(--dark)' }}>Actual vs OSRM time ratio</span>
+                <div className="x-1" >
+                  <span className="x-c-muted" >Mode Time Factor</span>
+                  <span className="x-fw-600_c-dark" >Actual vs OSRM time ratio</span>
                 </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '.84rem', padding: '.4rem .6rem', background: 'var(--bg)', borderRadius: '6px' }}>
-                  <span style={{ color: 'var(--muted)' }}>Segment Variance</span>
-                  <span style={{ fontWeight: '600', color: 'var(--dark)' }}>Delay variance across segments</span>
+                <div className="x-1" >
+                  <span className="x-c-muted" >Segment Variance</span>
+                  <span className="x-fw-600_c-dark" >Delay variance across segments</span>
                 </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '.84rem', padding: '.4rem .6rem', background: 'var(--bg)', borderRadius: '6px' }}>
-                  <span style={{ color: 'var(--muted)' }}>Trip Count</span>
-                  <span style={{ fontWeight: '600', color: 'var(--dark)' }}>Historical volume on corridor</span>
+                <div className="x-1" >
+                  <span className="x-c-muted" >Trip Count</span>
+                  <span className="x-fw-600_c-dark" >Historical volume on corridor</span>
                 </div>
               </div>
             </div>
@@ -327,7 +327,7 @@ export function GnnPage() {
             <DegreeChartChart />
           </div>
         </div>
-        <div className="chart-wrap" style={{ marginBottom: '1.5rem' }}>
+        <div className="chart-wrap x-mbottom-1-5rem" >
           <div className="chart-title">Interactive Network Visualisation: Top Hubs by Betweenness Centrality</div>
           <div className="chart-sub">
             Node size = betweenness centrality (structural importance). Node colour = delay risk (red =
@@ -344,7 +344,7 @@ export function GnnPage() {
               Medium Risk Hub
             </div>
             <div className="legend-item">
-              <div className="legend-dot" style={{ background: '#2E7D4F' }}></div>
+              <div className="legend-dot x-bg-2e7d4f" ></div>
               Low Risk Hub
             </div>
             <div className="legend-item">
@@ -357,7 +357,7 @@ export function GnnPage() {
             </div>
           </div>
         </div>
-        <div className="grid-2" style={{ marginBottom: '1.5rem' }}>
+        <div className="grid-2 x-mbottom-1-5rem" >
           <div className="chart-wrap">
             <div className="chart-title">Top 10 Bottleneck Hubs: Composite Risk Score</div>
             <div className="chart-sub">
@@ -368,12 +368,12 @@ export function GnnPage() {
           </div>
           <div className="card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: '.5rem' }}>
             <h4 style={{ color: 'var(--blue)', fontSize: '.88rem', fontWeight: '700', marginBottom: '.3rem' }}>What is Betweenness Centrality?</h4>
-            <p style={{ fontSize: '.82rem', color: 'var(--mid)' }}>
+            <p className="x-fs-82rem_c-mid" >
               Betweenness centrality measures how often a hub lies on the shortest path between other hubs
               in the network. A hub with high betweenness is a structural junction: many routes pass through
               it. If it slows down, many downstream deliveries slow down too.
             </p>
-            <p style={{ fontSize: '.82rem', color: 'var(--mid)' }}>
+            <p className="x-fs-82rem_c-mid" >
               The composite risk score multiplies this structural importance by the hub&apos;s actual
               historical delay factor. A hub that is both central AND slow is the highest-priority target
               for intervention.
@@ -381,7 +381,7 @@ export function GnnPage() {
             <div style={{ marginTop: '.5rem', padding: '.8rem', background: 'var(--light)', borderRadius: '8px', fontSize: '.82rem', color: 'var(--blue)', fontWeight: '600' }}>IND712311AAA: betweenness 0.148, delay factor 3.0x: risk score 0.443 (highest in network)</div>
           </div>
         </div>
-        <div style={{ marginBottom: '2rem' }}>
+        <div className="x-mbottom-2rem" >
           <div className="chart-wrap">
             <div className="chart-title">Betweenness Centrality vs Delay Factor: Hub Risk Quadrant</div>
             <div className="chart-sub">
@@ -393,28 +393,28 @@ export function GnnPage() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: '.75rem', marginTop: '1.25rem' }}>
               <div style={{ padding: '.85rem 1rem', background: '#F8E3E0', borderTop: '4px solid #B3382C', borderRadius: '8px 8px 0 0' }}>
                 <div style={{ fontSize: '.78rem', fontWeight: '700', color: '#B3382C', marginBottom: '.25rem' }}>Top-Right: Critical Priority</div>
-                <p style={{ fontSize: '.76rem', color: '#3A4358', lineHeight: '1.5' }}>
+                <p className="x-fs-76rem_c-3a4358_line-height-1-5" >
                   High betweenness AND high delay. Structurally central and operationally slow. Disruptions
                   here propagate farthest. Highest-priority for investment.
                 </p>
               </div>
               <div style={{ padding: '.85rem 1rem', background: '#FBEFE3', borderTop: '4px solid #A85F0C', borderRadius: '8px 8px 0 0' }}>
                 <div style={{ fontSize: '.78rem', fontWeight: '700', color: '#A85F0C', marginBottom: '.25rem' }}>Top-Left: Localised Delay</div>
-                <p style={{ fontSize: '.76rem', color: '#3A4358', lineHeight: '1.5' }}>
+                <p className="x-fs-76rem_c-3a4358_line-height-1-5" >
                   High delay, low centrality. Impact is contained to nearby corridors. Operational fixes
                   (staffing, scheduling) work better than infrastructure here.
                 </p>
               </div>
               <div style={{ padding: '.85rem 1rem', background: '#E8EEF9', borderTop: '4px solid #1E4E9C', borderRadius: '8px 8px 0 0' }}>
                 <div style={{ fontSize: '.78rem', fontWeight: '700', color: '#1E4E9C', marginBottom: '.25rem' }}>Bottom-Right: Latent Risk</div>
-                <p style={{ fontSize: '.76rem', color: '#3A4358', lineHeight: '1.5' }}>
+                <p className="x-fs-76rem_c-3a4358_line-height-1-5" >
                   High centrality, currently low delay. Most fragile category: if delay rises here,
                   network-wide impact follows immediately. Monitor proactively.
                 </p>
               </div>
               <div style={{ padding: '.85rem 1rem', background: '#EAF4EE', borderTop: '4px solid #2E7D4F', borderRadius: '8px 8px 0 0' }}>
                 <div style={{ fontSize: '.78rem', fontWeight: '700', color: '#2E7D4F', marginBottom: '.25rem' }}>Bottom-Left: Low Risk</div>
-                <p style={{ fontSize: '.76rem', color: '#3A4358', lineHeight: '1.5' }}>
+                <p className="x-fs-76rem_c-3a4358_line-height-1-5" >
                   Low centrality and low delay. Peripheral hubs with limited volume performing close to OSRM
                   estimates. Standard monitoring sufficient.
                 </p>
@@ -434,7 +434,7 @@ export function GnnPage() {
         <div className="grid-2">
           <div>
             <h3 style={{ color: 'var(--blue)', marginBottom: '.9rem', fontSize: '.92rem', fontWeight: '700' }}>Final Feature Set (post-BFE)</h3>
-            <div style={{ marginBottom: '1rem' }}>
+            <div className="x-mbottom-1rem" >
               <span className="feat-pill">osrm_time</span>
               <span className="feat-pill">osrm_distance</span>
               {" "}
@@ -462,7 +462,7 @@ export function GnnPage() {
                 maximally different, yet they are adjacent in time. Cyclic encoding solves this:
               </p>
               <div className="math-box">hour_sin = sin(2π · hour / 24) day_sin = sin(2π · day / 7) day_cos = cos(2π · day / 7)</div>
-              <p style={{ fontSize: '.83rem', color: 'var(--mid)' }}>
+              <p className="x-fs-83rem_c-mid" >
                 This ensures 11PM and midnight are mathematically close: critical for capturing overnight
                 departure delay patterns correctly.
               </p>
@@ -486,11 +486,11 @@ export function GnnPage() {
           Three GNN architectures developed iteratively, each addressing a specific limitation of the
           previous. Three tabular baselines provide the benchmark floor.
         </div>
-        <div style={{ marginBottom: '2rem' }}>
+        <div className="x-mbottom-2rem" >
           <div className="iter-card base">
             <span className="iter-badge badge-gray">BASELINES</span>
-            <h4 style={{ fontSize: '.92rem', marginBottom: '.35rem' }}>Linear Regression · Random Forest · XGBoost</h4>
-            <p style={{ fontSize: '.84rem', color: 'var(--mid)' }}>
+            <h4 className="x-fs-92rem_mbottom-35rem" >Linear Regression · Random Forest · XGBoost</h4>
+            <p className="x-fs-84rem_c-mid" >
               Each trip treated as an independent row. No network topology. Best baseline (XGBoost) achieves
               MAE 1.133, MAPE 41.78%, Hit Rate@15% of 29.63%. These establish the floor the graph models
               must beat: and beat convincingly.
@@ -498,8 +498,8 @@ export function GnnPage() {
           </div>
           <div className="iter-card mid">
             <span className="iter-badge badge-blue">ITERATION 1</span>
-            <h4 style={{ fontSize: '.92rem', marginBottom: '.35rem' }}>GCN Baseline: Graph Convolutional Network</h4>
-            <p style={{ fontSize: '.84rem', color: 'var(--mid)' }}>
+            <h4 className="x-fs-92rem_mbottom-35rem" >GCN Baseline: Graph Convolutional Network</h4>
+            <p className="x-fs-84rem_c-mid" >
               First graph model. Introduces spatial awareness by aggregating neighbour features. Key
               limitation: GCN uses fixed, normalised adjacency weights: it cannot distinguish which
               neighbours matter more. Every neighbouring hub is treated equally regardless of how much
@@ -508,8 +508,8 @@ export function GnnPage() {
           </div>
           <div className="iter-card mid">
             <span className="iter-badge badge-blue">ITERATION 2</span>
-            <h4 style={{ fontSize: '.92rem', marginBottom: '.35rem' }}>ST-GAT with Residual Connections: GATv2Conv</h4>
-            <p style={{ fontSize: '.84rem', color: 'var(--mid)' }}>
+            <h4 className="x-fs-92rem_mbottom-35rem" >ST-GAT with Residual Connections: GATv2Conv</h4>
+            <p className="x-fs-84rem_c-mid" >
               Replaces GCN with GATv2Conv, which learns attention coefficients α_ij: the model discovers
               which neighbouring hubs carry more predictive signal for a given prediction. A residual skip
               connection (h_out = GAT(h) + Linear(h_in)) preserves raw spatial features through deep
@@ -518,8 +518,8 @@ export function GnnPage() {
           </div>
           <div className="iter-card active">
             <span className="iter-badge badge-green">DEPLOYED: BEST MODEL</span>
-            <h4 style={{ fontSize: '.92rem', marginBottom: '.35rem' }}>ST-GAT Iteration 3: Full Architecture with Regularisation</h4>
-            <p style={{ fontSize: '.84rem', color: 'var(--mid)' }}>
+            <h4 className="x-fs-92rem_mbottom-35rem" >ST-GAT Iteration 3: Full Architecture with Regularisation</h4>
+            <p className="x-fs-84rem_c-mid" >
               Two GATv2 layers (4 heads → 1 head), residual skip, MLP prediction head. Dropout 0.3 + L2
               weight decay 1e-4. Trained 200 epochs with Huber loss for outlier robustness. Adam optimiser,
               learning rate 1e-3. Achieves MAE 0.713, MAPE 21.11%, Hit Rate@15% of 52.57%: nearly double
@@ -528,8 +528,8 @@ export function GnnPage() {
           </div>
           <div className="iter-card mid">
             <span className="iter-badge badge-blue">ALTERNATIVE ARCHITECTURE</span>
-            <h4 style={{ fontSize: '.92rem', marginBottom: '.35rem' }}>Decoupled GAT-LSTM: Parallel Spatial + Temporal Modelling</h4>
-            <p style={{ fontSize: '.84rem', color: 'var(--mid)' }}>
+            <h4 className="x-fs-92rem_mbottom-35rem" >Decoupled GAT-LSTM: Parallel Spatial + Temporal Modelling</h4>
+            <p className="x-fs-84rem_c-mid" >
               Separates spatial modelling (GATv2) from temporal modelling (LSTM). Despite explicit temporal
               sequence learning, underperforms ST-GAT Iteration 3 (MAE 0.789 vs 0.713). Conclusion: for this
               dataset, cyclic feature encoding captures temporal signal better than an LSTM: the sequence is
@@ -539,22 +539,22 @@ export function GnnPage() {
         </div>
         <div className="grid-2">
           <div>
-            <h3 style={{ color: 'var(--blue)', marginBottom: '1rem', fontSize: '.92rem', fontWeight: '700' }}>Deployed Architecture: ST-GAT Iteration 3</h3>
+            <h3 className="x-c-blue_mbottom-1rem_fs-92rem_fw-700" >Deployed Architecture: ST-GAT Iteration 3</h3>
             <div className="arch-block" style={{ background: 'var(--blue)' }}>
               <div className="arch-label">Input</div>
               <div className="arch-detail">Node features (4-dim) · Edge attributes (4-dim) · Trip features (8-dim)</div>
             </div>
-            <div style={{ padding: '.3rem 1.2rem', fontSize: '.8rem', color: 'var(--muted)' }}>↓ graph message passing with learned attention</div>
-            <div className="arch-block" style={{ background: 'var(--accent)', marginLeft: '1.2rem' }}>
+            <div className="x-p3rem-1-2rem_fs-8rem_c-muted" >↓ graph message passing with learned attention</div>
+            <div className="arch-block x-bg-accent_mleft-1-2rem" >
               <div className="arch-label">GATv2Conv Layer 1</div>
               <div className="arch-detail">4 attention heads · concat=True → 64 × 4 = 256 dim</div>
             </div>
             <div style={{ padding: '.3rem 2.4rem', fontSize: '.8rem', color: 'var(--muted)' }}>↓ + skip connection from input (Linear 4→64)</div>
-            <div className="arch-block" style={{ background: 'var(--accent)', marginLeft: '1.2rem' }}>
+            <div className="arch-block x-bg-accent_mleft-1-2rem" >
               <div className="arch-label">GATv2Conv Layer 2</div>
               <div className="arch-detail">1 attention head · concat=False → 64 dim · ReLU</div>
             </div>
-            <div style={{ padding: '.3rem 1.2rem', fontSize: '.8rem', color: 'var(--muted)' }}>↓ extract src &amp; dst hub embeddings → concat with trip features</div>
+            <div className="x-p3rem-1-2rem_fs-8rem_c-muted" >↓ extract src &amp; dst hub embeddings → concat with trip features</div>
             <div className="arch-block" style={{ background: '#1E4E9C', marginLeft: '2.4rem' }}>
               <div className="arch-label">MLP Head</div>
               <div className="arch-detail">
@@ -562,8 +562,8 @@ export function GnnPage() {
                 → Linear(1)
               </div>
             </div>
-            <div style={{ padding: '.3rem 1.2rem', fontSize: '.8rem', color: 'var(--muted)' }}>↓ scalar output</div>
-            <div className="arch-block" style={{ background: '#2E7D4F' }}>
+            <div className="x-p3rem-1-2rem_fs-8rem_c-muted" >↓ scalar output</div>
+            <div className="arch-block x-bg-2e7d4f" >
               <div className="arch-label">Output: Predicted Delivery Factor</div>
               <div className="arch-detail">Multiply by OSRM time → Predicted ETA in minutes</div>
             </div>
@@ -598,7 +598,7 @@ export function GnnPage() {
           All models evaluated on a held-out test set. Hit Rate@X% = fraction of predictions within X%
           relative error: the primary business metric for SLA reliability.
         </div>
-        <div className="chart-wrap" style={{ marginBottom: '1.5rem' }}>
+        <div className="chart-wrap x-mbottom-1-5rem" >
           <div className="chart-title">Model Comparison: MAE (bars) vs Hit Rate@15% (line)</div>
           <div className="chart-sub">
             Lower MAE is better (left axis). Higher Hit Rate is better (right axis). The jump from XGBoost
@@ -712,16 +712,16 @@ export function GnnPage() {
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
             <div style={{ textAlign: 'center', padding: '1.4rem', background: 'linear-gradient(135deg,#1F5E38,#2E7D4F)', borderRadius: '10px', color: '#FFF9FA' }}>
-              <div style={{ fontSize: '2.6rem', fontWeight: '800' }}>38.96%</div>
-              <div style={{ fontSize: '.82rem', opacity: '.85', marginTop: '.2rem' }}>MAE improvement over best baseline (XGBoost)</div>
+              <div className="x-fs-2-6rem_fw-800" >38.96%</div>
+              <div className="x-fs-82rem_opacity-85_mtop-2rem" >MAE improvement over best baseline (XGBoost)</div>
             </div>
             <div style={{ textAlign: 'center', padding: '1.4rem', background: 'linear-gradient(135deg,#163C7A,#1E4E9C)', borderRadius: '10px', color: '#FFF9FA' }}>
-              <div style={{ fontSize: '2.6rem', fontWeight: '800' }}>1.77×</div>
-              <div style={{ fontSize: '.82rem', opacity: '.85', marginTop: '.2rem' }}>Better Hit Rate@15% vs XGBoost</div>
+              <div className="x-fs-2-6rem_fw-800" >1.77×</div>
+              <div className="x-fs-82rem_opacity-85_mtop-2rem" >Better Hit Rate@15% vs XGBoost</div>
             </div>
             <div style={{ textAlign: 'center', padding: '1.4rem', background: 'linear-gradient(135deg,#8A6D12,#A85F0C)', borderRadius: '10px', color: '#FFF9FA' }}>
-              <div style={{ fontSize: '2.6rem', fontWeight: '800' }}>91.6%</div>
-              <div style={{ fontSize: '.82rem', opacity: '.85', marginTop: '.2rem' }}>ST-GAT Hit Rate@50%: vs 72.8% for XGBoost</div>
+              <div className="x-fs-2-6rem_fw-800" >91.6%</div>
+              <div className="x-fs-82rem_opacity-85_mtop-2rem" >ST-GAT Hit Rate@50%: vs 72.8% for XGBoost</div>
             </div>
           </div>
         </div>
@@ -734,7 +734,7 @@ export function GnnPage() {
           The trained model is deployed as a production-grade Streamlit app, containerised with Docker and
           served on Hugging Face Spaces.
         </div>
-        <div className="deploy-card" style={{ marginBottom: '1.5rem' }}>
+        <div className="deploy-card x-mbottom-1-5rem" >
           <div style={{ fontSize: '3.5rem', flexShrink: '0' }}>🚀</div>
           <div>
             <h3 style={{ fontSize: '1.3rem', fontWeight: '700', marginBottom: '.4rem' }}>Delhivery: Graph-Based ETA &amp; Network Intelligence</h3>
@@ -752,11 +752,11 @@ export function GnnPage() {
             </div>
           </div>
         </div>
-        <div className="grid-2" style={{ marginBottom: '1.5rem' }}>
+        <div className="grid-2 x-mbottom-1-5rem" >
           <div className="card">
-            <div style={{ fontSize: '1.8rem', marginBottom: '.6rem' }}>⏱️</div>
-            <h3 style={{ color: 'var(--blue)', marginBottom: '.4rem', fontSize: '.92rem', fontWeight: '700' }}>ETA Predictor</h3>
-            <p style={{ fontSize: '.84rem', color: 'var(--mid)' }}>
+            <div className="x-fs-1-8rem_mbottom-6rem" >⏱️</div>
+            <h3 className="x-c-blue_mbottom-4rem_fs-92rem_fw-700" >ETA Predictor</h3>
+            <p className="x-fs-84rem_c-mid" >
               Select any of the 2,750 known corridors. OSRM time and distance are pre-filled from historical
               medians. A ±20% variance slider simulates traffic conditions. The ST-GAT model runs live
               inference returning predicted factor and ETA, displayed with a gauge chart. Inputs are
@@ -764,9 +764,9 @@ export function GnnPage() {
             </p>
           </div>
           <div className="card">
-            <div style={{ fontSize: '1.8rem', marginBottom: '.6rem' }}>🗺️</div>
-            <h3 style={{ color: 'var(--blue)', marginBottom: '.4rem', fontSize: '.92rem', fontWeight: '700' }}>Network Bottlenecks (3 sub-tabs)</h3>
-            <p style={{ fontSize: '.84rem', color: 'var(--mid)' }}>
+            <div className="x-fs-1-8rem_mbottom-6rem" >🗺️</div>
+            <h3 className="x-c-blue_mbottom-4rem_fs-92rem_fw-700" >Network Bottlenecks (3 sub-tabs)</h3>
+            <p className="x-fs-84rem_c-mid" >
               (1) Hub rankings by composite risk score with scatter and bar charts. (2) SLA breach corridor
               table, filterable by minimum trip count, showing which routes are chronically running 20%+
               over OSRM. (3) Interactive network graph: node size = betweenness, colour = delay risk, red
@@ -774,18 +774,18 @@ export function GnnPage() {
             </p>
           </div>
           <div className="card">
-            <div style={{ fontSize: '1.8rem', marginBottom: '.6rem' }}>🚛</div>
-            <h3 style={{ color: 'var(--blue)', marginBottom: '.4rem', fontSize: '.92rem', fontWeight: '700' }}>FTL vs Carting Simulator</h3>
-            <p style={{ fontSize: '.84rem', color: 'var(--mid)' }}>
+            <div className="x-fs-1-8rem_mbottom-6rem" >🚛</div>
+            <h3 className="x-c-blue_mbottom-4rem_fs-92rem_fw-700" >FTL vs Carting Simulator</h3>
+            <p className="x-fs-84rem_c-mid" >
               Run both route strategies on any corridor simultaneously and compare predicted ETAs side by
               side. Includes an hour-of-day sensitivity sweep showing how ETA varies across all 24 departure
               hours: enabling data-backed departure time decisions without any manual analysis.
             </p>
           </div>
           <div className="card">
-            <div style={{ fontSize: '1.8rem', marginBottom: '.6rem' }}>📋</div>
-            <h3 style={{ color: 'var(--blue)', marginBottom: '.4rem', fontSize: '.92rem', fontWeight: '700' }}>Strategy Memo (auto-generated)</h3>
-            <p style={{ fontSize: '.84rem', color: 'var(--mid)' }}>
+            <div className="x-fs-1-8rem_mbottom-6rem" >📋</div>
+            <h3 className="x-c-blue_mbottom-4rem_fs-92rem_fw-700" >Strategy Memo (auto-generated)</h3>
+            <p className="x-fs-84rem_c-mid" >
               A live-rendered Network Operations Strategy Memo that names the top 5 bottleneck hubs with
               graph metrics and specific interventions, lists the worst SLA breach corridors with
               recommended actions, and summarises the model benchmark. Updates automatically when the pickle
@@ -794,27 +794,27 @@ export function GnnPage() {
           </div>
         </div>
         <div className="card">
-          <h3 style={{ color: 'var(--blue)', marginBottom: '1rem', fontSize: '.92rem', fontWeight: '700' }}>Technical Stack</h3>
+          <h3 className="x-c-blue_mbottom-1rem_fs-92rem_fw-700" >Technical Stack</h3>
           <div className="grid-4">
-            <div style={{ textAlign: 'center', padding: '.8rem', background: 'var(--bg)', borderRadius: '8px' }}>
-              <div style={{ fontSize: '1.4rem', marginBottom: '.3rem' }}>🔥</div>
-              <div style={{ fontSize: '.8rem', fontWeight: '700', color: 'var(--blue)' }}>PyTorch + PyG</div>
-              <div style={{ fontSize: '.72rem', color: 'var(--muted)' }}>Model training &amp; inference</div>
+            <div className="x-text-align-center_p8rem_bg-bg_b-radius-8px" >
+              <div className="x-fs-1-4rem_mbottom-3rem" >🔥</div>
+              <div className="x-fs-8rem_fw-700_c-blue" >PyTorch + PyG</div>
+              <div className="x-fs-72rem_c-muted" >Model training &amp; inference</div>
             </div>
-            <div style={{ textAlign: 'center', padding: '.8rem', background: 'var(--bg)', borderRadius: '8px' }}>
-              <div style={{ fontSize: '1.4rem', marginBottom: '.3rem' }}>🌊</div>
-              <div style={{ fontSize: '.8rem', fontWeight: '700', color: 'var(--blue)' }}>Streamlit</div>
-              <div style={{ fontSize: '.72rem', color: 'var(--muted)' }}>Interactive web app</div>
+            <div className="x-text-align-center_p8rem_bg-bg_b-radius-8px" >
+              <div className="x-fs-1-4rem_mbottom-3rem" >🌊</div>
+              <div className="x-fs-8rem_fw-700_c-blue" >Streamlit</div>
+              <div className="x-fs-72rem_c-muted" >Interactive web app</div>
             </div>
-            <div style={{ textAlign: 'center', padding: '.8rem', background: 'var(--bg)', borderRadius: '8px' }}>
-              <div style={{ fontSize: '1.4rem', marginBottom: '.3rem' }}>🐳</div>
-              <div style={{ fontSize: '.8rem', fontWeight: '700', color: 'var(--blue)' }}>Docker</div>
-              <div style={{ fontSize: '.72rem', color: 'var(--muted)' }}>Containerised deployment</div>
+            <div className="x-text-align-center_p8rem_bg-bg_b-radius-8px" >
+              <div className="x-fs-1-4rem_mbottom-3rem" >🐳</div>
+              <div className="x-fs-8rem_fw-700_c-blue" >Docker</div>
+              <div className="x-fs-72rem_c-muted" >Containerised deployment</div>
             </div>
-            <div style={{ textAlign: 'center', padding: '.8rem', background: 'var(--bg)', borderRadius: '8px' }}>
-              <div style={{ fontSize: '1.4rem', marginBottom: '.3rem' }}>🤗</div>
-              <div style={{ fontSize: '.8rem', fontWeight: '700', color: 'var(--blue)' }}>Hugging Face Spaces</div>
-              <div style={{ fontSize: '.72rem', color: 'var(--muted)' }}>Cloud hosting</div>
+            <div className="x-text-align-center_p8rem_bg-bg_b-radius-8px" >
+              <div className="x-fs-1-4rem_mbottom-3rem" >🤗</div>
+              <div className="x-fs-8rem_fw-700_c-blue" >Hugging Face Spaces</div>
+              <div className="x-fs-72rem_c-muted" >Cloud hosting</div>
             </div>
           </div>
         </div>
@@ -886,11 +886,11 @@ export function GnnPage() {
           </div>
         </div>
         <div className="card" style={{ marginTop: '1.5rem', background: 'linear-gradient(135deg,#EAF1FA,#D6E0F2)' }}>
-          <h3 style={{ color: 'var(--blue)', marginBottom: '1rem', fontSize: '.92rem', fontWeight: '700' }}>Limitations &amp; Future Work</h3>
+          <h3 className="x-c-blue_mbottom-1rem_fs-92rem_fw-700" >Limitations &amp; Future Work</h3>
           <div className="grid-2">
             <div>
-              <h4 style={{ fontSize: '.86rem', fontWeight: '700', color: 'var(--mid)', marginBottom: '.5rem' }}>Current Limitations</h4>
-              <ul style={{ fontSize: '.83rem', color: 'var(--mid)', paddingLeft: '1.1rem', lineHeight: '2' }}>
+              <h4 className="x-fs-86rem_fw-700_c-mid_mbottom-5rem" >Current Limitations</h4>
+              <ul className="x-fs-83rem_c-mid_pleft-1-1rem_line-height-2" >
                 <li>Single-day dataset (Sept 2018): limited longitudinal seasonal variation</li>
                 <li>No real-time traffic integration: model uses historical medians</li>
                 <li>Scaled features in training require consistent preprocessing in production</li>
@@ -902,8 +902,8 @@ export function GnnPage() {
               </ul>
             </div>
             <div>
-              <h4 style={{ fontSize: '.86rem', fontWeight: '700', color: 'var(--mid)', marginBottom: '.5rem' }}>High-Value Next Steps</h4>
-              <ul style={{ fontSize: '.83rem', color: 'var(--mid)', paddingLeft: '1.1rem', lineHeight: '2' }}>
+              <h4 className="x-fs-86rem_fw-700_c-mid_mbottom-5rem" >High-Value Next Steps</h4>
+              <ul className="x-fs-83rem_c-mid_pleft-1-1rem_line-height-2" >
                 <li>GraphSAGE / node2vec for inductive generalisation to new hubs</li>
                 <li>Multi-day rolling training to capture week-of-year seasonality</li>
                 <li>Binary SLA breach prediction as a downstream classification task</li>
