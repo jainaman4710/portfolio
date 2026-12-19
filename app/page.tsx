@@ -105,7 +105,8 @@ export default function Home() {
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <a
-                href="#"
+                href="/documents/aman-tater-cv.pdf"
+                download="Aman_Tater_CV.pdf"
                 className="inline-flex min-h-12 items-center gap-2 rounded-[6px] px-6 font-semibold no-underline text-white bg-primary hover:bg-blue-hover transition-colors"
                 style={{ fontSize: "14px", lineHeight: 1.4 }}
               >
