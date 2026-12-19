@@ -2,11 +2,9 @@ import Image from "next/image"
 import {
   BrainCircuit,
   ChartColumn,
-  Database,
   FlaskConical,
   LayoutGrid,
   Target,
-  Telescope,
   Wrench,
   type LucideIcon,
 } from "lucide-react"
@@ -16,12 +14,10 @@ import type { Project } from "@/lib/projects"
 const CATEGORY_ICONS: Record<string, LucideIcon> = {
   Research: FlaskConical,
   "Product Management": LayoutGrid,
-  "Business Analytics": ChartColumn,
+  Analytics: ChartColumn,
   "Product Development": Wrench,
-  "Market Research": Telescope,
   "ML/DL": BrainCircuit,
-  "Business Strategy": Target,
-  "SQL Analytics": Database,
+  Strategy: Target,
 }
 
 export function ProjectCard({ project }: { project: Project }) {

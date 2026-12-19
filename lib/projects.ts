@@ -19,15 +19,15 @@ export interface Project {
 }
 
 // Filter labels (Title Case). A project can carry more than one.
+// Merged from 8 to 6: Market Research -> Research, Business Analytics + SQL Analytics -> Analytics,
+// Business Strategy -> Strategy. Product Management and Product Development stay separate.
 export const CATEGORY_ORDER = [
   "Research",
   "Product Management",
-  "Business Analytics",
+  "Analytics",
   "Product Development",
-  "Market Research",
   "ML/DL",
-  "Business Strategy",
-  "SQL Analytics",
+  "Strategy",
 ]
 
 const thumbnailPath = (file: string) => `/projects/thumbnails/${file}`
@@ -36,7 +36,7 @@ export const projects: Project[] = [
   {
     id: "vr-adoption",
     title: "VR Adoption Divergence: B2B vs B2C",
-    categories: ["Research", "Market Research"],
+    categories: ["Research"],
     summary:
       "Investigated and analysed the underlying factors behind VR adoption divergence between B2B and B2C market via survey and case studies",
     impact: [
@@ -52,7 +52,7 @@ export const projects: Project[] = [
   {
     id: "hospitality-revenue",
     title: "Revenue Leakage Diagnosis for a Hotel Chain",
-    categories: ["Business Analytics"],
+    categories: ["Analytics"],
     summary:
       "Found and sized revenue leakage across a 25-hotel chain, then back-tested a cancellation policy and dynamic pricing.",
     impact: [
@@ -68,7 +68,7 @@ export const projects: Project[] = [
   {
     id: "ipl-player-analysis",
     title: "IPL Player Evaluation Dashboard",
-    categories: ["SQL Analytics", "Product Development"],
+    categories: ["Analytics", "Product Development"],
     summary:
       "Built a dashboard and a custom metric to analyse the performance of any player involved in IPL 2025 and 2026.",
     impact: [
@@ -133,7 +133,7 @@ export const projects: Project[] = [
   {
     id: "amorist-perfumes",
     title: "Scaling Desire: Amorist Perfumes",
-    categories: ["Business Strategy"],
+    categories: ["Strategy"],
     summary:
       "Diagnosed a discount-dependent D2C fragrance brand and planned a 3-year rebuild of pricing, portfolio and retention.",
     impact: [
@@ -149,7 +149,7 @@ export const projects: Project[] = [
   {
     id: "electromart-analytics",
     title: "ElectroMart Budget Optimisation",
-    categories: ["Business Analytics"],
+    categories: ["Analytics"],
     summary:
       "Reallocated an electronics retailer’s fixed ₹846 Cr marketing budget across 9 channels to lift projected revenue.",
     impact: [
@@ -165,7 +165,7 @@ export const projects: Project[] = [
   {
     id: "ethical-supply-chain",
     title: "Ethical Supply Chain in Electronics",
-    categories: ["Research", "Business Strategy"],
+    categories: ["Research", "Strategy"],
     summary:
       "Mapped ethical and carbon risks across six electronics supply chain stages and proposed five fix areas.",
     impact: [
@@ -213,7 +213,7 @@ export const projects: Project[] = [
   {
     id: "nykaa-teardown",
     title: "Nykaa Product Teardown",
-    categories: ["Product Management", "Market Research"],
+    categories: ["Product Management", "Research"],
     summary:
       "Mapped where Nykaa loses users between first order and repeat purchase, and ranked four product fixes to win them back.",
     impact: [

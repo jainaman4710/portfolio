@@ -11,48 +11,6 @@ export const mirageMeta = {
 export function MiragePage() {
   return (
     <ProjectPage className="pg-mirage">
-      <div id="prog">
-      </div>
-      <nav className="mg-nav">
-        <a className="nav-logo" href="#hero">
-          Mir
-          <span>
-            age
-          </span>
-        </a>
-        <ul className="nav-links">
-          <li>
-            <a href="#intro">
-              Intro
-            </a>
-          </li>
-          <li>
-            <a href="#concept">
-              Concept
-            </a>
-          </li>
-          <li>
-            <a href="#product">
-              Settings
-            </a>
-          </li>
-          <li>
-            <a href="#how">
-              How It Works
-            </a>
-          </li>
-          <li>
-            <a href="#moments">
-              Moments
-            </a>
-          </li>
-          <li>
-            <a href="#boundaries">
-              Boundaries
-            </a>
-          </li>
-        </ul>
-      </nav>
       <section id="hero">
         <div className="wrap">
           <h1 className="hero-title">
@@ -96,7 +54,7 @@ export function MiragePage() {
               0%
             </span>
             <div className="stat-label">
-              of 0–2 year olds interact with a smartphone
+              of 0 to 2 year olds interact with a smartphone
             </div>
           </div>
           <div className="stat-item">
@@ -120,15 +78,9 @@ export function MiragePage() {
       <section id="intro" style={{"paddingBottom": "0"}}>
         <div className="wrap">
           <div className="sh">
-            <span className="num" aria-hidden="true">
-              01
-            </span>
             <h2>
               Boredom: An Unpleasant Necessity
             </h2>
-            <span className="tag">
-              Introduction
-            </span>
           </div>
           <div className="band fade-up">
             <div className="band-label">
@@ -271,8 +223,6 @@ export function MiragePage() {
               <h3>
                 The Idle Price We Pay
               </h3>
-              <span>
-              </span>
             </div>
             <div className="ledger fade-up">
               <div className="lrow">
@@ -352,15 +302,9 @@ export function MiragePage() {
       <section id="concept" style={{"background": "var(--bg2)"}}>
         <div className="wrap">
           <div className="sh">
-            <span className="num" aria-hidden="true">
-              02
-            </span>
             <h2>
               The Creation of Mirage
             </h2>
-            <span className="tag">
-              The Concept
-            </span>
           </div>
           <div className="scene fade-up">
             <canvas id="mirage-illus">
@@ -389,8 +333,6 @@ export function MiragePage() {
             <h3>
               Is the art of doing nothing the key to creativity?
             </h3>
-            <span>
-            </span>
           </div>
           <div className="rail fade-up">
             <div>
@@ -442,8 +384,6 @@ export function MiragePage() {
             <h3>
               It is engaging because it is boring
             </h3>
-            <span>
-            </span>
           </div>
           <div className="flow fade-up">
             <div className="fn">
@@ -454,10 +394,7 @@ export function MiragePage() {
                 Gaze lingers
               </b>
             </div>
-            <svg className="fa" viewBox="0 0 110 48" aria-hidden="true">
-              <path d="M2 24h72" strokeWidth="6" />
-              <polygon points="70,4 108,24 70,44" />
-            </svg>
+            <span className="fa" aria-hidden="true">→</span>
             <div className="fn">
               <span className="fi">
                 2
@@ -466,10 +403,7 @@ export function MiragePage() {
                 Mirror shifts
               </b>
             </div>
-            <svg className="fa" viewBox="0 0 110 48" aria-hidden="true">
-              <path d="M2 24h72" strokeWidth="6" />
-              <polygon points="70,4 108,24 70,44" />
-            </svg>
+            <span className="fa" aria-hidden="true">→</span>
             <div className="fn">
               <span className="fi">
                 3
@@ -478,10 +412,7 @@ export function MiragePage() {
                 Calm visuals
               </b>
             </div>
-            <svg className="fa" viewBox="0 0 110 48" aria-hidden="true">
-              <path d="M2 24h72" strokeWidth="6" />
-              <polygon points="70,4 108,24 70,44" />
-            </svg>
+            <span className="fa" aria-hidden="true">→</span>
             <div className="fn">
               <span className="fi">
                 4
@@ -490,10 +421,7 @@ export function MiragePage() {
                 Mind wanders
               </b>
             </div>
-            <svg className="fa" viewBox="0 0 110 48" aria-hidden="true">
-              <path d="M2 24h72" strokeWidth="6" />
-              <polygon points="70,4 108,24 70,44" />
-            </svg>
+            <span className="fa" aria-hidden="true">→</span>
             <div className="fn last">
               <span className="fi">
                 5
@@ -506,9 +434,6 @@ export function MiragePage() {
           <div className="pillars fade-up">
             <div className="pillar">
               <h4>
-                <small>
-                  Pillar one
-                </small>
                 It begins by itself
               </h4>
               <div className="pr">
@@ -538,9 +463,6 @@ export function MiragePage() {
             </div>
             <div className="pillar">
               <h4>
-                <small>
-                  Pillar two
-                </small>
                 It points outward, gently
               </h4>
               <div className="pr">
@@ -570,9 +492,6 @@ export function MiragePage() {
             </div>
             <div className="pillar">
               <h4>
-                <small>
-                  Pillar three
-                </small>
                 It asks nothing of you
               </h4>
               <div className="pr">
@@ -631,41 +550,29 @@ export function MiragePage() {
       <section id="product">
         <div className="wrap">
           <div className="sh">
-            <span className="num" aria-hidden="true">
-              03
-            </span>
             <h2>
               Simple Reflection, Subtle Shift
             </h2>
-            <span className="tag">
-              The Settings
-            </span>
           </div>
           <p className="body-text" style={{"marginTop": "1.25rem"}}>
             One idea, two situations. In a private space Mirage responds to one person who has gone still. In a shared space it responds to the room. The principle is the same in both: the mirror waits until you have stopped using it, then offers a pause.
           </p>
           <div className="tabs" role="tablist">
             <button className="tab active" data-t="priv">
-              <small>
-                Setting 01
-              </small>
               Private Spaces
             </button>
             <button className="tab" data-t="shared">
-              <small>
-                Setting 02
-              </small>
               Shared Spaces
             </button>
           </div>
           <div className="tp active" data-t="priv">
             <div>
-              <div className="where">
-                Homes · Hotels · Hostels
-              </div>
               <h3>
                 &quot;The Art of Everyday Calm&quot;
               </h3>
+              <p className="where">
+                Homes · Hotels · Hostels
+              </p>
               <p className="desc">
                 A mirror that quietly transforms into an art canvas, blending function and emotion.
               </p>
@@ -722,12 +629,12 @@ export function MiragePage() {
           </div>
           <div className="tp" data-t="shared">
             <div>
-              <div className="where">
-                Lifts · Lobbies · Waiting Areas
-              </div>
               <h3>
                 &quot;Making Waiting Effortless.&quot;
               </h3>
+              <p className="where">
+                Lifts · Lobbies · Waiting Areas
+              </p>
               <p className="desc">
                 Built for public and semi-public spaces: a mirror that turns idle moments into visual escapes.
               </p>
@@ -846,8 +753,6 @@ export function MiragePage() {
             <h3>
               What the display shows
             </h3>
-            <span>
-            </span>
           </div>
           <div className="fam fade-up">
             <div>
@@ -919,15 +824,9 @@ export function MiragePage() {
       <section id="how" style={{"background": "var(--bg2)"}}>
         <div className="wrap">
           <div className="sh">
-            <span className="num" aria-hidden="true">
-              04
-            </span>
             <h2>
               One Mirror, Six States
             </h2>
-            <span className="tag">
-              How It Works
-            </span>
           </div>
           <p className="body-text" style={{"marginTop": "1.25rem"}}>
             Mirage has no menu, no app and no settings to learn. Everything it does is decided by one quiet question:
@@ -936,7 +835,7 @@ export function MiragePage() {
               has this person stopped using the mirror?
             </strong>
             {" "}
-            Scroll through the states and watch the mirror respond.
+            Select a state and watch the mirror respond.
           </p>
           <div className="six fade-up">
             <div className="six-demo">
@@ -955,9 +854,6 @@ export function MiragePage() {
                   State 01 · Clear Mirror
                 </div>
               </div>
-              <button className="playbtn" id="sm-play">
-                ▶ Play sequence
-              </button>
               <p className="demo-cap">
                 Time-compressed. In the real product the crossfade takes 10 seconds and the idle count takes 25.
               </p>
@@ -1115,8 +1011,6 @@ export function MiragePage() {
             <h3>
               What if…
             </h3>
-            <span>
-            </span>
           </div>
           <div className="qa">
             <details>
@@ -1156,8 +1050,6 @@ export function MiragePage() {
             <h3>
               Under the hood
             </h3>
-            <span>
-            </span>
           </div>
           <div className="stack">
             <div className="layer h">
@@ -1253,27 +1145,21 @@ export function MiragePage() {
       <section id="moments">
         <div className="wrap">
           <div className="sh">
-            <span className="num" aria-hidden="true">
-              05
-            </span>
             <h2>
               Mirage, Moment by Moment
             </h2>
-            <span className="tag">
-              Storyboard
-            </span>
           </div>
           <p className="body-text" style={{"margin": "1.25rem 0 2rem"}}>
             Three ordinary moments, and what changes in each when the mirror is Mirage. Nothing here asks the person to do anything differently. That is the design.
           </p>
           <div className="story vz-home fade-up">
             <div className="sc-head">
-              <div className="tg">
-                Private · Home
-              </div>
               <h4>
                 7:40 a.m., the Bathroom Mirror
               </h4>
+              <div className="tg">
+                Private · Home
+              </div>
               <p>
                 A minute nobody scheduled, before the day starts asking for things.
               </p>
@@ -1335,12 +1221,12 @@ export function MiragePage() {
           </div>
           <div className="story vz-hotel fade-up">
             <div className="sc-head">
-              <div className="tg">
-                Private · Hotel
-              </div>
               <h4>
                 11:15 p.m., a Hotel Room
               </h4>
+              <div className="tg">
+                Private · Hotel
+              </div>
               <p>
                 A wind-down that didn&apos;t come from a screen.
               </p>
@@ -1402,12 +1288,12 @@ export function MiragePage() {
           </div>
           <div className="story vz-lift fade-up">
             <div className="sc-head">
-              <div className="tg">
-                Shared · Lift
-              </div>
               <h4>
                 A 40-Second Lift Ride
               </h4>
+              <div className="tg">
+                Shared · Lift
+              </div>
               <p>
                 The same mirror in a busy reception runs a touch quicker, because people are moving through.
               </p>
@@ -1484,15 +1370,9 @@ export function MiragePage() {
       <section id="boundaries" style={{"background": "var(--bg2)"}}>
         <div className="wrap">
           <div className="sh">
-            <span className="num" aria-hidden="true">
-              06
-            </span>
             <h2>
               What Mirage Is Not
             </h2>
-            <span className="tag">
-              Boundaries
-            </span>
           </div>
           <p className="body-text" style={{"marginTop": "1.25rem"}}>
             A product that gives boredom back has to be defined as much by what it refuses to do as by what it does.
@@ -1503,7 +1383,7 @@ export function MiragePage() {
                 A screen
               </span>
               <span className="ar">
-                ›
+                →
               </span>
               <p>
                 A mirror first. The visuals appear only once you&apos;ve stopped using it, and vanish when you leave.
@@ -1514,7 +1394,7 @@ export function MiragePage() {
                 Content
               </span>
               <span className="ar">
-                ›
+                →
               </span>
               <p>
                 No objects, no stories, no characters. Nothing to interpret, follow or finish.
@@ -1525,7 +1405,7 @@ export function MiragePage() {
                 An app
               </span>
               <span className="ar">
-                ›
+                →
               </span>
               <p>
                 No touch, no account, no notifications. It never asks for a gesture.
@@ -1536,7 +1416,7 @@ export function MiragePage() {
                 A goal
               </span>
               <span className="ar">
-                ›
+                →
               </span>
               <p>
                 No streaks, no scores, no &quot;mindful minutes&quot;. There is no right way to use it.
@@ -1547,7 +1427,7 @@ export function MiragePage() {
                 A fix
               </span>
               <span className="ar">
-                ›
+                →
               </span>
               <p>
                 It doesn&apos;t make you calm. It makes room. What the mind does with that room is its own business.
@@ -1558,7 +1438,7 @@ export function MiragePage() {
                 Compulsory
               </span>
               <span className="ar">
-                ›
+                →
               </span>
               <p>
                 A manual switch turns it off. By default it only suggests.
@@ -1569,8 +1449,6 @@ export function MiragePage() {
             <h3>
               Honest edges of the idea
             </h3>
-            <span>
-            </span>
           </div>
           <div className="edges fade-up">
             <div className="edge">

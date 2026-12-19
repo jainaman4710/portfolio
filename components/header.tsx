@@ -1,7 +1,7 @@
 "use client"
 
 import { Menu, X } from "lucide-react"
-import { EMAIL, EMAIL_HREF, GITHUB_URL, LINKEDIN_URL } from "@/lib/contact"
+import { GITHUB_URL, LINKEDIN_URL } from "@/lib/contact"
 import { useState } from "react"
 import Link from "next/link"
 import { GithubIcon, LinkedinIcon } from "./icons"
@@ -59,12 +59,6 @@ export function Header() {
             className="inline-flex h-11 w-11 items-center justify-center transition-colors text-primary hover:text-blue-hover"
           >
             <GithubIcon className="h-4 w-4" />
-          </a>
-          <a
-            href={EMAIL_HREF}
-            className="t-ui no-underline transition-colors hidden md:inline-flex items-center min-h-11 px-2 text-primary hover:text-blue-hover"
-          >
-            {EMAIL}
           </a>
 
           {/* Mobile menu toggle — only shown below the `sm` breakpoint */}

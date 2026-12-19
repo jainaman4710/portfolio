@@ -8,23 +8,6 @@ export function initMirage() {
   const IntersectionObserver = function (f, o) { const x = new window.IntersectionObserver(f, o); observers.push(x); return x }
   const listen = (type, f) => { window.addEventListener(type, f); listeners.push([type, f]) }
 
-/* SCROLL PROGRESS */
-listen('scroll',()=>{
-  const h=document.documentElement.scrollHeight-window.innerHeight;
-  document.getElementById('prog').style.width=Math.min(100,window.scrollY/h*100)+'%';
-});
-
-/* ACTIVE NAV */
-const navLinks=document.querySelectorAll('.nav-links a');
-const navObs=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{
-    if(e.isIntersecting){
-      navLinks.forEach(a=>a.classList.toggle('active-link',a.getAttribute('href')==='#'+e.target.id));
-    }
-  });
-},{threshold:0.25});
-document.querySelectorAll('section[id]').forEach(s=>navObs.observe(s));
-
 /* STAT COUNTERS */
 function countUp(el,target,suffix){
   let cur=0;const step=Math.ceil(target/55);
@@ -171,20 +154,16 @@ document.querySelectorAll('.tab').forEach(tb=>tb.addEventListener('click',()=>{
 /* STATE WALKTHROUGH (compact) */
 (function(){
   const rows=document.querySelectorAll('.sx');if(!rows.length)return;
-  const vis=document.getElementById('sm-visual'),per=document.getElementById('sm-person'),hud=document.getElementById('sm-hud'),play=document.getElementById('sm-play');
-  let cur=0,timer=null;
+  const vis=document.getElementById('sm-visual'),per=document.getElementById('sm-person'),hud=document.getElementById('sm-hud');
   function act(i){
-    cur=i;const el=rows[i];
+    const el=rows[i];
     rows.forEach(s=>s.classList.toggle('active',s===el));
     vis.style.transition=el.dataset.fast?'opacity .15s':'opacity 3s ease';
     vis.style.opacity=el.dataset.o;
     per.classList.toggle('on',el.dataset.p==='1');
     hud.textContent='State 0'+(i+1)+' · '+el.dataset.n;
   }
-  function stop(){if(timer){clearInterval(timer);timer=null;}play.textContent='▶ Play sequence';}
-  function start(){stop();act(0);play.textContent='■ Stop';timer=setInterval(()=>{if(cur>=rows.length-1){stop();return;}act(cur+1);},4200);}
-  rows.forEach((r,i)=>r.addEventListener('click',()=>{stop();act(i);}));
-  play.addEventListener('click',()=>{timer?stop():start();});
+  rows.forEach((r,i)=>r.addEventListener('click',()=>act(i)));
   act(0);
 })();
 
