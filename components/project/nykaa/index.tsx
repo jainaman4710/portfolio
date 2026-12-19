@@ -2,8 +2,20 @@ import { ProjectPage } from "../project-page"
 import { MonthlyLineChart, SentimentDonutChart, ThemeBarChart } from "./charts"
 import "./nykaa.css"
 
+// Keyword counts from the review analysis (1,768 Play Store reviews). Word size scales with count.
+const KEYWORDS = [
+  { text: "delivery", count: 1022 }, { text: "order", count: 1127 }, { text: "product", count: 807 },
+  { text: "worst", count: 442 }, { text: "customer", count: 578 }, { text: "service", count: 502 },
+  { text: "return", count: 285 }, { text: "refund", count: 245 }, { text: "disappointed", count: 173 },
+  { text: "cancel", count: 159 }, { text: "never", count: 285 }, { text: "still", count: 212 },
+  { text: "received", count: 265 }, { text: "money", count: 171 }, { text: "days", count: 331 },
+  { text: "support", count: 200 }, { text: "again", count: 207 }, { text: "call", count: 157 },
+  { text: "shopping", count: 150 }, { text: "date", count: 162 },
+]
+const KEYWORD_MAX = Math.max(...KEYWORDS.map((k) => k.count))
+
 export const nykaaMeta = {
-  title: "Nykaa Product Teardown | Aman Tater, Vanguard",
+  title: "Nykaa Product Teardown",
   description: "Analysed 1,768 Nykaa Play Store reviews to find why users do not return and ranked four product fixes by RICE.",
 }
 
@@ -11,41 +23,19 @@ export function NykaaPage() {
   return (
     <ProjectPage className="pg-nykaa">
       <section className="hero">
-        <div className="hero-tag">Product Teardown Season 12  |  Product Space</div>
-        <h1>
-          Decoding
-          {" "}
-          <span>Nykaa</span>
-          &apos;s
-          <br />
-          Engagement Gaps
-        </h1>
-        <div className="hero-meta">
-          <div className="hero-meta-item">
-            <span className="label">Author</span>
+        <div className="hero-text">
+          <h1>
+            Decoding
             {" "}
-            <span className="value">Aman Tater</span>
-          </div>
-          <div className="hero-divider"></div>
-          <div className="hero-meta-item">
-            <span className="label">Team</span>
-            {" "}
-            <span className="value">Vanguard</span>
-          </div>
-          <div className="hero-divider"></div>
-          <div className="hero-meta-item">
-            <span className="label">Competition</span>
-            {" "}
-            <span className="value">Product Space S12</span>
-          </div>
-          <div className="hero-divider"></div>
-          <div className="hero-meta-item">
-            <span className="label">Category</span>
-            {" "}
-            <span className="value">Beauty &amp; Personal Care</span>
-          </div>
+            <span>Nykaa</span>
+            &apos;s Engagement Gaps
+          </h1>
         </div>
         <div className="hero-stats">
+          <div className="hero-stat">
+            <div className="num">Season 12</div>
+            <div className="desc">Product Teardown, organised by Product Space</div>
+          </div>
           <div className="hero-stat">
             <div className="num">30%</div>
             <div className="desc">Market share in India&apos;s BPC platform space</div>
@@ -58,18 +48,15 @@ export function NykaaPage() {
             <div className="num">1,768</div>
             <div className="desc">Play Store reviews analysed for this teardown</div>
           </div>
-          <div className="hero-stat">
-            <div className="num">3</div>
-            <div className="desc">Core challenges identified via root cause analysis</div>
-          </div>
         </div>
       </section>
       <section className="section" id="overview">
-        <div className="section-label">Executive Overview  |  Root Cause Analysis</div>
-        <div className="section-title">Why Users Aren&apos;t Coming Back</div>
-        <div className="section-sub">
-          Despite 30% market share and 50M+ app downloads, Nykaa faces three structural challenges driving
-          user churn and low repeat purchase frequency.
+        <div className="section-head">
+          <div className="section-title">Why Users Aren&apos;t Coming Back</div>
+          <div className="section-sub">
+            Despite 30% market share and 50M+ app downloads, Nykaa faces three structural challenges driving
+            user churn and low repeat purchase frequency.
+          </div>
         </div>
         <div className="rca-grid">
           <div className="rca-card">
@@ -79,7 +66,7 @@ export function NykaaPage() {
               A large proportion of new users disengage after their first purchase. The onboarding
               experience lacks personalisation and fulfilment inconsistencies undermine early trust.
             </p>
-            <div className="rca-cause">Root Cause: Unpersonalised onboarding + fulfillment failures</div>
+            <div className="rca-cause">Root cause: Unpersonalised onboarding + fulfilment failures</div>
           </div>
           <div className="rca-card">
             <div className="rca-icon">🔁</div>
@@ -88,7 +75,7 @@ export function NykaaPage() {
               Repeat purchase rates remain low despite regular discount pushes. Loyalty benefits and
               replenishment options are not tailored or automated, reducing motivation to return.
             </p>
-            <div className="rca-cause">Root Cause: Generic loyalty + no automated replenishment</div>
+            <div className="rca-cause">Root cause: Generic loyalty + no automated replenishment</div>
           </div>
           <div className="rca-card">
             <div className="rca-icon">📱</div>
@@ -97,16 +84,17 @@ export function NykaaPage() {
               Nykaa&apos;s app is highly transactional with minimal reason to open it outside of shopping
               intent. Content and community features are siloed from the core shopping experience.
             </p>
-            <div className="rca-cause">Root Cause: Siloed content + no community integration</div>
+            <div className="rca-cause">Root cause: Siloed content + no community integration</div>
           </div>
         </div>
       </section>
       <section className="section" id="reviews" style={{ background: 'var(--gray-light)' }}>
-        <div className="section-label">User Research  |  Play Store Analysis</div>
-        <div className="section-title">1,768 Reviews Tell the Real Story</div>
-        <div className="section-sub">
-          Google Play Store reviews scraped and analysed to validate pain points. Sentiment scoring and
-          thematic tagging surface what users actually experience.
+        <div className="section-head">
+          <div className="section-title">1,768 Reviews Tell the Real Story</div>
+          <div className="section-sub">
+            Google Play Store reviews scraped and analysed to validate pain points. Sentiment scoring and
+            thematic tagging surface what users actually experience.
+          </div>
         </div>
         <div className="review-grid">
           <div className="chart-card">
@@ -133,24 +121,37 @@ export function NykaaPage() {
           <div className="chart-card">
             <h4>Complaint Volume by Theme</h4>
             <div className="chart-sub">Reviews mentioning each pain point (multiple tags per review possible)</div>
-            <div className="chart-wrap">
+            <div className="chart-wrap tall">
               <ThemeBarChart />
             </div>
           </div>
         </div>
-        <div className="chart-card" style={{ marginBottom: '32px' }}>
-          <h4>Monthly Sentiment Trend</h4>
-          <div className="chart-sub">Percentage of reviews with negative vs positive polarity per month (Jan–Dec 2025)</div>
-          <div className="chart-wrap" style={{ height: '220px' }}>
-            <MonthlyLineChart />
+        <div className="review-row">
+          <div className="chart-card">
+            <h4>Monthly Sentiment Trend</h4>
+            <div className="chart-sub">Percentage of reviews with negative vs positive polarity per month (Jan–Dec 2025)</div>
+            <div className="chart-wrap trend">
+              <MonthlyLineChart />
+            </div>
+          </div>
+          <div className="chart-card keyword-card">
+            <h4>Most Frequent Keywords</h4>
+            <div className="chart-sub">Word size proportional to mention frequency across all 1,768 reviews</div>
+            <div className="wordcloud">
+              {KEYWORDS.map(({ text, count }) => (
+                <span
+                  key={text}
+                  title={`${count} mentions`}
+                  className={count >= 800 ? "kw-top" : count >= 300 ? "kw-mid" : "kw-low"}
+                  style={{ fontSize: `${11 + Math.round((count / KEYWORD_MAX) * 24)}px` }}
+                >
+                  {text}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
-        <div className="chart-card" style={{ marginBottom: '32px' }}>
-          <h4>Most Frequent Keywords</h4>
-          <div className="chart-sub">Word size proportional to mention frequency across all 1,768 reviews</div>
-          <div className="wordcloud" id="wordcloud"></div>
-        </div>
-        <div style={{ fontFamily: '\'Source Serif 4\', Georgia, serif', fontSize: '20px', fontWeight: '700', color: 'var(--dark)', marginBottom: '20px' }}>Real Voices: Pain Points Validated</div>
+        <div className="quotes-title">Real Voices: Pain Points Validated</div>
         <div className="quotes-grid">
           <div className="quote-card">
             <p>
@@ -197,14 +198,16 @@ export function NykaaPage() {
         </div>
       </section>
       <section className="section" id="market">
-        <div className="section-label">Market Research</div>
-        <div className="section-title">A $33Bn Market in Motion</div>
-        <div className="section-sub">
-          India&apos;s Beauty &amp; Personal Care market grew from $28Bn in 2024 to $33Bn in 2025, with
-          online channels growing fastest at 25% CAGR.
+        <div className="section-head">
+          <div className="section-title">A $33Bn Market in Motion</div>
+          <div className="section-sub">
+            India&apos;s Beauty &amp; Personal Care market grew from $28Bn in 2024 to $33Bn in 2025, with
+            online channels growing fastest at 25% CAGR.
+          </div>
         </div>
         <div className="market-hero-row">
           <div className="market-size-card">
+            <div className="msc-row">
             <div className="msc-col">
               <div className="msc-year">2024</div>
               <div className="msc-val">$28Bn</div>
@@ -213,11 +216,22 @@ export function NykaaPage() {
               <svg viewBox="0 0 36 36" fill="none">
                 <path d="M18 4 L18 32 M8 22 L18 32 L28 22" stroke="#5B7DB8" strokeWidth={3} strokeLinecap="round" strokeLinejoin="round"></path>
               </svg>
-              <span style={{ fontSize: '11px', color: 'rgba(255,255,255,0.4)', textTransform: 'uppercase', letterSpacing: '1px' }}>+18% YoY</span>
+              <span className="msc-yoy">+18% YoY</span>
             </div>
             <div className="msc-col">
               <div className="msc-year">2025</div>
               <div className="msc-val" style={{ fontSize: '54px' }}>$33Bn</div>
+            </div>
+            </div>
+            <div className="insight-note">
+              <strong>Key insight.</strong>
+              {" "}
+              Online is only 10% of the market today but growing at
+              {" "}
+              <strong>2.5x the rate</strong>
+              {" "}
+              of offline. Unorganised retail&apos;s decline signals a massive migration opportunity for
+              platforms like Nykaa.
             </div>
           </div>
           <div className="market-channels-card">
@@ -252,22 +266,10 @@ export function NykaaPage() {
                 <div className="channel-fill" style={{ width: '45%', background: '#CCC' }}></div>
               </div>
             </div>
-            <div style={{ marginTop: '16px', paddingTop: '16px', borderTop: '1px solid var(--pink-pale)' }}>
-              <div style={{ fontSize: '11px', fontWeight: '700', letterSpacing: '1px', textTransform: 'uppercase', color: 'var(--gray)', marginBottom: '8px' }}>Key Insight</div>
-              <div style={{ fontSize: '13px', color: 'var(--dark)', lineHeight: '1.6' }}>
-                Online is only 10% of the market today but growing at
-                {" "}
-                <strong style={{ color: 'var(--pink)' }}>2.5x the rate</strong>
-                {" "}
-                of offline. Unorganised retail&apos;s decline signals a massive migration opportunity for
-                platforms like Nykaa.
-              </div>
-            </div>
           </div>
         </div>
         <div className="market-trends-row">
           <div className="trend-tile">
-            <div className="trend-tile-label">Beauty Tech</div>
             <div className="trend-tile-title">AI Diagnostics &amp; AR Try-ons</div>
             <div className="trend-tile-cagr">22.8%</div>
             <div className="trend-tile-sub">
@@ -275,7 +277,6 @@ export function NykaaPage() {
             </div>
           </div>
           <div className="trend-tile">
-            <div className="trend-tile-label">Organic Personal Care</div>
             <div className="trend-tile-title">Natural &amp; Clean Beauty</div>
             <div className="trend-tile-cagr">14.5%</div>
             <div className="trend-tile-sub">
@@ -284,7 +285,6 @@ export function NykaaPage() {
             </div>
           </div>
           <div className="trend-tile">
-            <div className="trend-tile-label">Influencer Marketing</div>
             <div className="trend-tile-title">BPC Influencer Spend</div>
             <div className="trend-tile-cagr">₹4,500 Cr/yr</div>
             <div className="trend-tile-sub">
@@ -324,9 +324,10 @@ export function NykaaPage() {
         </div>
       </section>
       <section className="section" id="competitors" style={{ background: 'var(--gray-light)' }}>
-        <div className="section-label">Competitive Landscape</div>
-        <div className="section-title">Where Nykaa Stands</div>
-        <div className="section-sub">SWOT mapped across four key players: Nykaa, Purplle, Amazon Beauty, and Flipkart BPC.</div>
+        <div className="section-head">
+          <div className="section-title">Where Nykaa Stands</div>
+          <div className="section-sub">SWOT mapped across four key players: Nykaa, Purplle, Amazon Beauty, and Flipkart BPC.</div>
+        </div>
         <table className="competitor-table">
           <thead>
             <tr>
@@ -442,11 +443,12 @@ export function NykaaPage() {
         </table>
       </section>
       <section className="section" id="personas">
-        <div className="section-label">Customer Segmentation</div>
-        <div className="section-title">Who Uses Nykaa</div>
-        <div className="section-sub">
-          Three primary user personas identified through segmentation across age, geography, spending, and
-          activity level.
+        <div className="section-head">
+          <div className="section-title">Who Uses Nykaa</div>
+          <div className="section-sub">
+            Three primary user personas identified through segmentation across age, geography, spending, and
+            activity level.
+          </div>
         </div>
         <div className="persona-grid">
           <div className="persona-card">
@@ -533,10 +535,11 @@ export function NykaaPage() {
         </div>
       </section>
       <section className="section" id="moscow" style={{ background: 'var(--gray-light)' }}>
-        <div className="section-label">Prioritisation Framework</div>
-        <div className="section-title">MoSCoW Analysis</div>
-        <div className="section-sub">
-          Pain points scored and prioritised by effort-to-impact ratio, guiding the solution roadmap.
+        <div className="section-head">
+          <div className="section-title">MoSCoW Analysis</div>
+          <div className="section-sub">
+            Pain points scored and prioritised by effort-to-impact ratio, guiding the solution roadmap.
+          </div>
         </div>
         <div className="moscow-grid">
           <div className="moscow-item">
@@ -615,12 +618,14 @@ export function NykaaPage() {
         </div>
       </section>
       <section className="section" id="solutions">
-        <div className="section-label">Product Solutions</div>
-        <div className="section-title">Four Features to Fix the Funnel</div>
-        <div className="section-sub">
-          Each solution targets a specific pain cluster with a phased rollout and measurable success
-          criteria. UI mockups illustrate the in-app experience.
+        <div className="section-head">
+          <div className="section-title">Four Features to Fix the Funnel</div>
+          <div className="section-sub">
+            Each solution targets a specific pain cluster with a phased rollout and measurable success
+            criteria. UI mockups illustrate the in-app experience.
+          </div>
         </div>
+        <div className="solution-grid">
         <div className="solution-block">
           <div className="solution-inner">
             <div className="phone-mock">
@@ -723,7 +728,6 @@ export function NykaaPage() {
             </div>
           </div>
         </div>
-        <hr className="sol-divider" />
         <div className="solution-block">
           <div className="solution-inner reverse">
             <div className="sol-content">
@@ -827,7 +831,6 @@ export function NykaaPage() {
             </div>
           </div>
         </div>
-        <hr className="sol-divider" />
         <div className="solution-block">
           <div className="solution-inner">
             <div className="phone-mock">
@@ -926,7 +929,6 @@ export function NykaaPage() {
             </div>
           </div>
         </div>
-        <hr className="sol-divider" />
         <div className="solution-block">
           <div className="solution-inner reverse">
             <div className="sol-content">
@@ -1018,13 +1020,15 @@ export function NykaaPage() {
             </div>
           </div>
         </div>
+        </div>
       </section>
       <section className="section" id="rice" style={{ background: 'var(--gray-light)' }}>
-        <div className="section-label">Prioritisation</div>
-        <div className="section-title">RICE Scores</div>
-        <div className="section-sub">
-          Features ranked by Reach × Impact × Confidence ÷ Effort. Video-Based Reviews leads; Image Try-On
-          is a long-term investment.
+        <div className="section-head">
+          <div className="section-title">RICE Scores</div>
+          <div className="section-sub">
+            Features ranked by Reach × Impact × Confidence ÷ Effort. Video-Based Reviews leads; Image Try-On
+            is a long-term investment.
+          </div>
         </div>
         <table className="rice-table">
           <thead>
@@ -1094,70 +1098,79 @@ export function NykaaPage() {
         </table>
       </section>
       <section className="section" id="metrics">
-        <div className="section-label">Success Metrics</div>
-        <div className="section-title">How We Know It&apos;s Working</div>
-        <div className="section-sub">
-          A hierarchical metrics framework from North Star to behavioral signals to track the impact of all
-          four solutions.
+        <div className="section-head">
+          <div className="section-title">How We Know It&apos;s Working</div>
+          <div className="section-sub">
+            A hierarchical metrics framework from North Star to behavioral signals to track the impact of all
+            four solutions.
+          </div>
         </div>
         <div className="metrics-grid">
           <div className="metric-card l0">
-            <div className="metric-type">L0  |  North Star</div>
             <div className="metric-name">Monthly Active Users (MAU)</div>
-            <div className="metric-target">+20% to 42M</div>
+            <div className="metric-foot">
+              <div className="metric-target">+20% to 42M</div>
+              <div className="metric-type">L0  |  North Star</div>
+            </div>
           </div>
           <div className="metric-card">
-            <div className="metric-type">L1  |  Key Driver</div>
             <div className="metric-name">Repeat Purchase Rate (2nd order in 90 days)</div>
-            <div className="metric-target">+10 to 15 pts</div>
+            <div className="metric-foot">
+              <div className="metric-target">+10 to 15 pts</div>
+              <div className="metric-type">L1  |  Key Driver</div>
+            </div>
           </div>
           <div className="metric-card">
-            <div className="metric-type">L1  |  Key Driver</div>
             <div className="metric-name">30-Day Retention Rate</div>
-            <div className="metric-target">+15 to 20 pts</div>
+            <div className="metric-foot">
+              <div className="metric-target">+15 to 20 pts</div>
+              <div className="metric-type">L1  |  Key Driver</div>
+            </div>
           </div>
           <div className="metric-card">
-            <div className="metric-type">L2  |  Feature Adoption</div>
             <div className="metric-name">Smart Navigator Adoption (first-time users)</div>
-            <div className="metric-target">40% adoption</div>
+            <div className="metric-foot">
+              <div className="metric-target">40% adoption</div>
+              <div className="metric-type">L2  |  Feature Adoption</div>
+            </div>
           </div>
           <div className="metric-card">
-            <div className="metric-type">L2  |  Feature Adoption</div>
             <div className="metric-name">Video and Reviews Engagement (first-time users)</div>
-            <div className="metric-target">50% engagement</div>
+            <div className="metric-foot">
+              <div className="metric-target">50% engagement</div>
+              <div className="metric-type">L2  |  Feature Adoption</div>
+            </div>
           </div>
           <div className="metric-card">
-            <div className="metric-type">L2  |  Feature Adoption</div>
             <div className="metric-name">Organic Filter Usage (first-time searches)</div>
-            <div className="metric-target">30% usage</div>
+            <div className="metric-foot">
+              <div className="metric-target">30% usage</div>
+              <div className="metric-type">L2  |  Feature Adoption</div>
+            </div>
           </div>
           <div className="metric-card">
-            <div className="metric-type">L2  |  Feature Adoption</div>
             <div className="metric-name">Image Try-On Trial Rate (first-time sessions)</div>
-            <div className="metric-target">25% trial rate</div>
+            <div className="metric-foot">
+              <div className="metric-target">25% trial rate</div>
+              <div className="metric-type">L2  |  Feature Adoption</div>
+            </div>
           </div>
           <div className="metric-card">
-            <div className="metric-type">L3  |  Behavioral Signal</div>
             <div className="metric-name">Cart Completion Rate after Feature Use</div>
-            <div className="metric-target">50% to 70%</div>
+            <div className="metric-foot">
+              <div className="metric-target">50% to 70%</div>
+              <div className="metric-type">L3  |  Behavioral Signal</div>
+            </div>
           </div>
           <div className="metric-card">
-            <div className="metric-type">L3  |  Quality and Support</div>
             <div className="metric-name">Feature Error Rate and Support Tickets</div>
-            <div className="metric-target">Track and minimise</div>
+            <div className="metric-foot">
+              <div className="metric-target">Track and minimise</div>
+              <div className="metric-type">L3  |  Quality and Support</div>
+            </div>
           </div>
         </div>
       </section>
-      <footer>
-        <div className="footer-left">
-          <div className="name">Aman Tater</div>
-          <div className="detail">Team Vanguard  |  Nykaa Product Teardown</div>
-        </div>
-        <div className="footer-right">
-          <div className="comp">Product Teardown Season 12</div>
-          <div className="org">Organised by Product Space</div>
-        </div>
-      </footer>
     </ProjectPage>
   )
 }
