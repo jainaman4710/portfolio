@@ -214,7 +214,7 @@ export function VrPage() {
               Gartner) and industry analyses, to identify barrier categories across affordability, content availability,
               technical complexity and use-case clarity.
             </p>
-            <p className="body-p" style={{ marginBottom: '1.2rem' }}>
+            <p className="body-p su-953102">
               <strong>Primary research phase.</strong> A quantitative survey of consumer respondents using stratified
               sampling, dividing the population into VR-experienced users (have tried or owned VR) and non-experienced
               users, so that both segments are represented. The instrument uses Likert-scale items that rate adoption
@@ -259,7 +259,7 @@ export function VrPage() {
               </p>
             </div>
             <div>
-              <div className="flbl" style={{ marginBottom: '.65rem' }}>Constructs Measured: 8 Independent Variables + 1 Dependent Variable</div>
+              <div className="flbl su-aa8efc">Constructs Measured: 8 Independent Variables + 1 Dependent Variable</div>
               <div className="cgrid">
                 <div className="cpill">
                   <span className="ccode">PE</span>
@@ -299,7 +299,7 @@ export function VrPage() {
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.25rem', marginTop: '1.25rem', alignItems: 'stretch' }}>
             <div>
-              <div className="flbl" style={{ marginBottom: '.65rem' }}>Sample Profile</div>
+              <div className="flbl su-aa8efc">Sample Profile</div>
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: '.9rem' }}>
                 <div className="itile">
                   <div className="iv">144</div>
@@ -330,7 +330,7 @@ export function VrPage() {
             panes={[
                     <Fragment key="rel">
                 <h3 className="sub-t">Step 1: Data Suitability and Construct Reliability</h3>
-                <p className="body-p" style={{ marginBottom: '1.4rem' }}>
+                <p className="body-p su-137b68">
                   Before performing predictive analysis, two statistical tests assess whether the survey data is
                   mathematically suited for factor-based structural modelling, followed by internal consistency checks
                   on each construct.
@@ -378,7 +378,7 @@ export function VrPage() {
                     </div>
                   </div>
                 </div>
-                <h4 className="sub4" style={{ marginTop: '1.75rem' }}>Construct Reliability: Cronbach’s Alpha (α)</h4>
+                <h4 className="sub4 su-ea2d86">Construct Reliability: Cronbach’s Alpha (α)</h4>
                 <p className="body-p" style={{ marginBottom: '1rem' }}>
                   <strong>Cronbach’s alpha</strong>
                   {" "}
@@ -386,7 +386,7 @@ export function VrPage() {
                   It ranges from 0 to 1, with values ≥ 0.70 considered good, 0.60-0.70 acceptable in exploratory
                   research, and below 0.60 indicating poor consistency.
                 </p>
-                <div style={{ overflowX: "auto" }}>
+                <div className="su-0ddf06">
                   <table className="datable">
                   <thead>
                     <tr>
@@ -437,7 +437,7 @@ export function VrPage() {
                       <td>Acceptable</td>
                       <td>
                         <div className="abar">
-                          <div className="afill" style={{ width: '66px' }}></div>
+                          <div className="afill su-653bbf"></div>
                         </div>
                       </td>
                     </tr>
@@ -451,7 +451,7 @@ export function VrPage() {
                       <td>Acceptable</td>
                       <td>
                         <div className="abar">
-                          <div className="afill" style={{ width: '66px' }}></div>
+                          <div className="afill su-653bbf"></div>
                         </div>
                       </td>
                     </tr>
@@ -465,7 +465,7 @@ export function VrPage() {
                       <td>Acceptable</td>
                       <td>
                         <div className="abar">
-                          <div className="afill" style={{ width: '66px' }}></div>
+                          <div className="afill su-653bbf"></div>
                         </div>
                       </td>
                     </tr>
@@ -530,7 +530,7 @@ export function VrPage() {
                   coefficients represent the change in BI (in standard deviation units) per one standard deviation
                   change in the predictor.
                 </p>
-                <p className="body-p" style={{ marginBottom: '1.4rem' }}>
+                <p className="body-p su-137b68">
                   Model
                   {" "}
                   <em>R</em>
@@ -891,7 +891,7 @@ export function VrPage() {
                     expanded trial infrastructure.
                   </p>
                 </div>
-                <h4 className="sub4" style={{ marginTop: '1.75rem' }}>
+                <h4 className="sub4 su-ea2d86">
                   Supplementary Gender Comparisons (Independent
                   {" "}
                   <em>t</em>
@@ -907,7 +907,7 @@ export function VrPage() {
                   {" "}
                   &gt; 0.20), further reinforcing the cross-segment universality of VR adoption barriers.
                 </p>
-                <div style={{ overflowX: "auto" }}>
+                <div className="su-0ddf06">
                   <table className="datable">
                   <thead>
                     <tr>
@@ -973,7 +973,7 @@ export function VrPage() {
                     </Fragment>,
                     <Fragment key="med">
                 <h3 className="sub-t">Mediation Analysis: PV → HM → BI</h3>
-                <p className="body-p" style={{ marginBottom: '1.1rem' }}>
+                <p className="body-p su-bc3151">
                   <strong>Mediation analysis</strong>
                   {" "}
                   tests whether the effect of an independent variable (X) on a dependent variable (Y) operates through
@@ -1004,8 +1004,8 @@ export function VrPage() {
                       </span>
                       <div className="pnode">BI</div>
                     </div>
-                    <div style={{ overflowX: "auto" }}>
-                      <table className="datable" style={{ fontSize: '.74rem' }}>
+                    <div className="su-0ddf06">
+                      <table className="datable su-2e2432">
                         <tbody>
                         <tr>
                           <td>
@@ -1103,7 +1103,7 @@ export function VrPage() {
                       </table>
                     </div>
                     <span className="vpill vpart">Partial Mediation: Not Statistically Significant</span>
-                    <p style={{ fontSize: '.73rem', color: 'var(--text-mid)', marginTop: '.7rem', lineHeight: '1.68' }}>
+                    <p className="su-0ea4ae">
                       HM partially mediates PV → BI, but the indirect effect does not reach significance (Sobel
                       {" "}
                       <em>p</em>
@@ -1114,18 +1114,18 @@ export function VrPage() {
                   </div>
                   <div className="mcard">
                     <h4>Theoretical Contribution</h4>
-                    <p style={{ fontSize: '.78rem', color: 'var(--text-mid)', lineHeight: '1.75', marginBottom: '.75rem' }}>
+                    <p className="su-99ed41">
                       The non-significant mediation is a substantively meaningful null result. It establishes that:
                     </p>
-                    <ul style={{ paddingLeft: '1.1rem', fontSize: '.78rem', color: 'var(--text-mid)', lineHeight: '1.75' }}>
-                      <li style={{ marginBottom: '.5rem' }}>
+                    <ul className="su-35c8c2">
+                      <li className="su-e9520d">
                         Price value drives adoption intent through a
                         {" "}
                         <strong>direct cognitive path</strong>
                         : consumers assess the cost-benefit trade-off directly, not through the emotional valence of
                         anticipated pleasure.
                       </li>
-                      <li style={{ marginBottom: '.5rem' }}>
+                      <li className="su-e9520d">
                         Marketing strategies that attempt to use hedonic appeals as a substitute for genuine pricing
                         improvements are unlikely to be effective. The Sobel test confirms the indirect route is
                         negligible in magnitude.
@@ -1143,7 +1143,7 @@ export function VrPage() {
                     </Fragment>,
                     <Fragment key="mod">
                 <h3 className="sub-t">Moderation Analysis: FC × SR → BI</h3>
-                <p className="body-p" style={{ marginBottom: '1.1rem' }}>
+                <p className="body-p su-bc3151">
                   <strong>Moderation analysis</strong>
                   {" "}
                   tests whether the strength or direction of a relationship between two variables (X → Y) changes as a
@@ -1159,8 +1159,8 @@ export function VrPage() {
                       relationship? i.e., do consumers with adequate infrastructure feel less impact from physical
                       discomfort concerns?
                     </p>
-                    <div style={{ overflowX: "auto" }}>
-                      <table className="datable" style={{ fontSize: '.74rem' }}>
+                    <div className="su-0ddf06">
+                      <table className="datable su-2e2432">
                       <thead>
                         <tr>
                           <th>Predictor</th>
@@ -1224,7 +1224,7 @@ export function VrPage() {
                       <em>p</em>
                       =0.577)
                     </span>
-                    <p style={{ fontSize: '.73rem', color: 'var(--text-mid)', marginTop: '.7rem', lineHeight: '1.68' }}>
+                    <p className="su-0ea4ae">
                       The interaction term SR × FC is not statistically significant and the Δ
                       <em>R</em>
                       ² is trivially small (0.002). FC does not moderate SR’s effect on BI. Both FC and SR operate as
@@ -1233,16 +1233,16 @@ export function VrPage() {
                   </div>
                   <div className="mcard">
                     <h4>Theoretical Contribution</h4>
-                    <p style={{ fontSize: '.78rem', color: 'var(--text-mid)', lineHeight: '1.75', marginBottom: '.75rem' }}>The non-significant moderation is substantively informative. It establishes that:</p>
-                    <ul style={{ paddingLeft: '1.1rem', fontSize: '.78rem', color: 'var(--text-mid)', lineHeight: '1.75' }}>
-                      <li style={{ marginBottom: '.5rem' }}>
+                    <p className="su-99ed41">The non-significant moderation is substantively informative. It establishes that:</p>
+                    <ul className="su-35c8c2">
+                      <li className="su-e9520d">
                         Having adequate infrastructure (FC) does not attenuate physical discomfort concerns (SR). The
                         two barriers are
                         {" "}
                         <strong>orthogonal</strong>
                         : co-occurring but not interacting.
                       </li>
-                      <li style={{ marginBottom: '.5rem' }}>
+                      <li className="su-e9520d">
                         A consumer who lacks physical space
                         {" "}
                         <strong>and</strong>
@@ -1286,7 +1286,7 @@ export function VrPage() {
           </div>
 <div className="mblock" id="objective2-method">
             <h3 className="sub-t">Methodology</h3>
-            <p className="body-p" style={{ marginBottom: '1.2rem' }}>
+            <p className="body-p su-953102">
               A literature review of organisational purchasing research and consumer decision-making theory, combined with
               case study compilation across three technology domains: Personal Computers (1950 to present), Electric
               Vehicles (1996 to present) and AI tools (2022 to present). They were selected because together they cover
@@ -1356,7 +1356,7 @@ export function VrPage() {
                 <PhaseTimeline tech="pc" />
                 
                 <div className="ctw">
-                  <div style={{ overflowX: "auto" }}>
+                  <div className="su-0ddf06">
                     <table className="ct">
                     <thead>
                       <tr>
@@ -1601,8 +1601,8 @@ export function VrPage() {
                 </p>
               </div>
             </div>
-            <div className="ctw" style={{ marginTop: '1.75rem' }}>
-              <div style={{ overflowX: "auto" }}>
+            <div className="ctw su-ea2d86">
+              <div className="su-0ddf06">
                 <table className="ct">
                 <thead>
                   <tr>
@@ -1678,7 +1678,7 @@ export function VrPage() {
           </div>
 <div className="mblock" id="objective3-method">
             <h3 className="sub-t">Methodology</h3>
-            <p className="body-p" style={{ marginBottom: '1.2rem' }}>
+            <p className="body-p su-953102">
               The VR market landscape is analysed through industry reports and in-depth case studies of three headset
               manufacturers: Meta Platforms (Oculus/Reality Labs), Sony Interactive Entertainment (PlayStation VR/PSVR2) and
               HTC Corporation (Vive series). They were selected from five eligible manufacturers to give the widest
@@ -1727,7 +1727,7 @@ export function VrPage() {
                     <span className="kv">&lt; 200K</span>
                   </div>
                 </div>
-                <p style={{ fontSize: '.76rem', color: 'var(--text-mid)', lineHeight: '1.67', margin: '.8rem 0' }}>
+                <p className="su-cc39b3">
                   Meta’s subsidised pricing strategy collapsed standalone VR to near-console levels,
                   capturing dominant global market share. Quest 2 at USD 299 captured ~75% of the global
                   market. The Quest Pro (USD 1,499, 2022), enterprise hardware without enterprise channel,
@@ -1794,7 +1794,7 @@ export function VrPage() {
                     <span className="kv">40%</span>
                   </div>
                 </div>
-                <p style={{ fontSize: '.76rem', color: 'var(--text-mid)', lineHeight: '1.67', margin: '.8rem 0' }}>
+                <p className="su-cc39b3">
                   The analytically significant pricing event: when PSVR2 was temporarily discounted from USD
                   549 to USD 349, one retailer reported a 2,300% increase in daily sales on day one: more
                   units sold that day than in the entire prior period at USD 549. Sony subsequently reverted
@@ -1860,7 +1860,7 @@ export function VrPage() {
                     <span className="kv">USD 1.1B</span>
                   </div>
                 </div>
-                <p style={{ fontSize: '.76rem', color: 'var(--text-mid)', lineHeight: '1.67', margin: '.8rem 0' }}>
+                <p className="su-cc39b3">
                   The most coherent strategic narrative given Meta’s loss-leading context. HTC publicly
                   acknowledged the consumer market was “artificially subsidised” to prices only Meta could
                   sustain. Formal enterprise market exit in 2021 enabled sustainable margins. The 2024
@@ -1902,7 +1902,7 @@ export function VrPage() {
           </div>
           <hr className="divider" />
           <h3 className="sub-t">The Four Strategic Levers: Cross-Case Analysis</h3>
-          <p className="body-p" style={{ marginBottom: '1.4rem' }}>
+          <p className="body-p su-137b68">
             Across four phases and three manufacturers, four strategic levers interact non-linearly. A
             manufacturer misaligning even one lever with its target segment risks systemic failure, as
             demonstrated by Meta’s Quest Pro at USD 1,499 in 2022.

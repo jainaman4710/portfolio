@@ -1,4 +1,4 @@
-export type InternshipImpact = { value: string; label: string }
+type InternshipImpact = { value: string; label: string }
 
 export type Internship = {
   role: string

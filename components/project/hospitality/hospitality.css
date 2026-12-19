@@ -78,3 +78,9 @@
 .phase-item { display: flex; gap: var(--pf-s1); align-items: flex-start; font-size: 14px; color: var(--pf-soft); margin-bottom: var(--pf-s1); line-height: 1.5; }
 .phase-item::before { content: '\2192'; color: var(--pf-soft); flex-shrink: 0; }
 @media (min-width: 768px) { .data-card-wide { grid-column: span 2; } }
+
+
+/* Repeated inline styles moved to classes (!important keeps inline-style precedence) */
+.su-1f495c{max-width:360px !important;margin:0 auto !important}
+.su-16d7fc{margin-bottom:48px !important}
+.su-867774{margin-bottom:24px !important}

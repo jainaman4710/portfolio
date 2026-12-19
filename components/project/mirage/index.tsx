@@ -1,3 +1,4 @@
+import Image from "next/image"
 import type { CSSProperties } from "react"
 import { ProjectPage } from "../project-page"
 import { MirageBehaviors } from "./client"
@@ -200,13 +201,13 @@ export function MiragePage() {
             </h3>
             <div className="whatif">
               <div className="wi">
-                <img src="/projects/images/mirage-fe4619f1.webp" alt="A man surrounded by mood emojis, checking a smartwatch" />
+                <Image src="/projects/images/mirage-fe4619f1.webp" width={277} height={366} sizes="230px" quality={90} alt="A man surrounded by mood emojis, checking a smartwatch" />
                 <h4>
                   Mood changing pills and injectables
                 </h4>
               </div>
               <div className="wi">
-                <img src="/projects/images/mirage-f99595fc.webp" alt="A bowl of snacks with a fastest-chewers leaderboard" />
+                <Image src="/projects/images/mirage-f99595fc.webp" width={400} height={335} sizes="360px" quality={90} alt="A bowl of snacks with a fastest-chewers leaderboard" />
                 <h4>
                   Snacking = Chewing Competition
                 </h4>
@@ -299,7 +300,7 @@ export function MiragePage() {
           </div>
         </div>
       </section>
-      <section id="concept" style={{"background": "var(--bg2)"}}>
+      <section id="concept" className="su-0c8637">
         <div className="wrap">
           <div className="sh">
             <h2>
@@ -554,7 +555,7 @@ export function MiragePage() {
               Simple Reflection, Subtle Shift
             </h2>
           </div>
-          <p className="body-text" style={{"marginTop": "1.25rem"}}>
+          <p className="body-text su-b700c0">
             One idea, two situations. In a private space Mirage responds to one person who has gone still. In a shared space it responds to the room. The principle is the same in both: the mirror waits until you have stopped using it, then offers a pause.
           </p>
           <div className="tabs" role="tablist">
@@ -821,14 +822,14 @@ export function MiragePage() {
           </div>
         </div>
       </section>
-      <section id="how" style={{"background": "var(--bg2)"}}>
+      <section id="how" className="su-0c8637">
         <div className="wrap">
           <div className="sh">
             <h2>
               One Mirror, Six States
             </h2>
           </div>
-          <p className="body-text" style={{"marginTop": "1.25rem"}}>
+          <p className="body-text su-b700c0">
             Mirage has no menu, no app and no settings to learn. Everything it does is decided by one quiet question:
             {" "}
             <strong style={{"color": "var(--red)"}}>
@@ -1367,14 +1368,14 @@ export function MiragePage() {
           </div>
         </div>
       </section>
-      <section id="boundaries" style={{"background": "var(--bg2)"}}>
+      <section id="boundaries" className="su-0c8637">
         <div className="wrap">
           <div className="sh">
             <h2>
               What Mirage Is Not
             </h2>
           </div>
-          <p className="body-text" style={{"marginTop": "1.25rem"}}>
+          <p className="body-text su-b700c0">
             A product that gives boredom back has to be defined as much by what it refuses to do as by what it does.
           </p>
           <div className="contrast fade-up">

@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { ProjectPage } from "../project-page"
 import "./promptassist.css"
 
@@ -175,10 +176,12 @@ export function PromptassistPage() {
             </div>
           </div>
           <figure className="fig">
-            <img
+            <Image
               src="/projects/images/promptassist-review-card.webp"
               width={1450}
               height={620}
+              sizes="(max-width: 900px) 100vw, 660px"
+              quality={90}
               alt="PromptAssist review card on a ChatGPT page showing the recap of what changed"
             />
           </figure>
@@ -220,10 +223,12 @@ export function PromptassistPage() {
                 </div>
               </div>
               <figure className="fig">
-                <img
+                <Image
                   src="/projects/images/promptassist-side-panel.webp"
                   width={445}
                   height={891}
+                  sizes="280px"
+                  quality={90}
                   alt="Side panel with the enhanced prompt and the recap of what changed"
                 />
                 <figcaption>The side panel, opened in Microsoft Edge</figcaption>

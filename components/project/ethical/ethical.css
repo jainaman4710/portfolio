@@ -135,16 +135,12 @@
 .pf-page.pg-ethical .quote-section {padding-block:48px;background:var(--g800);text-align:center}
 .pf-page.pg-ethical .quote-text {font-family: var(--pf-serif);font-size:25px;font-weight:600;color:var(--g100);line-height:1.45;max-width:720px;margin:0 auto 14px}
 .pf-page.pg-ethical .quote-author {font-size:14px;color:var(--g200);letter-spacing:0.02em}
-.pf-page.pg-ethical .fade-up {opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
-.pf-page.pg-ethical .fade-up.visible {opacity:1;transform:none}
 
 .pf-page.pg-ethical {
   padding-top: var(--pf-header-h);
 }
 
 .pf-page.pg-ethical h1, .pf-page.pg-ethical h2, .pf-page.pg-ethical h3 { font-weight: 600; }
-
-.pf-page.pg-ethical .fade-up { opacity: 1 !important; transform: none !important; }
 .pf-page.pg-ethical .sol-pane { opacity: 1 !important; transform: none !important; }
 .pf-page.pg-ethical .sol-tab {padding:9px 18px;min-height:40px;font-size:14px;font-weight:400;color:var(--muted);border-radius:7px;cursor:pointer;transition:all .15s;border:none;background:none;font-family: var(--pf-sans)}
 .pf-page.pg-ethical .quote-author {font-size:14px;color:var(--g200);letter-spacing:0.02em}
@@ -197,3 +193,20 @@
 .pf-page.pg-ethical .bench-radar-wrap { align-self: center; }
 .pf-page.pg-ethical .sec-title { font-size: 24px; }
 }
+
+
+/* Repeated inline styles moved to classes (!important keeps inline-style precedence) */
+.su-4fea16{color:var(--g600) !important}
+.su-b6a9d8{color:var(--t400) !important}
+.su-147ee0{width:31% !important;background:var(--a400) !important}
+.su-ba3e99{color:var(--a400) !important}
+.su-27679a{position:relative !important;width:100% !important;height:170px !important}
+.su-b9199e{font-size:20px !important}
+.su-c15acd{color:var(--g600) !important;font-weight:500 !important}
+.su-484b21{width:80% !important;background:var(--g400) !important}
+.su-56f435{margin-top:12px !important}
+.su-c9b63f{color:var(--b400) !important;font-weight:500 !important}
+.su-62a189{color:var(--t400) !important;font-weight:500 !important}
+.su-6e71fd{color:var(--a400) !important;font-weight:500 !important}
+.su-b569ca{font-size:10px !important;color:var(--muted) !important}
+.su-d2c171{margin-top:10px !important}

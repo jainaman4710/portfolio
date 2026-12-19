@@ -633,7 +633,7 @@ export function AmoristPage() {
                         <br />
                         Base: Dry Cedar, Ambroxan (8hr longevity)
                       </div>
-                      <div style={{ display: 'flex', gap: '4px', marginTop: '5px' }}>
+                      <div className="su-bf5a26">
                         <span className="badge badge-purple">Breathable</span>
                         <span className="badge badge-purple">Fresh</span>
                       </div>
@@ -684,7 +684,7 @@ export function AmoristPage() {
                         <br />
                         Base: Soft White Musk (just-showered aura)
                       </div>
-                      <div style={{ display: 'flex', gap: '4px', marginTop: '5px' }}>
+                      <div className="su-bf5a26">
                         <span className="badge badge-pink">Clean</span>
                         <span className="badge badge-pink">Focused</span>
                       </div>
@@ -745,7 +745,7 @@ export function AmoristPage() {
                         <br />
                         Base: Earthy Cedarwood (petrichor)
                       </div>
-                      <div style={{ display: 'flex', gap: '4px', marginTop: '5px' }}>
+                      <div className="su-bf5a26">
                         <span className="badge badge-purple">Earthy</span>
                         <span className="badge badge-purple">Grounding</span>
                       </div>
@@ -801,7 +801,7 @@ export function AmoristPage() {
                         <br />
                         Base: Rain-washed musk (mood uplift)
                       </div>
-                      <div style={{ display: 'flex', gap: '4px', marginTop: '5px' }}>
+                      <div className="su-bf5a26">
                         <span className="badge badge-pink">Uplifting</span>
                         <span className="badge badge-pink">Dewy</span>
                       </div>
@@ -871,7 +871,7 @@ export function AmoristPage() {
                         <br />
                         Base: Rich Leather, Amber (12hr longevity)
                       </div>
-                      <div style={{ display: 'flex', gap: '4px', marginTop: '5px' }}>
+                      <div className="su-bf5a26">
                         <span className="badge badge-purple">Magnetic</span>
                         <span className="badge badge-purple">Evening</span>
                       </div>
@@ -933,7 +933,7 @@ export function AmoristPage() {
                         <br />
                         Base: Rich Amber, Deep Resin (silk-cling)
                       </div>
-                      <div style={{ display: 'flex', gap: '4px', marginTop: '5px' }}>
+                      <div className="su-bf5a26">
                         <span className="badge badge-pink">Romantic</span>
                         <span className="badge badge-pink">Festive</span>
                       </div>
@@ -1795,13 +1795,13 @@ export function AmoristPage() {
                 <span>CTR</span>
                 <span>Conversion</span>
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '4px', fontSize: '12px', color: 'var(--muted)', padding: '4px 0', borderBottom: '1px solid var(--border)' }}>
+              <div className="su-0352ca">
                 <span className="x-fw-600_c-text" >WhatsApp</span>
                 <span>85-90%</span>
                 <span>25-35%</span>
                 <span>8-12%</span>
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '4px', fontSize: '12px', color: 'var(--muted)', padding: '4px 0', borderBottom: '1px solid var(--border)' }}>
+              <div className="su-0352ca">
                 <span className="x-fw-600_c-text" >Email</span>
                 <span>18-22%</span>
                 <span>2-4%</span>

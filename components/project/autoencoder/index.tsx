@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { ProjectPage } from "../project-page"
 import "./autoencoder.css"
 
@@ -104,11 +105,11 @@ export function AutoencoderPage() {
             </div>
             <div className="ae-spacer" />
             <figure className="ae-fig">
-              <img src="/projects/images/autoencoder-37ae0b6d.webp" alt="Sample 173: load channels and optimal topology" />
+              <Image src="/projects/images/autoencoder-37ae0b6d.webp" width={988} height={496} sizes="(max-width: 1000px) 100vw, 1000px" quality={90} alt="Sample 173: load channels and optimal topology" />
               <figcaption>Sample 173. From left: load channel Fx, load channel Fy, combined load magnitude, and the FEM optimal topology that the network learns to predict.</figcaption>
             </figure>
             <figure className="ae-fig ae-fig-last">
-              <img src="/projects/images/autoencoder-5c91b4da.webp" alt="Sample 6050: load channels and optimal topology" />
+              <Image src="/projects/images/autoencoder-5c91b4da.webp" width={988} height={496} sizes="(max-width: 1000px) 100vw, 1000px" quality={90} alt="Sample 6050: load channels and optimal topology" />
               <figcaption>Sample 6050. A different load configuration produces a very different optimal structure, which is what makes the mapping hard to learn.</figcaption>
             </figure>
           </section>

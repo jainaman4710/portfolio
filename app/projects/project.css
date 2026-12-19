@@ -116,7 +116,6 @@
 /* Layout */
 .pf-container { width: 100%; max-width: calc(var(--pf-max) + 2 * var(--pf-pad)); margin: 0 auto; padding: 0 var(--pf-pad); }
 .pf-section { padding: var(--pf-s4) 0; border-top: 1px solid var(--pf-line); }
-.pf-label { font-size: 13px; font-weight: 600; line-height: 1.4; color: var(--pf-soft); margin-bottom: var(--pf-s1); }
 .pf-lede { color: var(--pf-soft); max-width: 65ch; margin-bottom: var(--pf-s4); }
 .pf-grid { display: grid; gap: var(--pf-s3); }
 .pf-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -127,8 +126,6 @@
 
 /* Hero */
 .pf-hero { padding: calc(var(--pf-header-h) + var(--pf-s4)) 0 var(--pf-s4); }
-.pf-rule { width: 48px; height: 3px; background: var(--pf-accent); margin-bottom: var(--pf-s2); }
-.pf-eyebrow { font-size: 14px; color: var(--pf-soft); margin-bottom: var(--pf-s1); }
 .pf-hero h1 { max-width: 20ch; margin-bottom: var(--pf-s2); }
 .pf-hero-lede { color: var(--pf-soft); max-width: 65ch; margin-bottom: var(--pf-s4); }
 .pf-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--pf-s3); border-top: 1px solid var(--pf-line); padding-top: var(--pf-s3); }
@@ -143,7 +140,6 @@
 .pf-chart-title { font-family: var(--pf-sans); font-size: 1rem; font-weight: 600; line-height: 1.4; margin-bottom: 4px; color: var(--pf-text); }
 .pf-chart-sub { font-size: 14px; color: var(--pf-soft); line-height: 1.5; margin-bottom: var(--pf-s2); }
 .pf-chip { display: inline-block; font-size: 13px; line-height: 1.4; padding: 2px 8px; border: 1px solid var(--pf-line); border-radius: var(--pf-r-sm); color: var(--pf-text); background: var(--pf-page); }
-.pf-chip-solid { border-color: var(--pf-blue); background: var(--pf-blue); color: var(--pf-surface); }
 .pf-note { background: var(--pf-page); border: 1px solid var(--pf-line); border-radius: var(--pf-r-lg); padding: var(--pf-s3); }
 .pf-code { font-size: 14px; background: var(--pf-page); border: 1px solid var(--pf-line); border-radius: var(--pf-r-sm); padding: var(--pf-s1) 12px; overflow-x: auto; }
 
@@ -159,8 +155,6 @@
 .pf-tab:hover { color: var(--pf-blue); }
 .pf-tab[aria-selected='true'] { background: var(--pf-blue); color: var(--pf-surface); }
 @media (max-width: 767px) { .pf-tabs { flex-direction: column; } .pf-tab { border-right: 0; border-bottom: 1px solid var(--pf-line); } .pf-tab:last-child { border-bottom: 0; } }
-
-.pf-footer { border-top: 1px solid var(--pf-line); background: var(--pf-surface); padding: var(--pf-s4) var(--pf-pad); text-align: center; font-size: 14px; color: var(--pf-soft); line-height: 1.7; }
 
 .pf-page [data-tip] { position: relative; cursor: help; }
 .pf-page [data-tip]::after {
@@ -195,8 +189,7 @@ main.pf-page.pf-unified :is(.hero, #hero) :is(.hero-tag, .hero-eyebrow) {
   color: var(--pf-blue);
   border-color: var(--pf-line);
 }
-main.pf-page.pf-unified :is(.hero, #hero) .hero-tag,
-main.pf-page.pf-unified:not(.pg-linguafly) :is(.hero, #hero) .hero-eyebrow {
+main.pf-page.pf-unified :is(.hero, #hero) .hero-tag {
   background: var(--pf-blue-soft);
 }
 main.pf-page.pf-unified :is(.hero, #hero) :is(.hero-sub, .hero-desc, .hero-tagline, .hero-meta-chip) {
@@ -214,8 +207,7 @@ main.pf-page.pf-unified .hero-cards .hcard {
 }
 /* The GNN metrics previously had no card treatment; keep their open layout. */
 main.pf-page.pf-unified.pg-gnn .hero .hero-stat { background: transparent; }
-main.pf-page.pf-unified :is(.hero, #hero) :is(.hero-kpi-val, .hero-stat .val, .hero-stat .num, .stat-num, .stat-val, .hv, .sv),
-main.pf-page.pf-unified.pg-ipl .facts b {
+main.pf-page.pf-unified :is(.hero, #hero) :is(.hero-kpi-val, .hero-stat .val, .hero-stat .num, .stat-num, .stat-val, .hv, .sv) {
   color: var(--pf-blue);
 }
 main.pf-page.pf-unified :is(.hero, #hero) :is(.hero-kpi-lbl, .hero-stat .lbl, .hero-stat .desc, .stat-label, .hl, .hs) {
@@ -223,20 +215,11 @@ main.pf-page.pf-unified :is(.hero, #hero) :is(.hero-kpi-lbl, .hero-stat .lbl, .h
 }
 main.pf-page.pf-unified.pg-gnn .hero p { color: var(--pf-soft); }
 main.pf-page.pf-unified.pg-amorist .hero-kpi { border: 1px solid var(--pf-line); }
-main.pf-page.pf-unified.pg-nykaa .hero-meta-item .label { color: var(--pf-soft); }
-main.pf-page.pf-unified.pg-nykaa .hero-meta-item .value { color: var(--pf-text); }
-main.pf-page.pf-unified.pg-nykaa .hero-divider { background: var(--pf-line); }
 main.pf-page.pf-unified.pg-autoencoder .hero .badge {
   background: var(--pf-blue-soft);
   color: var(--pf-blue);
   border-color: var(--pf-line);
 }
-main.pf-page.pf-unified.pg-linguafly .hsc-hd {
-  background: var(--pf-blue-soft);
-  color: var(--pf-blue);
-}
-main.pf-page.pf-unified.pg-vr .btp-stamp { background: var(--pf-blue); }
-main.pf-page.pf-unified.pg-vr .btp-stamp .bs-badge { background: var(--pf-blue-hover); }
 
 /* Shared primary and secondary hero actions. */
 main.pf-page.pf-unified :is(.hero, #hero) :is(.btn-primary, .btn-p) {
@@ -267,8 +250,6 @@ main.pf-page.pf-unified.pg-vr :is(#abstract, #objective1, #objective3) { backgro
 main.pf-page.pf-unified.pg-vr .hmeta-pill { background: var(--pf-surface); }
 main.pf-page.pf-unified.pg-vr #methodology { background: var(--pf-page); }
 main.pf-page.pf-unified.pg-vr #conclusions { background: var(--pf-page); color: var(--pf-text); }
-main.pf-page.pf-unified.pg-vr #conclusions .sec-lbl { color: var(--pf-blue); }
-main.pf-page.pf-unified.pg-vr #conclusions .sec-lbl::before { background: var(--pf-blue); }
 main.pf-page.pf-unified.pg-vr #conclusions h2.sec-t { color: var(--pf-text); }
 main.pf-page.pf-unified.pg-vr #conclusions :is(.ccon, .cov) {
   background: var(--pf-surface);
@@ -286,12 +267,8 @@ main.pf-page.pf-unified footer {
   border-top: 1px solid var(--pf-line);
 }
 main.pf-page.pf-unified footer a { color: var(--pf-blue); }
-main.pf-page.pf-unified.pg-amorist footer .footer-brand,
-main.pf-page.pf-unified.pg-nykaa footer .footer-left .name { color: var(--pf-text); }
-main.pf-page.pf-unified.pg-amorist footer .footer-sub,
 main.pf-page.pf-unified.pg-nykaa footer :is(.detail, .org) { color: var(--pf-soft); }
 /* Amorist's footer has a legacy inline light-blue colour for this line. */
-main.pf-page.pf-unified.pg-amorist footer .footer-sub strong { color: var(--pf-text) !important; }
 main.pf-page.pf-unified.pg-nykaa footer .comp,
 main.pf-page.pf-unified.pg-vr footer span { color: var(--pf-blue); }
 
@@ -311,7 +288,6 @@ main.pf-page.pf-unified :is(.hero, #hero)::after { background: none; }
 main.pf-page.pf-unified :is(.card, .pf-card, .chart-card, .chart-wrap, .pf-chart, .hero-stat, .hero-kpi, .stat-card, .hcard) { box-shadow: none; }
 main.pf-page.pf-unified :is(.card, .pf-card, .chart-card, .chart-wrap, .hero-stat, .hero-kpi, .hcard):hover { box-shadow: none; }
 main.pf-page.pf-unified :is(.section-title, .sec-title, .sec-t) { color: var(--pf-text); }
-main.pf-page.pf-unified .sec-eyebrow-line { background: var(--pf-blue); }
 main.pf-page.pf-unified :is(.hero, #hero) .hero-ring { border-color: var(--pf-line) !important; }
 main.pf-page.pf-unified.pg-gnn { --accent: var(--pf-blue); }
 main.pf-page.pf-unified.pg-gnn :is(.stat-card, .deploy-card) { background: var(--pf-surface); color: var(--pf-text); border: 1px solid var(--pf-line); }
@@ -348,7 +324,6 @@ main.pf-page.pf-unified.pg-amorist :is(.os-desc, .pt-hero .ptier-name, .pt-hero 
 main.pf-page.pf-unified.pg-amorist .pt-hero .ptier-role-lbl { background: var(--pf-blue-soft); color: var(--pf-blue); }
 main.pf-page.pf-unified.pg-amorist .oliver-stage { background: var(--pf-page); border-color: var(--pf-line); }
 main.pf-page.pf-unified.pg-vr :is(.obj-statement, .sdv) { background: var(--pf-surface); color: var(--pf-text); border-color: var(--pf-line); }
-main.pf-page.pf-unified.pg-vr .obj-statement .os-label,
 main.pf-page.pf-unified.pg-vr .sdv .dr { color: var(--pf-blue); }
 main.pf-page.pf-unified.pg-vr .obj-statement .os-text { color: var(--pf-soft); }
 main.pf-page.pf-unified.pg-vr :is(.dvp.ent, .dvp.con) { background: var(--pf-surface); }

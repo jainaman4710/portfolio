@@ -94,49 +94,49 @@ export function EthicalPage() {
               <div className="ebar-track">
                 <div className="ebar-fill" style={{ width: '39%', background: 'var(--g400)' }}></div>
               </div>
-              <span className="ebar-val" style={{ color: 'var(--g600)' }}>39%</span>
+              <span className="ebar-val su-4fea16">39%</span>
             </div>
             <div className="ebar-row">
               <span className="ebar-label">Carrying reusable items</span>
               <div className="ebar-track">
                 <div className="ebar-fill" style={{ width: '38%', background: 'var(--g400)' }}></div>
               </div>
-              <span className="ebar-val" style={{ color: 'var(--g600)' }}>38%</span>
+              <span className="ebar-val su-4fea16">38%</span>
             </div>
             <div className="ebar-row">
               <span className="ebar-label">Being vegetarian</span>
               <div className="ebar-track">
                 <div className="ebar-fill" style={{ width: '33%', background: 'var(--t400)' }}></div>
               </div>
-              <span className="ebar-val" style={{ color: 'var(--t400)' }}>33%</span>
+              <span className="ebar-val su-b6a9d8">33%</span>
             </div>
             <div className="ebar-row">
               <span className="ebar-label">Avoiding driving</span>
               <div className="ebar-track">
                 <div className="ebar-fill" style={{ width: '32%', background: 'var(--t400)' }}></div>
               </div>
-              <span className="ebar-val" style={{ color: 'var(--t400)' }}>32%</span>
+              <span className="ebar-val su-b6a9d8">32%</span>
             </div>
             <div className="ebar-row">
               <span className="ebar-label">Recycling</span>
               <div className="ebar-track">
-                <div className="ebar-fill" style={{ width: '31%', background: 'var(--a400)' }}></div>
+                <div className="ebar-fill su-147ee0"></div>
               </div>
-              <span className="ebar-val" style={{ color: 'var(--a400)' }}>31%</span>
+              <span className="ebar-val su-ba3e99">31%</span>
             </div>
             <div className="ebar-row">
               <span className="ebar-label">Composting</span>
               <div className="ebar-track">
-                <div className="ebar-fill" style={{ width: '31%', background: 'var(--a400)' }}></div>
+                <div className="ebar-fill su-147ee0"></div>
               </div>
-              <span className="ebar-val" style={{ color: 'var(--a400)' }}>31%</span>
+              <span className="ebar-val su-ba3e99">31%</span>
             </div>
             <div className="ebar-row">
               <span className="ebar-label">Avoiding disposables</span>
               <div className="ebar-track">
-                <div className="ebar-fill" style={{ width: '31%', background: 'var(--a400)' }}></div>
+                <div className="ebar-fill su-147ee0"></div>
               </div>
-              <span className="ebar-val" style={{ color: 'var(--a400)' }}>31%</span>
+              <span className="ebar-val su-ba3e99">31%</span>
             </div>
           </div>
           <div className="chart-card">
@@ -163,7 +163,7 @@ export function EthicalPage() {
             </div>
             <div className="lc-row">
               <span className="lc-name">CO2 from usage only</span>
-              <span className="lc-pct" style={{ color: 'var(--t400)' }}>10 Kg</span>
+              <span className="lc-pct su-b6a9d8">10 Kg</span>
             </div>
             <div className="lc-row">
               <span className="lc-name">Total lifecycle CO2</span>
@@ -172,7 +172,7 @@ export function EthicalPage() {
           </div>
           <div className="chart-card">
             <div className="chart-label">CO2 emissions trajectory: electronics industry</div>
-            <div style={{ position: 'relative', width: '100%', height: '170px' }}>
+            <div className="su-27679a">
               <EmissionsChartChart />
             </div>
           </div>
@@ -328,7 +328,7 @@ export function EthicalPage() {
               <div className="policy-chart-row">
                 <div className="pol-chart-card">
                   <div className="chart-label">Projected funds mobilised (lakh Cr)</div>
-                  <div style={{ position: 'relative', width: '100%', height: '170px' }}>
+                  <div className="su-27679a">
                     <PolicyChartChart />
                   </div>
                 </div>
@@ -385,7 +385,7 @@ export function EthicalPage() {
               <div className="tech-grid">
                 <div className="tech-card">
                   <div className="tech-top">
-                    <div className="tech-icon g" style={{ fontSize: '20px' }}>⚡</div>
+                    <div className="tech-icon g su-b9199e">⚡</div>
                     <div>
                       <div className="tech-title">Renewable energy optimiser</div>
                       <div className="tech-desc">
@@ -398,16 +398,16 @@ export function EthicalPage() {
                     <div className="tbar-row">
                       <div className="tbar-label">
                         <span>Cost reduction</span>
-                        <span style={{ color: 'var(--g600)', fontWeight: '500' }}>High</span>
+                        <span className="su-c15acd">High</span>
                       </div>
                       <div className="tbar-track">
-                        <div className="tbar-fill" style={{ width: '80%', background: 'var(--g400)' }}></div>
+                        <div className="tbar-fill su-484b21"></div>
                       </div>
                     </div>
                     <div className="tbar-row">
                       <div className="tbar-label">
                         <span>Carbon footprint minimisation</span>
-                        <span style={{ color: 'var(--g600)', fontWeight: '500' }}>Very high</span>
+                        <span className="su-c15acd">Very high</span>
                       </div>
                       <div className="tbar-track">
                         <div className="tbar-fill" style={{ width: '90%', background: 'var(--g400)' }}></div>
@@ -416,14 +416,14 @@ export function EthicalPage() {
                     <div className="tbar-row">
                       <div className="tbar-label">
                         <span>Operational efficiency</span>
-                        <span style={{ color: 'var(--g600)', fontWeight: '500' }}>High</span>
+                        <span className="su-c15acd">High</span>
                       </div>
                       <div className="tbar-track">
                         <div className="tbar-fill" style={{ width: '75%', background: 'var(--t400)' }}></div>
                       </div>
                     </div>
                   </div>
-                  <div style={{ marginTop: '12px' }}>
+                  <div className="su-56f435">
                     <div className="tech-feat">Neural networks, decision trees, and random forests analyse historical energy patterns</div>
                     <div className="tech-feat">Time-series forecasting optimises energy procurement and scheduling</div>
                     <div className="tech-feat">Multi-objective algorithms balance cost, carbon, and operational efficiency</div>
@@ -431,7 +431,7 @@ export function EthicalPage() {
                 </div>
                 <div className="tech-card">
                   <div className="tech-top">
-                    <div className="tech-icon b" style={{ fontSize: '20px' }}>🔗</div>
+                    <div className="tech-icon b su-b9199e">🔗</div>
                     <div>
                       <div className="tech-title">Blockchain product traceability</div>
                       <div className="tech-desc">
@@ -444,7 +444,7 @@ export function EthicalPage() {
                     <div className="tbar-row">
                       <div className="tbar-label">
                         <span>Supply chain visibility</span>
-                        <span style={{ color: 'var(--b400)', fontWeight: '500' }}>Full</span>
+                        <span className="su-c9b63f">Full</span>
                       </div>
                       <div className="tbar-track">
                         <div className="tbar-fill" style={{ width: '95%', background: 'var(--b400)' }}></div>
@@ -453,7 +453,7 @@ export function EthicalPage() {
                     <div className="tbar-row">
                       <div className="tbar-label">
                         <span>Data privacy</span>
-                        <span style={{ color: 'var(--b400)', fontWeight: '500' }}>High</span>
+                        <span className="su-c9b63f">High</span>
                       </div>
                       <div className="tbar-track">
                         <div className="tbar-fill" style={{ width: '80%', background: 'var(--b400)' }}></div>
@@ -469,7 +469,7 @@ export function EthicalPage() {
                       </div>
                     </div>
                   </div>
-                  <div style={{ marginTop: '12px' }}>
+                  <div className="su-56f435">
                     <div className="tech-feat">Permissioned blockchain with smart contracts records every transaction</div>
                     <div className="tech-feat">RFID tags and sensors auto-capture product info at each supply chain stage</div>
                     <div className="tech-feat">Cryptographic techniques maintain privacy while ensuring transparency</div>
@@ -477,7 +477,7 @@ export function EthicalPage() {
                 </div>
                 <div className="tech-card">
                   <div className="tech-top">
-                    <div className="tech-icon t" style={{ fontSize: '20px' }}>🌎</div>
+                    <div className="tech-icon t su-b9199e">🌎</div>
                     <div>
                       <div className="tech-title">Carbon footprint tracker</div>
                       <div className="tech-desc">
@@ -490,7 +490,7 @@ export function EthicalPage() {
                     <div className="tbar-row">
                       <div className="tbar-label">
                         <span>Scope 1 + 2 accuracy</span>
-                        <span style={{ color: 'var(--t400)', fontWeight: '500' }}>Very high</span>
+                        <span className="su-62a189">Very high</span>
                       </div>
                       <div className="tbar-track">
                         <div className="tbar-fill" style={{ width: '92%', background: 'var(--t400)' }}></div>
@@ -499,7 +499,7 @@ export function EthicalPage() {
                     <div className="tbar-row">
                       <div className="tbar-label">
                         <span>Scope 3 coverage</span>
-                        <span style={{ color: 'var(--t400)', fontWeight: '500' }}>High</span>
+                        <span className="su-62a189">High</span>
                       </div>
                       <div className="tbar-track">
                         <div className="tbar-fill" style={{ width: '78%', background: 'var(--t400)' }}></div>
@@ -508,14 +508,14 @@ export function EthicalPage() {
                     <div className="tbar-row">
                       <div className="tbar-label">
                         <span>Automated reporting</span>
-                        <span style={{ color: 'var(--g600)', fontWeight: '500' }}>Full</span>
+                        <span className="su-c15acd">Full</span>
                       </div>
                       <div className="tbar-track">
                         <div className="tbar-fill" style={{ width: '95%', background: 'var(--g400)' }}></div>
                       </div>
                     </div>
                   </div>
-                  <div style={{ marginTop: '12px' }}>
+                  <div className="su-56f435">
                     <div className="tech-feat">Standardised methodologies per international carbon accounting standards</div>
                     <div className="tech-feat">Advanced analytics identify emission patterns and optimisation opportunities</div>
                     <div className="tech-feat">Continuous tracking with automated trend analysis and reporting</div>
@@ -523,7 +523,7 @@ export function EthicalPage() {
                 </div>
                 <div className="tech-card">
                   <div className="tech-top">
-                    <div className="tech-icon a" style={{ fontSize: '20px' }}>📦</div>
+                    <div className="tech-icon a su-b9199e">📦</div>
                     <div>
                       <div className="tech-title">Sustainable packaging advisor</div>
                       <div className="tech-desc">
@@ -536,7 +536,7 @@ export function EthicalPage() {
                     <div className="tbar-row">
                       <div className="tbar-label">
                         <span>LCA datasets</span>
-                        <span style={{ color: 'var(--a400)', fontWeight: '500' }}>8,000+</span>
+                        <span className="su-6e71fd">8,000+</span>
                       </div>
                       <div className="tbar-track">
                         <div className="tbar-fill" style={{ width: '85%', background: 'var(--a400)' }}></div>
@@ -545,7 +545,7 @@ export function EthicalPage() {
                     <div className="tbar-row">
                       <div className="tbar-label">
                         <span>Impact categories evaluated</span>
-                        <span style={{ color: 'var(--a400)', fontWeight: '500' }}>17</span>
+                        <span className="su-6e71fd">17</span>
                       </div>
                       <div className="tbar-track">
                         <div className="tbar-fill" style={{ width: '70%', background: 'var(--a400)' }}></div>
@@ -554,14 +554,14 @@ export function EthicalPage() {
                     <div className="tbar-row">
                       <div className="tbar-label">
                         <span>Database integrations</span>
-                        <span style={{ color: 'var(--g600)', fontWeight: '500' }}>3+</span>
+                        <span className="su-c15acd">3+</span>
                       </div>
                       <div className="tbar-track">
                         <div className="tbar-fill" style={{ width: '60%', background: 'var(--g400)' }}></div>
                       </div>
                     </div>
                   </div>
-                  <div style={{ marginTop: '12px' }}>
+                  <div className="su-56f435">
                     <div className="tech-feat">Evaluates 17 LCA-based categories including carbon footprint and land use</div>
                     <div className="tech-feat">Connects to ecoinvent, EU Product Environmental Footprint, material libraries</div>
                     <div className="tech-feat">Recommends optimal packaging balancing protection and recyclability</div>
@@ -610,15 +610,15 @@ export function EthicalPage() {
                   </div>
                   <div className="ops-vis">
                     <div>
-                      <div className="ops-vis-num" style={{ color: 'var(--t400)' }}>60%</div>
+                      <div className="ops-vis-num su-b6a9d8">60%</div>
                       <div className="ops-vis-label">Reduction in wood-waste streams from packaging reuse</div>
                     </div>
                     <div>
-                      <div className="ops-vis-num" style={{ color: 'var(--t400)' }}>15-20%</div>
+                      <div className="ops-vis-num su-b6a9d8">15-20%</div>
                       <div className="ops-vis-label">Lower supply-chain emissions from optimised routes</div>
                     </div>
                     <div>
-                      <div className="ops-vis-num" style={{ color: 'var(--t400)' }}>50%</div>
+                      <div className="ops-vis-num su-b6a9d8">50%</div>
                       <div className="ops-vis-label">Resale value retained on reused packaging</div>
                     </div>
                   </div>
@@ -638,7 +638,7 @@ export function EthicalPage() {
                       <div className="funnel-bar" style={{ width: '100%', background: 'var(--g600)' }}>Waste generated in-store</div>
                     </div>
                     <div className="funnel-step">
-                      <div className="funnel-bar" style={{ width: '80%', background: 'var(--g400)' }}>Sorted at labelled bin stations</div>
+                      <div className="funnel-bar su-484b21">Sorted at labelled bin stations</div>
                     </div>
                     <div className="funnel-step">
                       <div className="funnel-bar" style={{ width: '60%', background: 'var(--t400)' }}>Collected by certified recyclers</div>
@@ -647,7 +647,7 @@ export function EthicalPage() {
                       <div className="funnel-bar" style={{ width: '40%', background: 'var(--t600)' }}>Diverted from landfill (60%)</div>
                     </div>
                   </div>
-                  <div className="sol-impact" style={{ marginTop: '12px' }}>
+                  <div className="sol-impact su-56f435">
                     <div className="imp-label">Expected impact</div>
                     Up to 60% waste diverted from landfills. Green-Points system drives repeat visits and reduced
                     demand for virgin materials.
@@ -664,17 +664,17 @@ export function EthicalPage() {
                       <div style={{ flex: '1', minWidth: '120px', background: 'var(--g50)', border: '0.5px solid var(--g200)', borderRadius: '8px', padding: '12px', textAlign: 'center' }}>
                         <div style={{ fontSize: '11px', color: 'var(--g600)', fontWeight: '500', textTransform: 'uppercase', letterSpacing: '.05em', marginBottom: '4px' }}>Front-of-pack</div>
                         <div style={{ fontSize: '22px', fontWeight: '500', color: 'var(--g600)' }}>CO2e</div>
-                        <div style={{ fontSize: '10px', color: 'var(--muted)' }}>icon + numeric value</div>
+                        <div className="su-b569ca">icon + numeric value</div>
                       </div>
                       <div style={{ flex: '1', minWidth: '120px', background: 'var(--t50)', border: '0.5px solid var(--t400)', borderRadius: '8px', padding: '12px', textAlign: 'center' }}>
                         <div style={{ fontSize: '11px', color: 'var(--t600)', fontWeight: '500', textTransform: 'uppercase', letterSpacing: '.05em', marginBottom: '4px' }}>Shelf tags</div>
                         <div style={{ fontSize: '22px', fontWeight: '500', color: 'var(--t600)' }}>4.2</div>
-                        <div style={{ fontSize: '10px', color: 'var(--muted)' }}>kg CO2e per item</div>
+                        <div className="su-b569ca">kg CO2e per item</div>
                       </div>
                       <div style={{ flex: '1', minWidth: '120px', background: 'var(--b50)', border: '0.5px solid var(--b400)', borderRadius: '8px', padding: '12px', textAlign: 'center' }}>
                         <div style={{ fontSize: '11px', color: 'var(--b400)', fontWeight: '500', textTransform: 'uppercase', letterSpacing: '.05em', marginBottom: '4px' }}>App/Receipt</div>
                         <div style={{ fontSize: '22px', fontWeight: '500', color: 'var(--b400)' }}>QR</div>
-                        <div style={{ fontSize: '10px', color: 'var(--muted)' }}>links to LCA portal</div>
+                        <div className="su-b569ca">links to LCA portal</div>
                       </div>
                     </div>
                   </div>
@@ -725,7 +725,7 @@ export function EthicalPage() {
                       remediation
                     </div>
                   </div>
-                  <div className="ops-vis" style={{ marginTop: '10px' }}>
+                  <div className="ops-vis su-d2c171">
                     <div>
                       <div className="ops-vis-num">25%</div>
                       <div className="ops-vis-label">Cut in audit expenses</div>
@@ -735,7 +735,7 @@ export function EthicalPage() {
                       <div className="ops-vis-label">Decline in repeated audit requests</div>
                     </div>
                     <div>
-                      <div className="ops-vis-num" style={{ color: 'var(--t400)' }}>Lasting</div>
+                      <div className="ops-vis-num su-b6a9d8">Lasting</div>
                       <div className="ops-vis-label">Environmental performance improvements</div>
                     </div>
                   </div>
@@ -777,17 +777,17 @@ export function EthicalPage() {
                       tracks savings
                     </div>
                   </div>
-                  <div className="ops-vis" style={{ marginTop: '10px' }}>
+                  <div className="ops-vis su-d2c171">
                     <div>
-                      <div className="ops-vis-num" style={{ color: 'var(--t400)' }}>Rs 40L Cr</div>
+                      <div className="ops-vis-num su-b6a9d8">Rs 40L Cr</div>
                       <div className="ops-vis-label">Economic benefits for India by 2050</div>
                     </div>
                     <div>
-                      <div className="ops-vis-num" style={{ color: 'var(--t400)' }}>20%</div>
+                      <div className="ops-vis-num su-b6a9d8">20%</div>
                       <div className="ops-vis-label">Material cost savings for MSMEs</div>
                     </div>
                     <div>
-                      <div className="ops-vis-num" style={{ color: 'var(--t400)' }}>23%</div>
+                      <div className="ops-vis-num su-b6a9d8">23%</div>
                       <div className="ops-vis-label">National GHG reduction by 2030</div>
                     </div>
                   </div>

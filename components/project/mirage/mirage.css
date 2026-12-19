@@ -21,8 +21,6 @@ main.pf-page.pg-mirage .wrap {max-width:none;margin:0;padding:0 max(12px,calc((1
 @media (min-width:768px) {
 main.pf-page.pg-mirage .wrap {padding:0 max(24px,calc((100% - 1184px) / 4));}
 }
-main.pf-page.pg-mirage .bebas {font-family:var(--serif);}
-main.pf-page.pg-mirage .hl {color:var(--pf-blue);font-weight:600;}
 main.pf-page.pg-mirage h1,
 main.pf-page.pg-mirage h2,
 main.pf-page.pg-mirage h3,
@@ -30,8 +28,7 @@ main.pf-page.pg-mirage h4,
 main.pf-page.pg-mirage h5,
 main.pf-page.pg-mirage h6 {font-family:var(--serif);font-weight:600;}
 main.pf-page.pg-mirage #hero {background:var(--pf-page);position:relative;padding:calc(60px + 3.5rem) 0 3.5rem;}
-main.pf-page.pg-mirage #hero-canvas,
-main.pf-page.pg-mirage .hero-grid {display:none;}
+main.pf-page.pg-mirage #hero-canvas {display:none;}
 main.pf-page.pg-mirage #hero .wrap {position:relative;z-index:2;}
 main.pf-page.pg-mirage .hero-title {font-family:var(--serif);font-weight:600;font-size:clamp(2.5rem,6vw,4.75rem);line-height:1.05;letter-spacing:-0.01em;color:var(--pf-text);margin-bottom:2rem;}
 main.pf-page.pg-mirage .hero-title .red {color:var(--pf-blue);}
@@ -61,7 +58,6 @@ main.pf-page.pg-mirage .fade-up.visible {opacity:1;transform:none;}
 main.pf-page.pg-mirage .band {display:grid;grid-template-columns:200px 1fr;gap:3rem;padding:3rem 0;}
 main.pf-page.pg-mirage .band>*,
 main.pf-page.pg-mirage .tp>*,
-main.pf-page.pg-mirage .how-grid>*,
 main.pf-page.pg-mirage .story>*,
 main.pf-page.pg-mirage .simband>*,
 main.pf-page.pg-mirage .whatif>*,
@@ -119,7 +115,6 @@ main.pf-page.pg-mirage .rail>div {padding:1.5rem 1.5rem 0 0;}
 main.pf-page.pg-mirage .rail>div+div {padding-left:1.5rem;border-left:1px solid var(--pf-line);}
 main.pf-page.pg-mirage .rail .yrs {display:block;font-size:1.0625rem;font-weight:600;color:var(--pf-soft);margin:0.25rem 0 0.5rem;}
 main.pf-page.pg-mirage .rail .who {font-family:var(--serif);font-weight:600;font-size:1.5rem;color:var(--pf-blue);line-height:1.15;}
-main.pf-page.pg-mirage .rail .yr {font-family:var(--serif);font-weight:600;font-size:2.5rem;line-height:1;color:var(--pf-soft);margin-bottom:0.5rem;}
 main.pf-page.pg-mirage .rail p {font-size:1.0625rem;color:var(--pf-text);line-height:1.7;}
 main.pf-page.pg-mirage .chain {display:flex;flex-wrap:wrap;align-items:center;gap:0.5rem;margin-bottom:2rem;font-weight:600;font-size:1.125rem;color:var(--pf-text);}
 main.pf-page.pg-mirage .chain span.s {padding:0.5rem 1rem;border:1px solid var(--pf-line);background:var(--pf-surface);border-radius:6px;}
@@ -299,3 +294,8 @@ main.pf-page.pg-mirage .sx span[data-l]::before {content:attr(data-l) ': ';font-
 }
 
 main.pf-page.pg-mirage #hero p.hero-sub { color: var(--pf-text); }
+
+
+/* Repeated inline styles moved to classes (!important keeps inline-style precedence) */
+.su-0c8637{background:var(--bg2) !important}
+.su-b700c0{margin-top:1.25rem !important}

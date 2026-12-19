@@ -24,15 +24,15 @@ export function LinguaflyPage() {
           </p>
         </div>
         <div className="lf-card">
-          <h3 style={{ fontSize: "20px", marginBottom: "16px" }}>
+          <h3 className="su-76bbb2">
             At a Glance
           </h3>
           <div className="lf-row">
             <div>
-              <div style={{ fontWeight: "600" }}>
+              <div className="su-eed0f8">
                 Languages at launch
               </div>
-              <div className="lf-soft" style={{ fontSize: "14px" }}>
+              <div className="lf-soft su-433de3">
                 English and Arabic · more planned for Q4
               </div>
             </div>
@@ -42,10 +42,10 @@ export function LinguaflyPage() {
           </div>
           <div className="lf-row">
             <div>
-              <div style={{ fontWeight: "600" }}>
+              <div className="su-eed0f8">
                 Competitors analyzed in depth
               </div>
-              <div className="lf-soft" style={{ fontSize: "14px" }}>
+              <div className="lf-soft su-433de3">
                 Duolingo, Babbel, Cake, ELSA · full BMC
               </div>
             </div>
@@ -55,10 +55,10 @@ export function LinguaflyPage() {
           </div>
           <div className="lf-row">
             <div>
-              <div style={{ fontWeight: "600" }}>
+              <div className="su-eed0f8">
                 User personas researched
               </div>
-              <div className="lf-soft" style={{ fontSize: "14px" }}>
+              <div className="lf-soft su-433de3">
                 Outbound student · domestic upskiller
               </div>
             </div>
@@ -68,10 +68,10 @@ export function LinguaflyPage() {
           </div>
           <div className="lf-row">
             <div>
-              <div style={{ fontWeight: "600" }}>
+              <div className="su-eed0f8">
                 Features planned for MVP
               </div>
-              <div className="lf-soft" style={{ fontSize: "14px" }}>
+              <div className="lf-soft su-433de3">
                 Across all work streams
               </div>
             </div>
@@ -81,10 +81,10 @@ export function LinguaflyPage() {
           </div>
           <div className="lf-row">
             <div>
-              <div style={{ fontWeight: "600" }}>
+              <div className="su-eed0f8">
                 Days to MVP public launch
               </div>
-              <div className="lf-soft" style={{ fontSize: "14px" }}>
+              <div className="lf-soft su-433de3">
                 From project kickoff
               </div>
             </div>
@@ -104,10 +104,10 @@ export function LinguaflyPage() {
         </p>
         <div className="lf-grid2">
           <div className="lf-card">
-            <h3 style={{ fontSize: "20px", marginBottom: "16px" }}>
+            <h3 className="su-76bbb2">
               Vision Statement
             </h3>
-            <p style={{ margin: "0" }}>
+            <p className="su-116966">
               To become the go-to language companion for
               {" "}
               <strong>
@@ -132,10 +132,10 @@ export function LinguaflyPage() {
             </ul>
           </div>
           <div className="lf-card">
-            <h3 style={{ fontSize: "20px", marginBottom: "16px" }}>
+            <h3 className="su-76bbb2">
               Mission Statement
             </h3>
-            <p style={{ margin: "0" }}>
+            <p className="su-116966">
               LinguaFly delivers
               {" "}
               <strong>
@@ -165,7 +165,7 @@ export function LinguaflyPage() {
           </div>
         </div>
         <div className="lf-card" style={{ marginTop: "24px" }}>
-          <div style={{ display: "flex", gap: "16px", alignItems: "center", marginBottom: "16px" }}>
+          <div className="su-7d4061">
             <div className="lf-ico">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
                 <circle cx="12" cy="12" r="9" />
@@ -173,7 +173,7 @@ export function LinguaflyPage() {
                 <circle cx="12" cy="12" r="1.5" />
               </svg>
             </div>
-            <h3 style={{ fontSize: "20px" }}>
+            <h3 className="su-b9199e">
               Core Product Insight
             </h3>
           </div>
@@ -199,7 +199,7 @@ export function LinguaflyPage() {
             <span>
               USA
             </span>
-            <i style={{ width: "100%" }}>
+            <i className="su-046678">
             </i>
             <span>
               4,65,791
@@ -276,7 +276,7 @@ export function LinguaflyPage() {
         </p>
         <div className="lf-grid2">
           <div className="lf-card">
-            <div style={{ display: "flex", gap: "16px", alignItems: "center", marginBottom: "16px" }}>
+            <div className="su-7d4061">
               <div className="lf-ico">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
                   <circle cx="12" cy="8" r="4" />
@@ -284,15 +284,15 @@ export function LinguaflyPage() {
                 </svg>
               </div>
               <div>
-                <h3 style={{ fontSize: "20px" }}>
+                <h3 className="su-b9199e">
                   Jaya, 23
                 </h3>
-                <div className="lf-soft" style={{ fontSize: "14px" }}>
+                <div className="lf-soft su-433de3">
                   B.Tech EE · IIT Kanpur → M.Sc Germany, RWTH Aachen
                 </div>
               </div>
             </div>
-            <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "16px" }}>
+            <div className="su-4748c5">
               <span className="lf-chip">
                 Outbound Learner
               </span>
@@ -303,7 +303,7 @@ export function LinguaflyPage() {
                 High-Intent
               </span>
             </div>
-            <p className="lf-soft" style={{ margin: "0 0 16px" }}>
+            <p className="lf-soft su-7d0b01">
               “I’m departing in two months. I just need to communicate with Germans · even if I stutter.”
             </p>
             <ul className="lf-bul">
@@ -321,7 +321,7 @@ export function LinguaflyPage() {
                 Anxious about navigating a fully German-speaking environment from day one
               </li>
             </ul>
-            <p style={{ margin: "0", fontSize: "14px" }}>
+            <p className="su-72ab09">
               Represents the
               {" "}
               <strong>
@@ -332,7 +332,7 @@ export function LinguaflyPage() {
             </p>
           </div>
           <div className="lf-card">
-            <div style={{ display: "flex", gap: "16px", alignItems: "center", marginBottom: "16px" }}>
+            <div className="su-7d4061">
               <div className="lf-ico">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
                   <circle cx="12" cy="8" r="4" />
@@ -340,15 +340,15 @@ export function LinguaflyPage() {
                 </svg>
               </div>
               <div>
-                <h3 style={{ fontSize: "20px" }}>
+                <h3 className="su-b9199e">
                   Dishant, 19
                 </h3>
-                <div className="lf-soft" style={{ fontSize: "14px" }}>
+                <div className="lf-soft su-433de3">
                   B.Tech Mechanical · MNIT Jaipur · Freshman, Rural Background
                 </div>
               </div>
             </div>
-            <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "16px" }}>
+            <div className="su-4748c5">
               <span className="lf-chip">
                 Domestic Upskiller
               </span>
@@ -359,7 +359,7 @@ export function LinguaflyPage() {
                 Systematic
               </span>
             </div>
-            <p className="lf-soft" style={{ margin: "0 0 16px" }}>
+            <p className="lf-soft su-7d0b01">
               “I have the basics · I just need a system. And I want to understand what my friends type in
               group chat.”
             </p>
@@ -378,7 +378,7 @@ export function LinguaflyPage() {
                 Embarrassed to ask friends; needs a private, judgment-free learning environment
               </li>
             </ul>
-            <p style={{ margin: "0", fontSize: "14px" }}>
+            <p className="su-72ab09">
               Represents the
               {" "}
               <strong>
@@ -2537,7 +2537,7 @@ export function LinguaflyPage() {
                     </span>
                     {" "}
                     <div className="rice-bar">
-                      <div className="rice-bar-fill" style={{ width: "100%" }}>
+                      <div className="rice-bar-fill su-046678">
                       </div>
                     </div>
                   </td>
@@ -3294,7 +3294,7 @@ export function LinguaflyPage() {
             </div>
             <div className="gcells">
               <div className="gcol">
-                <div className="gbar gb-b" style={{ left: "4%", width: "89%" }}>
+                <div className="gbar gb-b su-565692">
                   English Lessons
                 </div>
               </div>
@@ -3310,7 +3310,7 @@ export function LinguaflyPage() {
             </div>
             <div className="gcells">
               <div className="gcol">
-                <div className="gbar gb-b" style={{ left: "4%", width: "89%" }}>
+                <div className="gbar gb-b su-565692">
                   Arabic Lessons
                 </div>
               </div>
@@ -3363,7 +3363,7 @@ export function LinguaflyPage() {
             </div>
             <div className="gcells">
               <div className="gcol">
-                <div className="gbar gb-b" style={{ left: "50%", width: "46%" }}>
+                <div className="gbar gb-b su-276ec2">
                   Mascot Concept
                 </div>
               </div>
@@ -3414,7 +3414,7 @@ export function LinguaflyPage() {
             </div>
             <div className="gcells">
               <div className="gcol">
-                <div className="gbar gb-o" style={{ left: "50%", width: "46%" }}>
+                <div className="gbar gb-o su-276ec2">
                   Website Design
                 </div>
               </div>
@@ -3467,7 +3467,7 @@ export function LinguaflyPage() {
             </div>
             <div className="gcells">
               <div className="gcol">
-                <div className="gbar gb-b" style={{ left: "50%", width: "46%" }}>
+                <div className="gbar gb-b su-276ec2">
                   Eng Module
                 </div>
               </div>
@@ -3483,7 +3483,7 @@ export function LinguaflyPage() {
             </div>
             <div className="gcells">
               <div className="gcol">
-                <div className="gbar gb-b" style={{ left: "50%", width: "46%" }}>
+                <div className="gbar gb-b su-276ec2">
                   Arabic Module
                 </div>
               </div>
@@ -3622,7 +3622,7 @@ export function LinguaflyPage() {
               Post-Beta Fixes
             </div>
             <div className="gl-i">
-              <div className="gl-d" style={{ background: "#555B6E" }}>
+              <div className="gl-d su-b53b62">
               </div>
               Other
             </div>
@@ -3973,7 +3973,7 @@ export function LinguaflyPage() {
                   High Risk
                 </div>
                 <div className="ipm-leg-item">
-                  <div className="ipm-leg-dot" style={{ background: "#555B6E" }}>
+                  <div className="ipm-leg-dot su-b53b62">
                   </div>
                   Medium Risk
                 </div>
@@ -4337,11 +4337,11 @@ export function LinguaflyPage() {
                 Every roadmap change is documented with: version number, date changed, what changed, why it
                 changed, and who approved it. This prevents silent scope changes that cause team confusion.
               </p>
-              <p style={{ marginTop: ".65rem", fontSize: ".78rem", color: "var(--muted)" }}>
+              <p className="su-edef7b">
                 Changes are communicated to all stakeholders within 24 hours of approval. A changelog is pinned
                 at the top of the shared roadmap document · always visible to the whole team.
               </p>
-              <p style={{ marginTop: ".65rem", fontSize: ".78rem", color: "var(--muted)" }}>
+              <p className="su-edef7b">
                 Minor changes (sub-feature re-sequencing within the same sprint) can be made by the PM
                 unilaterally with documentation. Major changes require stakeholder sign-off.
               </p>
@@ -4357,12 +4357,12 @@ export function LinguaflyPage() {
                 If a change affects a Must-Have feature, the Beta date, or the MVP launch date · it requires
                 sign-off from all key stakeholders, not just the PM.
               </p>
-              <p style={{ marginTop: ".65rem", fontSize: ".78rem", color: "var(--muted)" }}>
+              <p className="su-edef7b">
                 If the MVP date is at genuine risk, a full re-planning session is called within 48 hours of the
                 blocker being identified. The PM comes to that session with 2 to 3 concrete options, not an open
                 question.
               </p>
-              <p style={{ marginTop: ".65rem", fontSize: ".78rem", color: "var(--muted)" }}>
+              <p className="su-edef7b">
                 All decisions and rationale are documented in the changelog for future retrospective reference.
               </p>
             </div>

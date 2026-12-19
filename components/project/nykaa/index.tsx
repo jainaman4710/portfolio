@@ -88,7 +88,7 @@ export function NykaaPage() {
           </div>
         </div>
       </section>
-      <section className="section" id="reviews" style={{ background: 'var(--gray-light)' }}>
+      <section className="section su-7f859f" id="reviews">
         <div className="section-head">
           <div className="section-title">1,768 Reviews Tell the Real Story</div>
           <div className="section-sub">
@@ -295,7 +295,7 @@ export function NykaaPage() {
         </div>
         <div className="gen-row">
           <div className="gen-card" style={{ background: 'var(--pink-ultra)' }}>
-            <h5 style={{ color: 'var(--pink)' }}>Gen Z (18–25)</h5>
+            <h5 className="su-aa0d26">Gen Z (18–25)</h5>
             <ul>
               <li>Ingredient-led searches</li>
               <li>Korean beauty influence</li>
@@ -303,7 +303,7 @@ export function NykaaPage() {
               <li>Hyper personalisation</li>
             </ul>
           </div>
-          <div className="gen-card" style={{ background: '#F0FFF4' }}>
+          <div className="gen-card su-430751">
             <h5 style={{ color: '#16A34A' }}>Millennials (26–40)</h5>
             <ul>
               <li>Social-first inspiration</li>
@@ -312,7 +312,7 @@ export function NykaaPage() {
               <li>Premium value</li>
             </ul>
           </div>
-          <div className="gen-card" style={{ background: '#EFF6FF' }}>
+          <div className="gen-card su-330184">
             <h5 style={{ color: '#2563EB' }}>Gen X (41–60)</h5>
             <ul>
               <li>Ingredient transparency</li>
@@ -323,7 +323,7 @@ export function NykaaPage() {
           </div>
         </div>
       </section>
-      <section className="section" id="competitors" style={{ background: 'var(--gray-light)' }}>
+      <section className="section su-7f859f" id="competitors">
         <div className="section-head">
           <div className="section-title">Where Nykaa Stands</div>
           <div className="section-sub">SWOT mapped across four key players: Nykaa, Purplle, Amazon Beauty, and Flipkart BPC.</div>
@@ -342,7 +342,7 @@ export function NykaaPage() {
             <tr className="nykaa-row">
               <td>
                 <div style={{ fontWeight: '700', color: 'var(--pink)' }}>★ Nykaa</div>
-                <div style={{ fontSize: '11px', color: 'var(--gray)', marginTop: '3px' }}>30% Market Share</div>
+                <div className="su-e27dae">30% Market Share</div>
               </td>
               <td>
                 <span className="tag-pill tag-green">Deep BPC specialisation</span>
@@ -369,8 +369,8 @@ export function NykaaPage() {
             </tr>
             <tr>
               <td>
-                <div style={{ fontWeight: '700' }}>Purplle</div>
-                <div style={{ fontSize: '11px', color: 'var(--gray)', marginTop: '3px' }}>12% Market Share</div>
+                <div className="su-e3ec02">Purplle</div>
+                <div className="su-e27dae">12% Market Share</div>
               </td>
               <td>
                 <span className="tag-pill tag-green">Budget-friendly</span>
@@ -393,8 +393,8 @@ export function NykaaPage() {
             </tr>
             <tr>
               <td>
-                <div style={{ fontWeight: '700' }}>Amazon Beauty</div>
-                <div style={{ fontSize: '11px', color: 'var(--gray)', marginTop: '3px' }}>18% Market Share</div>
+                <div className="su-e3ec02">Amazon Beauty</div>
+                <div className="su-e27dae">18% Market Share</div>
               </td>
               <td>
                 <span className="tag-pill tag-green">Unmatched logistics</span>
@@ -417,8 +417,8 @@ export function NykaaPage() {
             </tr>
             <tr>
               <td>
-                <div style={{ fontWeight: '700' }}>Flipkart BPC</div>
-                <div style={{ fontSize: '11px', color: 'var(--gray)', marginTop: '3px' }}>10% Market Share</div>
+                <div className="su-e3ec02">Flipkart BPC</div>
+                <div className="su-e27dae">10% Market Share</div>
               </td>
               <td>
                 <span className="tag-pill tag-green">Established brand</span>
@@ -534,7 +534,7 @@ export function NykaaPage() {
           </div>
         </div>
       </section>
-      <section className="section" id="moscow" style={{ background: 'var(--gray-light)' }}>
+      <section className="section su-7f859f" id="moscow">
         <div className="section-head">
           <div className="section-title">MoSCoW Analysis</div>
           <div className="section-sub">
@@ -649,7 +649,7 @@ export function NykaaPage() {
                 <div style={{ padding: '4px 10px 6px', fontSize: '10px', color: 'var(--gray)' }}>
                   Intent detected:
                   {" "}
-                  <strong style={{ color: 'var(--pink)' }}>Skincare &gt; Serum &gt; Budget &gt; Oil-free</strong>
+                  <strong className="su-aa0d26">Skincare &gt; Serum &gt; Budget &gt; Oil-free</strong>
                 </div>
                 <div className="ps-tag-row">
                   <span className="ps-tag active">Oil-free</span>
@@ -669,13 +669,13 @@ export function NykaaPage() {
                     <div className="ps-product-badge badge-new">Top Pick</div>
                   </div>
                   <div className="ps-product">
-                    <div className="ps-product-img" style={{ background: '#F0FFF4' }}>🌿</div>
+                    <div className="ps-product-img su-430751">🌿</div>
                     <div className="ps-product-name">Plum 3% Niacinamide</div>
                     <div className="ps-product-price">₹395</div>
                     <div className="ps-product-badge badge-organic">Organic</div>
                   </div>
                   <div className="ps-product">
-                    <div className="ps-product-img" style={{ background: '#EFF6FF' }}>✨</div>
+                    <div className="ps-product-img su-330184">✨</div>
                     <div className="ps-product-name">Dot &amp; Key Hydra</div>
                     <div className="ps-product-price">₹449</div>
                     <div className="ps-product-badge badge-new">New</div>
@@ -798,7 +798,7 @@ export function NykaaPage() {
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                     <span style={{ fontSize: '16px' }}>▶</span>
                     <div>
-                      <div style={{ fontSize: '11px', fontWeight: '700', color: 'var(--white)' }}>Watch Review Video</div>
+                      <div className="su-fee4a7">Watch Review Video</div>
                       <div style={{ fontSize: '9px', color: 'rgba(255,255,255,0.7)' }}>on Nykaa Play</div>
                     </div>
                   </div>
@@ -813,7 +813,7 @@ export function NykaaPage() {
                   </div>
                 </div>
                 <div className="ps-video-item">
-                  <div className="ps-video-thumb" style={{ background: '#F0FFF4' }}>🎬</div>
+                  <div className="ps-video-thumb su-430751">🎬</div>
                   <div className="ps-video-info">
                     <div className="ps-video-title">Charcoal shampoo vs regular: what&apos;s different?</div>
                     <div className="ps-video-sub">@scalp.care  |  890K views</div>
@@ -821,11 +821,11 @@ export function NykaaPage() {
                   </div>
                 </div>
                 <div style={{ padding: '8px 10px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                  <div style={{ fontSize: '10px', color: 'var(--gray)' }}>12 more videos on Nykaa Play</div>
+                  <div className="su-57e0e7">12 more videos on Nykaa Play</div>
                   <div style={{ fontSize: '10px', color: 'var(--pink)', fontWeight: '700' }}>See all →</div>
                 </div>
                 <div style={{ margin: '0 10px 10px', padding: '10px', background: 'var(--dark)', borderRadius: '10px', textAlign: 'center' }}>
-                  <div style={{ fontSize: '11px', fontWeight: '700', color: 'var(--white)' }}>🛞 Add to Bag</div>
+                  <div className="su-fee4a7">🛞 Add to Bag</div>
                 </div>
               </div>
             </div>
@@ -845,7 +845,7 @@ export function NykaaPage() {
                   </div>
                 </div>
                 <div style={{ padding: '6px 10px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                  <div style={{ fontSize: '10px', color: 'var(--gray)' }}>Sort by: Relevance</div>
+                  <div className="su-57e0e7">Sort by: Relevance</div>
                   <div style={{ fontSize: '10px', fontWeight: '700', background: 'var(--pink-pale)', color: 'var(--pink)', padding: '4px 8px', borderRadius: '8px' }}>▼ Filters</div>
                 </div>
                 <div className="ps-tag-row">
@@ -866,13 +866,13 @@ export function NykaaPage() {
                 </div>
                 <div className="ps-product-row">
                   <div className="ps-product">
-                    <div className="ps-product-img" style={{ background: '#F0FFF4' }}>🌱</div>
+                    <div className="ps-product-img su-430751">🌱</div>
                     <div className="ps-product-name">Plum Green Tea Mattifying</div>
                     <div className="ps-product-price">₹445</div>
                     <div className="ps-product-badge badge-organic">🌿 Organic</div>
                   </div>
                   <div className="ps-product">
-                    <div className="ps-product-img" style={{ background: '#F0FFF4' }}>🌿</div>
+                    <div className="ps-product-img su-430751">🌿</div>
                     <div className="ps-product-name">Mamaearth Neem Oil-free</div>
                     <div className="ps-product-price">₹329</div>
                     <div className="ps-product-badge badge-organic">🌿 Organic</div>
@@ -1022,7 +1022,7 @@ export function NykaaPage() {
         </div>
         </div>
       </section>
-      <section className="section" id="rice" style={{ background: 'var(--gray-light)' }}>
+      <section className="section su-7f859f" id="rice">
         <div className="section-head">
           <div className="section-title">RICE Scores</div>
           <div className="section-sub">

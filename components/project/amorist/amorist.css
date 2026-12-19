@@ -123,7 +123,6 @@
 .pf-page.pg-amorist .pt-hero .ptier-desc {color:rgba(139,163,204,0.7)}
 .pf-page.pg-amorist .bottle-wrap {margin-bottom:.75rem}
 .pf-page.pg-amorist .phase {border-radius:12px;padding:1.25rem;background:var(--p5);border:1px solid var(--border)}
-.pf-page.pg-amorist .phase-num {font-size:12px;font-weight:700;letter-spacing:.08em;margin-bottom:.25rem}
 .pf-page.pg-amorist .phase-title {font-size:17px;font-weight:700;color:var(--text);margin:.25rem 0}
 .pf-page.pg-amorist .phase-months {font-size:13px;color:var(--muted);margin-bottom:.75rem;font-family: var(--pf-sans)}
 .pf-page.pg-amorist .phase-item {font-size:14px;color:var(--muted);padding:3px 0;display:flex;align-items:flex-start;gap:6px;line-height:1.5}
@@ -182,9 +181,6 @@
 .pf-page.pg-amorist .rpb-risk {padding:1.25rem 1.5rem;border-right:1px solid var(--border);background:#FFF5F5}
 .pf-page.pg-amorist .rpb-mid {display:flex;align-items:center;justify-content:center;border-right:1px solid var(--border);background:#FBEFF1;font-size:18px;color:var(--p2)}
 .pf-page.pg-amorist .rpb-mit {padding:1.25rem 1.5rem;background:#F0FDF4}
-.pf-page.pg-amorist .risk-num {font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:5px}
-.pf-page.pg-amorist .rpb-risk .risk-num {color:#DC2626}
-.pf-page.pg-amorist .rpb-mit .risk-num {color:#15803D}
 .pf-page.pg-amorist .risk-heading {font-size:15px;font-weight:700;margin-bottom:6px}
 .pf-page.pg-amorist .rpb-risk .risk-heading {color:#991B1B}
 .pf-page.pg-amorist .rpb-mit .risk-heading {color:#166534}
@@ -214,7 +210,6 @@
 }
 
 .pf-page.pg-amorist h1, .pf-page.pg-amorist h2, .pf-page.pg-amorist h3 { font-weight: 600; }
-.pf-page.pg-amorist .phase-num { color: #4C73B3 !important; }
 .pf-page.pg-amorist .hero-ring { display: none; }
 .pf-page.pg-amorist [style*="gap:4px"] { flex-wrap: wrap; }
 
@@ -293,3 +288,8 @@
 .pf-page.pg-amorist .tl-final .tl-when { color: #1F5C39; background: #E3F1E8; }
 .pf-page.pg-amorist .tl-what { font-size: 17px; font-weight: 600; line-height: 1.35; color: var(--text); }
 .pf-page.pg-amorist .tl-detail { font-size: 15px; line-height: 1.65; color: var(--muted); margin-top: 6px; max-width: 80ch; }
+
+
+/* Repeated inline styles moved to classes (!important keeps inline-style precedence) */
+.su-bf5a26{display:flex !important;gap:4px !important;margin-top:5px !important;flex-wrap:wrap}
+.su-0352ca{display:grid !important;grid-template-columns:1fr 1fr 1fr 1fr !important;gap:4px !important;font-size:12px !important;color:var(--muted) !important;padding:4px 0 !important;border-bottom:1px solid var(--border) !important;flex-wrap:wrap}

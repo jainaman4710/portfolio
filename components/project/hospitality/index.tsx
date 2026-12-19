@@ -89,7 +89,7 @@ export function HospitalityPage() {
         <div className="pf-container">
           <h2>Key findings from the data</h2>
           <p className="pf-lede">Eight significant observations surfaced during EDA, directly shaping the design of both revenue solutions.</p>
-          <div className="pf-grid pf-grid-2" style={{ marginBottom: '48px' }}>
+          <div className="pf-grid pf-grid-2 su-16d7fc">
             <div className="pf-card finding-card">
               <div className="finding-num">01</div>
               <div><h4>Weekly demand valleys</h4><p>Below-average bookings in Week 3 of May and Weeks 1 &amp; 4 of June, likely seasonal weather patterns rather than pricing or operational causes.</p></div>
@@ -125,7 +125,7 @@ export function HospitalityPage() {
           </div>
 
           {/* EDA Charts Row 1 */}
-          <div className="pf-grid pf-grid-2" style={{ marginBottom: '24px' }}>
+          <div className="pf-grid pf-grid-2 su-867774">
             <div className="pf-card pf-chart">
               <div className="pf-chart-title">Revenue ratio by booking status</div>
               <div className="pf-chart-sub">Binary split: cancellations always return 0.4, checkouts always return 1.0</div>
@@ -168,8 +168,8 @@ export function HospitalityPage() {
           <p className="pf-lede">Two independent but complementary interventions designed, back-tested, and quantified, plus a portfolio management strategy based on the performance tiers.</p>
           <SolutionTabs label="Solution areas" tabs={[
       { id: "cancellation", label: "① Cancellation policy", content: (<>
-            <p className="pf-lede" style={{ marginBottom: '24px' }}>The existing policy returns 60% on every cancellation regardless of timing, leaving revenue on the table for last-minute cancellations while offering little flexibility incentive to advance planners. Three replacement policies were evaluated using estimated cancellation lead times.</p>
-            <div className="pf-grid pf-grid-3" style={{ marginBottom: '24px' }}>
+            <p className="pf-lede su-867774">The existing policy returns 60% on every cancellation regardless of timing, leaving revenue on the table for last-minute cancellations while offering little flexibility incentive to advance planners. Three replacement policies were evaluated using estimated cancellation lead times.</p>
+            <div className="pf-grid pf-grid-3 su-867774">
               <div className="pf-card policy-card">
                 <h4>Policy 1: Strict Retention</h4>
                 <div className="policy-row"><span className="label">0 to 1 days before</span><span className="val">10% refund</span></div>
@@ -199,7 +199,7 @@ export function HospitalityPage() {
                 <div className="sat-track"><div className="sat-fill" style={{ width: '49%' }}></div></div>
               </div>
             </div>
-            <div className="pf-note" style={{ marginBottom: '24px' }}>
+            <div className="pf-note su-867774">
               <h4 style={{ marginBottom: '8px' }}>Why Policy 2?</h4>
               <p className="why-cols">Policy 1 generates the highest raw revenue (+9.24%) by retaining 90% on last-minute cancellations, but it also scores the <em>lowest</em> on customer satisfaction (4.72/10), meaning aggressive revenue extraction comes at a real cost to guest relationships. Policy 3 improves slightly on satisfaction (4.94/10) but surrenders revenue (+7.43%). Policy 2 is the strategic sweet spot: it earns slightly less than Policy 1 in raw terms (+7.65%) but scores the highest on satisfaction (5.21/10), the only policy where both metrics move in a favorable direction together. The graduated structure also naturally aligns with booking behavior, rewarding advance planners with 80% refunds while deterring last-minute cancellations through 80% revenue retention.<br /><br /><span>Net revenue uplift from Policy 2: +7.65% · Satisfaction: 5.21/10</span></p>
             </div>
@@ -210,7 +210,7 @@ export function HospitalityPage() {
             </div>
           </>) },
       { id: "pricing", label: "② Dynamic pricing", content: (<>
-            <p className="pf-lede" style={{ marginBottom: '24px' }}>A tri-variable dynamic pricing model adjusts the base room rate in real time based on three demand signals derived directly from the booking data.</p>
+            <p className="pf-lede su-867774">A tri-variable dynamic pricing model adjusts the base room rate in real time based on three demand signals derived directly from the booking data.</p>
             <div className="pricing-model">
               <div>
                 <div className="pf-card var-card">
@@ -256,7 +256,7 @@ export function HospitalityPage() {
             </div>
           </>) },
       { id: "portfolio", label: "③ Portfolio tiers", content: (<>
-            <p className="pf-lede" style={{ marginBottom: '24px' }}>Scatter analysis of average occupancy vs. average guest rating across all 25 properties reveals three natural performance clusters, each requiring a distinct strategic response.</p>
+            <p className="pf-lede su-867774">Scatter analysis of average occupancy vs. average guest rating across all 25 properties reveals three natural performance clusters, each requiring a distinct strategic response.</p>
             <div className="pf-table-wrap"><table className="pf-table">
               <thead><tr><th>Tier</th><th>Properties</th><th>Avg Occupancy</th><th>Avg Rating</th><th>Revenue Share</th><th>Recommended Action</th></tr></thead>
               <tbody>
@@ -301,7 +301,7 @@ export function HospitalityPage() {
         <div className="pf-container">
           <h2>What the numbers say</h2>
           <p className="pf-lede">Both interventions were back-tested on the full 134,590-row dataset. The combined effect is a 20.86% revenue increase with no new customer acquisition cost.</p>
-          <div className="pf-grid pf-grid-4" style={{ marginBottom: '48px' }}>
+          <div className="pf-grid pf-grid-4 su-16d7fc">
             <div className="pf-card result-card"><div className="result-icon">📋</div><div className="result-num">+7.65%</div><div className="result-label">Revenue uplift from<br />Policy 2 cancellation reform</div></div>
             <div className="pf-card result-card"><div className="result-icon">📈</div><div className="result-num">+12.55%</div><div className="result-label">Revenue uplift from<br />dynamic pricing model</div></div>
             <div className="pf-card result-card pf-stat-key"><div className="result-icon">🎯</div><div className="result-num">+20.86%</div><div className="result-label">Total combined<br />revenue increase</div></div>
@@ -341,7 +341,7 @@ export function HospitalityPage() {
             <div className="wf-step"><div className="wf-dot">📢</div><h4>Recommendations</h4><p>Portfolio tiering strategy, phased implementation roadmap, risk mitigation</p></div>
           </div>
           <h2 style={{ marginTop: '48px', marginBottom: '1rem' }}>Three-phase rollout</h2>
-          <p className="pf-lede" style={{ marginBottom: '24px' }}>Staged deployment reduces risk while capturing immediate revenue wins in Phase 1.</p>
+          <p className="pf-lede su-867774">Staged deployment reduces risk while capturing immediate revenue wins in Phase 1.</p>
           <div className="pf-grid pf-grid-3">
             <div className="pf-card phase-card">
               <div className="phase-num">1</div>

@@ -33,7 +33,7 @@ export function PlatformChart() {
 // Status donut: three subject series, fixed hue order
 export function StatusChart() {
   return (
-    <div style={{ maxWidth: 360, margin: "0 auto" }}>
+    <div className="su-1f495c">
     <Doughnut
       data={{
         labels: ["Checked Out", "Cancelled", "No Show"],
@@ -155,7 +155,7 @@ export function TierScatterChart() {
 // Room category donut: four subject series
 export function RoomCatChart() {
   return (
-    <div style={{ maxWidth: 360, margin: "0 auto" }}>
+    <div className="su-1f495c">
     <Doughnut
       data={{
         labels: ["Elite (RT2)", "Standard (RT1)", "Premium (RT3)", "Presidential (RT4)"],
