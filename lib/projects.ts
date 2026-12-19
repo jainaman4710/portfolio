@@ -19,12 +19,13 @@ export interface Project {
 }
 
 // Filter labels (Title Case). A project can carry more than one.
-// Merged from 8 to 5: Market Research -> Research, Product Development -> Product Management,
-// Business Analytics + SQL Analytics -> Analytics, Business Strategy -> Strategy.
+// Merged from 8 to 6: Market Research -> Research, Business Analytics + SQL Analytics -> Analytics,
+// Business Strategy -> Strategy. Product Management and Product Development stay separate.
 export const CATEGORY_ORDER = [
   "Research",
   "Product Management",
   "Analytics",
+  "Product Development",
   "ML/DL",
   "Strategy",
 ]
@@ -67,7 +68,7 @@ export const projects: Project[] = [
   {
     id: "ipl-player-analysis",
     title: "IPL Player Evaluation Dashboard",
-    categories: ["Analytics", "Product Management"],
+    categories: ["Analytics", "Product Development"],
     summary:
       "Built a dashboard and a custom metric to analyse the performance of any player involved in IPL 2025 and 2026.",
     impact: [
@@ -115,7 +116,7 @@ export const projects: Project[] = [
   {
     id: "promptassist",
     title: "PromptAssist: 0-1 AI Prompt Enhancement Product",
-    categories: ["Product Management"],
+    categories: ["Product Management", "Product Development"],
     categoryLabels: { "Product Management": "PM" },
     summary:
       "Built a Chrome extension for ChatGPT, Gemini and Claude that audits a prompt across 12 fields, applies only the fixes it flags, checks its own work, and asks before writing back. I defined the product and designed the evaluation.",
@@ -196,7 +197,7 @@ export const projects: Project[] = [
   {
     id: "mirage-boredom",
     title: "Mirage: Bringing Boredom Back",
-    categories: ["Product Management"],
+    categories: ["Product Development"],
     summary:
       "Designed a smart mirror that makes room for boredom, replacing the reflex to scroll with calm visuals that let the mind wander.",
     impact: [
