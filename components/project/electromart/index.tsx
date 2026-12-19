@@ -1,6 +1,6 @@
 import { ProjectPage } from "../project-page"
 import { GmvChartChart } from "./charts"
-import { Tex } from "../autoencoder/tex"
+import { Tex } from "./tex"
 import "./electromart.css"
 
 export const electromartMeta = {
