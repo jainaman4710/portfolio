@@ -19,15 +19,14 @@ export interface Project {
 }
 
 // Filter labels (Title Case). A project can carry more than one.
+// Merged from 8 to 5: Market Research -> Research, Product Development -> Product Management,
+// Business Analytics + SQL Analytics -> Analytics, Business Strategy -> Strategy.
 export const CATEGORY_ORDER = [
   "Research",
   "Product Management",
-  "Business Analytics",
-  "Product Development",
-  "Market Research",
+  "Analytics",
   "ML/DL",
-  "Business Strategy",
-  "SQL Analytics",
+  "Strategy",
 ]
 
 const thumbnailPath = (file: string) => `/projects/thumbnails/${file}`
@@ -36,7 +35,7 @@ export const projects: Project[] = [
   {
     id: "vr-adoption",
     title: "VR Adoption Divergence: B2B vs B2C",
-    categories: ["Research", "Market Research"],
+    categories: ["Research"],
     summary:
       "Investigated and analysed the underlying factors behind VR adoption divergence between B2B and B2C market via survey and case studies",
     impact: [
@@ -52,7 +51,7 @@ export const projects: Project[] = [
   {
     id: "hospitality-revenue",
     title: "Revenue Leakage Diagnosis for a Hotel Chain",
-    categories: ["Business Analytics"],
+    categories: ["Analytics"],
     summary:
       "Found and sized revenue leakage across a 25-hotel chain, then back-tested a cancellation policy and dynamic pricing.",
     impact: [
@@ -68,7 +67,7 @@ export const projects: Project[] = [
   {
     id: "ipl-player-analysis",
     title: "IPL Player Evaluation Dashboard",
-    categories: ["SQL Analytics", "Product Development"],
+    categories: ["Analytics", "Product Management"],
     summary:
       "Built a dashboard and a custom metric to analyse the performance of any player involved in IPL 2025 and 2026.",
     impact: [
@@ -116,7 +115,7 @@ export const projects: Project[] = [
   {
     id: "promptassist",
     title: "PromptAssist: 0-1 AI Prompt Enhancement Product",
-    categories: ["Product Management", "Product Development"],
+    categories: ["Product Management"],
     categoryLabels: { "Product Management": "PM" },
     summary:
       "Built a Chrome extension for ChatGPT, Gemini and Claude that audits a prompt across 12 fields, applies only the fixes it flags, checks its own work, and asks before writing back. I defined the product and designed the evaluation.",
@@ -133,7 +132,7 @@ export const projects: Project[] = [
   {
     id: "amorist-perfumes",
     title: "Scaling Desire: Amorist Perfumes",
-    categories: ["Business Strategy"],
+    categories: ["Strategy"],
     summary:
       "Diagnosed a discount-dependent D2C fragrance brand and planned a 3-year rebuild of pricing, portfolio and retention.",
     impact: [
@@ -149,7 +148,7 @@ export const projects: Project[] = [
   {
     id: "electromart-analytics",
     title: "ElectroMart Budget Optimisation",
-    categories: ["Business Analytics"],
+    categories: ["Analytics"],
     summary:
       "Reallocated an electronics retailer’s fixed ₹846 Cr marketing budget across 9 channels to lift projected revenue.",
     impact: [
@@ -165,7 +164,7 @@ export const projects: Project[] = [
   {
     id: "ethical-supply-chain",
     title: "Ethical Supply Chain in Electronics",
-    categories: ["Research", "Business Strategy"],
+    categories: ["Research", "Strategy"],
     summary:
       "Mapped ethical and carbon risks across six electronics supply chain stages and proposed five fix areas.",
     impact: [
@@ -197,7 +196,7 @@ export const projects: Project[] = [
   {
     id: "mirage-boredom",
     title: "Mirage: Bringing Boredom Back",
-    categories: ["Product Development"],
+    categories: ["Product Management"],
     summary:
       "Designed a smart mirror that makes room for boredom, replacing the reflex to scroll with calm visuals that let the mind wander.",
     impact: [
@@ -213,7 +212,7 @@ export const projects: Project[] = [
   {
     id: "nykaa-teardown",
     title: "Nykaa Product Teardown",
-    categories: ["Product Management", "Market Research"],
+    categories: ["Product Management", "Research"],
     summary:
       "Mapped where Nykaa loses users between first order and repeat purchase, and ranked four product fixes to win them back.",
     impact: [
