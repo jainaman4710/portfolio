@@ -1,5 +1,6 @@
 import { ProjectPage } from "../project-page"
-import { EmissionsChartChart, PolicyChartChart, Rc0Chart, Rc1Chart, Rc2Chart, Rc3Chart, Rc4Chart, Rc5Chart } from "./charts"
+import { EmissionsChartChart, PolicyChartChart } from "./charts"
+import { BenchmarksSection, ClassificationSection } from "./benchmarks"
 import { Fragment } from "react"
 import { ClassTabs } from "../class-tabs"
 import "./ethical.css"
@@ -12,9 +13,8 @@ export const ethicalMeta = {
 export function EthicalPage() {
   return (
     <ProjectPage className="pg-ethical">
-      <div className="hero fade-up">
+      <div className="hero px-page-tight">
         <div>
-          <div className="hero-tag">Portfolio Case Study</div>
           <h1>
             Ethical Supply Chain in
             {" "}
@@ -44,9 +44,8 @@ export function EthicalPage() {
           </div>
         </div>
       </div>
-      <section id="problem" className="fade-up">
+      <section id="problem" className="px-page-tight">
         <div className="sec-hdr">
-          <span className="sec-num">01</span>
           <h2 className="sec-title">Understanding the problem</h2>
           <div className="sec-div"></div>
         </div>
@@ -171,23 +170,22 @@ export function EthicalPage() {
               <span className="lc-pct" style={{ color: 'var(--c400)' }}>64 Kg</span>
             </div>
           </div>
-        </div>
-        <div className="chart-card">
-          <div className="chart-label">CO2 emissions trajectory: electronics industry</div>
-          <div style={{ position: 'relative', width: '100%', height: '200px' }}>
-            <EmissionsChartChart />
+          <div className="chart-card">
+            <div className="chart-label">CO2 emissions trajectory: electronics industry</div>
+            <div style={{ position: 'relative', width: '100%', height: '170px' }}>
+              <EmissionsChartChart />
+            </div>
           </div>
         </div>
       </section>
-      <section id="critical" className="fade-up">
+      <section id="critical" className="px-page-tight">
         <div className="sec-hdr">
-          <span className="sec-num">02</span>
           <h2 className="sec-title">Critical points in supply chain steps</h2>
           <div className="sec-div"></div>
         </div>
         <div className="crit-grid">
-          <div className="crit-card mfg">
-            <div className="crit-title">Core manufacturing</div>
+          <div className="crit-card">
+            <div className="crit-title"><span className="cdot c"></span>Core manufacturing</div>
             <div className="crit-issue">
               <div className="cdot c"></div>
               High incidence of labour rights violations: excessive overtime, workplace abuse, high turnover
@@ -201,8 +199,8 @@ export function EthicalPage() {
               Generation of hazardous waste (chemicals, heavy metals) requiring strict disposal protocols
             </div>
           </div>
-          <div className="crit-card asm">
-            <div className="crit-title">Assembly and packaging</div>
+          <div className="crit-card">
+            <div className="crit-title"><span className="cdot a"></span>Assembly and packaging</div>
             <div className="crit-issue">
               <div className="cdot a"></div>
               Overuse of plastics and non-recyclable materials leads to substantial packaging waste
@@ -216,8 +214,8 @@ export function EthicalPage() {
               Balancing protective packaging needs against sustainability and recyclability standards
             </div>
           </div>
-          <div className="crit-card tst">
-            <div className="crit-title">Testing</div>
+          <div className="crit-card">
+            <div className="crit-title"><span className="cdot b"></span>Testing</div>
             <div className="crit-issue">
               <div className="cdot b"></div>
               High risk of counterfeit components entering the supply chain, threatening product quality
@@ -232,8 +230,8 @@ export function EthicalPage() {
               Limited integration of ethical sourcing verification in standard testing protocols
             </div>
           </div>
-          <div className="crit-card src">
-            <div className="crit-title">Component sourcing</div>
+          <div className="crit-card">
+            <div className="crit-title"><span className="cdot t"></span>Component sourcing</div>
             <div className="crit-issue">
               <div className="cdot t"></div>
               Lack of visibility over tier 2 and tier 3 suppliers increases exposure to unethical sourcing
@@ -247,8 +245,8 @@ export function EthicalPage() {
               Cost and resource constraints make robust tracking systems difficult for SMEs
             </div>
           </div>
-          <div className="crit-card afm">
-            <div className="crit-title">Aftermarket services</div>
+          <div className="crit-card">
+            <div className="crit-title"><span className="cdot g"></span>Aftermarket services</div>
             <div className="crit-issue">
               <div className="cdot g"></div>
               End-of-life processes generate significant e-waste often containing toxic substances
@@ -262,8 +260,8 @@ export function EthicalPage() {
               Short product lifecycles and lack of spare parts contribute to increased waste
             </div>
           </div>
-          <div className="crit-card ent">
-            <div className="crit-title">Enterprise logistics</div>
+          <div className="crit-card">
+            <div className="crit-title"><span className="cdot gr"></span>Enterprise logistics</div>
             <div className="crit-issue">
               <div className="cdot gr"></div>
               Inefficiencies in inventory, warehousing, and transport lead to excess resource use
@@ -279,267 +277,10 @@ export function EthicalPage() {
           </div>
         </div>
       </section>
-      <section id="benchmarks" className="fade-up">
+      <BenchmarksSection />
+      <ClassificationSection />
+      <section id="solutions" className="px-page-tight">
         <div className="sec-hdr">
-          <span className="sec-num">03</span>
-          <h2 className="sec-title">Industry benchmarks</h2>
-          <div className="sec-div"></div>
-        </div>
-        <div className="bench-grid">
-          <div className="bench-card">
-            <div className="bench-hdr">
-              <div>
-                <div className="bench-name">Apple</div>
-                <div className="bench-sector">Consumer electronics</div>
-              </div>
-              <span className="bench-pill pill-g">Leader</span>
-            </div>
-            <div className="bench-radar-wrap">
-              <Rc0Chart />
-            </div>
-            <div className="bench-metrics">
-              <div className="bm-row">
-                <span className="bm-text">Worker interviews annually</span>
-                <span className="bm-num">25,000+</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">GHG emissions cut since 2015</span>
-                <span className="bm-num">55%</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Renewable energy in supply chain</span>
-                <span className="bm-num">16.5 GW</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Suppliers on 100% RE by 2030</span>
-                <span className="bm-num">320+</span>
-              </div>
-            </div>
-          </div>
-          <div className="bench-card">
-            <div className="bench-hdr">
-              <div>
-                <div className="bench-name">Mahindra &amp; Mahindra</div>
-                <div className="bench-sector">Automotive</div>
-              </div>
-              <span className="bench-pill pill-t">Strong</span>
-            </div>
-            <div className="bench-radar-wrap">
-              <Rc1Chart />
-            </div>
-            <div className="bench-metrics">
-              <div className="bm-row">
-                <span className="bm-text">Suppliers trained yearly on ethics</span>
-                <span className="bm-num">606+</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Water-positive status since</span>
-                <span className="bm-num">2014</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">EV adoption in fleets by 2030</span>
-                <span className="bm-num">70%</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Suppliers screened for human rights</span>
-                <span className="bm-num">100%</span>
-              </div>
-            </div>
-          </div>
-          <div className="bench-card">
-            <div className="bench-hdr">
-              <div>
-                <div className="bench-name">Brambles</div>
-                <div className="bench-sector">Logistics</div>
-              </div>
-              <span className="bench-pill pill-g">Strong</span>
-            </div>
-            <div className="bench-radar-wrap">
-              <Rc2Chart />
-            </div>
-            <div className="bench-metrics">
-              <div className="bm-row">
-                <span className="bm-text">Certified ethical timber sourcing</span>
-                <span className="bm-num">100%</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Meals donated yearly via waste reduction</span>
-                <span className="bm-num">10M+</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Waste avoided per year via reuse</span>
-                <span className="bm-num">1.2M t</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Recycled plastics in products</span>
-                <span className="bm-num">42%</span>
-              </div>
-            </div>
-          </div>
-          <div className="bench-card">
-            <div className="bench-hdr">
-              <div>
-                <div className="bench-name">Flex</div>
-                <div className="bench-sector">Electronics manufacturing</div>
-              </div>
-              <span className="bench-pill pill-t">Advancing</span>
-            </div>
-            <div className="bench-radar-wrap">
-              <Rc3Chart />
-            </div>
-            <div className="bench-metrics">
-              <div className="bm-row">
-                <span className="bm-text">New suppliers screened for ethics</span>
-                <span className="bm-num">98%</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Circular economy solutions achieved</span>
-                <span className="bm-num">69%</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Target: supplier GHG reduction by 2030</span>
-                <span className="bm-num">100%</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">High-risk suppliers audited</span>
-                <span className="bm-num">Yes</span>
-              </div>
-            </div>
-          </div>
-          <div className="bench-card">
-            <div className="bench-hdr">
-              <div>
-                <div className="bench-name">Nestlé</div>
-                <div className="bench-sector">Food and beverages</div>
-              </div>
-              <span className="bench-pill pill-a">Progressing</span>
-            </div>
-            <div className="bench-radar-wrap">
-              <Rc4Chart />
-            </div>
-            <div className="bench-metrics">
-              <div className="bm-row">
-                <span className="bm-text">Farmers trained on ethical practices</span>
-                <span className="bm-num">500K+</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Methane emissions cut in 2023</span>
-                <span className="bm-num">15.3%</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Renewable electricity in production</span>
-                <span className="bm-num">91.9%</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Human Rights Roadmap active</span>
-                <span className="bm-num">Yes</span>
-              </div>
-            </div>
-          </div>
-          <div className="bench-card">
-            <div className="bench-hdr">
-              <div>
-                <div className="bench-name">Interface</div>
-                <div className="bench-sector">Commercial flooring</div>
-              </div>
-              <span className="bench-pill pill-g">Leader</span>
-            </div>
-            <div className="bench-radar-wrap">
-              <Rc5Chart />
-            </div>
-            <div className="bench-metrics">
-              <div className="bm-row">
-                <span className="bm-text">Emissions cut since 1996</span>
-                <span className="bm-num">98%</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Recycled or biobased materials</span>
-                <span className="bm-num">52%</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Zero tolerance for forced labour</span>
-                <span className="bm-num">Enforced</span>
-              </div>
-              <div className="bm-row">
-                <span className="bm-text">Suppliers trained on conflict minerals</span>
-                <span className="bm-num">All</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="classification" className="fade-up">
-        <div className="sec-hdr">
-          <span className="sec-num">04</span>
-          <h2 className="sec-title">Electronics industry classification</h2>
-          <div className="sec-div"></div>
-        </div>
-        <div className="class-grid">
-          <div className="class-row">
-            <div className="class-num">1</div>
-            <div className="class-name">Semiconductor manufacturing</div>
-            <div className="class-desc">Microprocessors, integrated circuits, and basic components: the foundation layer</div>
-            <div className="class-cos">
-              <span className="class-co">Samsung</span>
-              <span className="class-co">TSMC</span>
-              <span className="class-co">Korea / Taiwan</span>
-            </div>
-          </div>
-          <div className="class-row">
-            <div className="class-num">2</div>
-            <div className="class-name">Consumer electronics</div>
-            <div className="class-desc">Smartphones, televisions, gaming systems, and smart home devices</div>
-            <div className="class-cos">
-              <span className="class-co">Apple</span>
-              <span className="class-co">Samsung</span>
-              <span className="class-co">USA / China</span>
-            </div>
-          </div>
-          <div className="class-row">
-            <div className="class-num">3</div>
-            <div className="class-name">Industrial electronics</div>
-            <div className="class-desc">Industrial robots, automation controls, and manufacturing equipment</div>
-            <div className="class-cos">
-              <span className="class-co">Siemens</span>
-              <span className="class-co">ABB</span>
-              <span className="class-co">Germany / China</span>
-            </div>
-          </div>
-          <div className="class-row">
-            <div className="class-num">4</div>
-            <div className="class-name">Communications and networking</div>
-            <div className="class-desc">Routers, switches, telecom infrastructure, and networking hardware</div>
-            <div className="class-cos">
-              <span className="class-co">Nokia</span>
-              <span className="class-co">Huawei</span>
-              <span className="class-co">USA / China</span>
-            </div>
-          </div>
-          <div className="class-row">
-            <div className="class-num">5</div>
-            <div className="class-name">Computer and electronic equipment</div>
-            <div className="class-desc">Personal computers, servers, workstations, and office electronic equipment</div>
-            <div className="class-cos">
-              <span className="class-co">HP</span>
-              <span className="class-co">Lenovo</span>
-              <span className="class-co">USA / China</span>
-            </div>
-          </div>
-          <div className="class-row">
-            <div className="class-num">6</div>
-            <div className="class-name">Medical electronics</div>
-            <div className="class-desc">Imaging equipment, diagnostic devices, and precision measurement tools</div>
-            <div className="class-cos">
-              <span className="class-co">J&amp;J</span>
-              <span className="class-co">Medtronic</span>
-              <span className="class-co">Japan / USA</span>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="solutions" className="fade-up">
-        <div className="sec-hdr">
-          <span className="sec-num">05</span>
           <h2 className="sec-title">Solutions framework</h2>
           <div className="sec-div"></div>
         </div>
@@ -587,7 +328,7 @@ export function EthicalPage() {
               <div className="policy-chart-row">
                 <div className="pol-chart-card">
                   <div className="chart-label">Projected funds mobilised (lakh Cr)</div>
-                  <div style={{ position: 'relative', width: '100%', height: '180px' }}>
+                  <div style={{ position: 'relative', width: '100%', height: '170px' }}>
                     <PolicyChartChart />
                   </div>
                 </div>
@@ -1065,18 +806,13 @@ export function EthicalPage() {
         {" "}
         {" "}
       </section>
-      <div className="quote-section">
+      <div className="quote-section px-page-tight">
         <div className="quote-text">
           &quot;Ethics is no longer a luxury or a choice, but a fundamental requirement for business success
           in today&apos;s world.&quot;
         </div>
         <div className="quote-author">Klaus Schwab | Founder and Executive Chairman, World Economic Forum</div>
       </div>
-      <footer>
-        <div className="footer-name">Aman Tater</div>
-        <div className="footer-note">Ethical Supply Chain in Electronics Industry | Portfolio Case Study</div>
-        <div className="footer-note">amantater026@gmail.com</div>
-      </footer>
     </ProjectPage>
   )
 }
