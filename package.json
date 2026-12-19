@@ -12,7 +12,6 @@
     "@vercel/analytics": "1.6.1",
     "@vercel/speed-insights": "^2.1.1",
     "chart.js": "4.5.1",
-    "katex": "0.19.1",
     "lucide-react": "^1.16.0",
     "next": "16.3.5",
     "react": "19.2.4",
