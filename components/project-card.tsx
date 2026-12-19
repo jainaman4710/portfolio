@@ -5,6 +5,7 @@ import {
   FlaskConical,
   LayoutGrid,
   Target,
+  Wrench,
   type LucideIcon,
 } from "lucide-react"
 import type { Project } from "@/lib/projects"
@@ -14,6 +15,7 @@ const CATEGORY_ICONS: Record<string, LucideIcon> = {
   Research: FlaskConical,
   "Product Management": LayoutGrid,
   Analytics: ChartColumn,
+  "Product Development": Wrench,
   "ML/DL": BrainCircuit,
   Strategy: Target,
 }
