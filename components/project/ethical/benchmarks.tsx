@@ -5,7 +5,7 @@ import { AXES } from "./axes"
 
 /**
  * Logo files live in /public/images/logos. Set a company's `logo` to its file path once you add it
- * (SVG or PNG); until then the tile shows the company name as plain text.
+ * (SVG or PNG). A company with `logo: null` shows its name as plain text in the tile.
  */
 type Bench = {
   name: string
@@ -22,15 +22,15 @@ type Bench = {
 const benchmarks: Bench[] = [
   { name: "Apple", sector: "Consumer electronics", pill: "Leader", pillClass: "pill-g", logo: "/images/logos/apple.svg", logoWidth: 26, logoHeight: 26, Radar: Rc0Chart,
     metrics: [["Worker interviews annually", "25,000+"], ["GHG emissions cut since 2015", "55%"], ["Renewable energy in supply chain", "16.5 GW"], ["Suppliers on 100% RE by 2030", "320+"]] },
-  { name: "Mahindra & Mahindra", sector: "Automotive", pill: "Strong", pillClass: "pill-t", logo: "/images/logos/mahindra.svg", logoWidth: 44, logoHeight: 8, Radar: Rc1Chart,
+  { name: "Mahindra & Mahindra", sector: "Automotive", pill: "Strong", pillClass: "pill-t", logo: "/images/logos/mahindra.svg", logoWidth: 52, logoHeight: 9, Radar: Rc1Chart,
     metrics: [["Suppliers trained yearly on ethics", "606+"], ["Water-positive status since", "2014"], ["EV adoption in fleets by 2030", "70%"], ["Suppliers screened for human rights", "100%"]] },
-  { name: "Brambles", sector: "Logistics", pill: "Strong", pillClass: "pill-t", logo: null, logoWidth: 44, logoHeight: 30, Radar: Rc2Chart,
+  { name: "Brambles", sector: "Logistics", pill: "Strong", pillClass: "pill-t", logo: "/images/logos/brambles.png", logoWidth: 52, logoHeight: 10, Radar: Rc2Chart,
     metrics: [["Certified ethical timber sourcing", "100%"], ["Meals donated yearly via waste reduction", "10M+"], ["Waste avoided per year via reuse", "1.2M t"], ["Recycled plastics in products", "42%"]] },
-  { name: "Flex", sector: "Electronics manufacturing", pill: "Advancing", pillClass: "pill-t", logo: null, logoWidth: 44, logoHeight: 30, Radar: Rc3Chart,
+  { name: "Flex", sector: "Electronics manufacturing", pill: "Advancing", pillClass: "pill-t", logo: "/images/logos/flex.png", logoWidth: 52, logoHeight: 20, Radar: Rc3Chart,
     metrics: [["New suppliers screened for ethics", "98%"], ["Circular economy solutions achieved", "69%"], ["Target: supplier GHG reduction by 2030", "100%"], ["High-risk suppliers audited", "Yes"]] },
-  { name: "Nestlé", sector: "Food and beverages", pill: "Progressing", pillClass: "pill-a", logo: null, logoWidth: 44, logoHeight: 30, Radar: Rc4Chart,
+  { name: "Nestlé", sector: "Food and beverages", pill: "Progressing", pillClass: "pill-a", logo: "/images/logos/nestle.png", logoWidth: 35, logoHeight: 36, Radar: Rc4Chart,
     metrics: [["Farmers trained on ethical practices", "500K+"], ["Methane emissions cut in 2023", "15.3%"], ["Renewable electricity in production", "91.9%"], ["Human Rights Roadmap active", "Yes"]] },
-  { name: "Interface", sector: "Commercial flooring", pill: "Leader", pillClass: "pill-g", logo: null, logoWidth: 44, logoHeight: 30, Radar: Rc5Chart,
+  { name: "Interface", sector: "Commercial flooring", pill: "Leader", pillClass: "pill-g", logo: "/images/logos/interface.png", logoWidth: 38, logoHeight: 38, Radar: Rc5Chart,
     metrics: [["Emissions cut since 1996", "98%"], ["Recycled or biobased materials", "52%"], ["Zero tolerance for forced labour", "Enforced"], ["Suppliers trained on conflict minerals", "All"]] },
 ]
 

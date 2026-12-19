@@ -157,8 +157,8 @@
 .pf-page.pg-ethical .bench-key { display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:13px;color:var(--muted);margin:0 0 16px }
 .pf-page.pg-ethical .bench-key b { color:var(--g600) }
 .pf-page.pg-ethical .bench-key strong { font-weight:600 }
-.pf-page.pg-ethical .bench-logo { width:56px;height:46px;border-radius:8px;background:#fff;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden }
-.pf-page.pg-ethical .bench-logo img { max-width:44px;max-height:32px;width:auto;height:auto }
+.pf-page.pg-ethical .bench-logo { width:64px;height:46px;border-radius:8px;background:#fff;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden }
+.pf-page.pg-ethical .bench-logo img { max-width:52px;max-height:38px;width:auto;height:auto }
 .pf-page.pg-ethical .bench-logo-text { font-size:9px;line-height:1.1;color:var(--hint);text-align:center;padding:0 3px }
 .pf-page.pg-ethical .bench-id { flex:1;min-width:0 }
 .pf-page.pg-ethical .bench-body { display:flex;align-items:center;gap:14px }
