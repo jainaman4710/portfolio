@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import { NykaaPage, nykaaMeta } from "@/components/project/nykaa"
 
 export const metadata: Metadata = {
-  title: `${nykaaMeta.title} | Aman Tater`,
+  title: nykaaMeta.title,
   description: nykaaMeta.description,
   openGraph: { title: nykaaMeta.title, description: nykaaMeta.description, url: "/projects/nykaa-teardown" },
 }
